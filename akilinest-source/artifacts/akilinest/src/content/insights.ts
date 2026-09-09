@@ -31,6 +31,245 @@ export const AUDIENCE_LABELS: Record<InsightAudience, string> = {
 
 export const insights: InsightPost[] = [
   {
+    slug: "ai-usage-policy-kenyan-organisations",
+    title: "How to write an AI usage policy for a Kenyan organisation",
+    description:
+      "A one-page policy your staff will actually follow, what it must cover under the Data Protection Act 2019, and the mistakes that make policies get ignored.",
+    audience: "workplace",
+    date: "2026-09-01",
+    readTime: "9 min",
+    sections: [
+      {
+        paragraphs: [
+          "Most Kenyan organisations are in the same position: staff are already using AI tools daily, and there is no written position on it. Not because anyone decided against writing one, but because nobody owns the task and it never becomes urgent until something goes wrong.",
+          "This is how to write one that people follow. It should take an afternoon and fit on one page.",
+        ],
+      },
+      {
+        heading: "Why one page, and why not longer",
+        paragraphs: [
+          "A fifteen-page policy is read once by the person who wrote it. An unread policy is worse than none, because it creates the impression of control while the actual behaviour goes unmanaged.",
+          "The test is whether a new joiner can read it in three minutes and know what to do on their first day. If it needs a training session to explain, it is too long.",
+        ],
+      },
+      {
+        heading: "What it must cover under Kenyan law",
+        paragraphs: [
+          "The Data Protection Act 2019 governs personal data, and those obligations apply regardless of which tool processed it. Your policy needs to be explicit that personal data about identifiable people does not go into a public AI tool: names, phone numbers, ID numbers, addresses, medical details, staff records, learner records.",
+          "Children's data warrants a stricter line, and organisations working with young people should say so separately rather than relying on the general rule.",
+          "If your organisation has a data protection officer, name them in the policy as the person to ask. If it does not, name whoever owns the decision anyway. A policy with no named human is a policy with no route for edge cases.",
+        ],
+      },
+      {
+        heading: "The five sections a working policy needs",
+        paragraphs: [
+          "What tools are approved, and on which accounts. Be specific about the difference between a personal free account and a business tier, because most staff do not know that the terms differ, and that distinction is doing most of the work in your risk position.",
+          "What never goes in. The short list above, plus client-confidential material, unpublished commercial information, and credentials of any kind.",
+          "What good use looks like. Policies that only prohibit get ignored, because the tool genuinely helps. Say what people should use it for: drafting, summarising, restructuring, checking, generating options.",
+          "Who checks the output, and against what. Nothing goes out unverified. Name the standard: facts checked against source, nothing asserted that the author cannot defend.",
+          "Who to ask. One named person, and a norm that asking is welcome rather than an admission of ignorance.",
+        ],
+      },
+      {
+        heading: "Teach the substitution, not just the prohibition",
+        paragraphs: [
+          "The most common failure is a policy so strict that staff quietly ignore it, because the tool saves them an hour and the rule feels absolute.",
+          "Include the workaround explicitly: strip the identifying detail and keep the shape of the task. Client A instead of the client's name. Representative figures instead of the real ones. Staff get the same help with almost none of the exposure, and you get a rule people can actually comply with.",
+          "A policy that offers a legitimate route is followed. One that only forbids gets routed around.",
+        ],
+      },
+      {
+        heading: "The test that covers what the list misses",
+        paragraphs: [
+          "No list anticipates every case, so give people a judgement test for anything not covered: would you be comfortable if this text appeared in a screenshot on a public forum, attributed to this organisation?",
+          "It is blunt and it works, because it moves the decision from a rule nobody memorised to an instinct everyone already has.",
+        ],
+      },
+      {
+        heading: "Where to put it and how to keep it alive",
+        paragraphs: [
+          "Not in a shared drive folder. Pin it in the channel where the team already works, and put it in the onboarding pack. If it is somewhere people have to go looking, it does not exist.",
+          "Review it every six months. The tools change, your team finds new uses, and the edge cases people asked about should be written back into the document so the same question is not answered four times.",
+        ],
+      },
+      {
+        heading: "The mistakes that make policies fail",
+        paragraphs: [
+          "Written by legal alone, so it manages risk and gives no guidance on use. Staff read it as a ban and ignore it.",
+          "Written by IT alone, so it lists approved software and says nothing about judgement or quality.",
+          "Banning AI outright. This does not stop use; it moves it to personal devices where you have no visibility at all, which is strictly worse than a managed position.",
+          "Never mentioning it again after the launch email.",
+        ],
+      },
+      {
+        heading: "If you would rather not write it yourselves",
+        paragraphs: [
+          "Building this document is part of the AkiliNest Custom Playbook, and Session 1 of our 6-Session Corporate AI Program establishes exactly this: company policy, data classification, and the specific scenarios that are out of bounds for your organisation.",
+          "Teams usually find the conversation easier with an outside facilitator, because it stops being about who has been doing it wrong and becomes a decision the group makes together.",
+          "But this article is genuinely the agenda. Take an afternoon and write it yourselves if you would rather.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-choose-ai-training-provider-kenya",
+    title: "How to choose an AI training provider in Kenya",
+    description:
+      "Nine questions that separate providers who change how a team works from providers who deliver a good day out. Useful whoever you end up hiring.",
+    audience: "workplace",
+    date: "2026-09-01",
+    readTime: "9 min",
+    sections: [
+      {
+        paragraphs: [
+          "There are more AI training providers in Kenya every month, and the marketing has converged to the point of uselessness. Practical. Hands-on. Real-world. Built for African teams. Everyone says the same six things.",
+          "These are the questions we would ask. We have tried to write them so they work on us as well as on everyone else, and we say plainly where our own answer is a weakness.",
+        ],
+      },
+      {
+        heading: "1. What exists at the end that did not exist before?",
+        paragraphs: [
+          "The single most useful question. A provider who has thought about outcomes answers with artefacts: a prompt library, documented workflows, a written AI policy, quality checklists, measured baselines.",
+          "A provider who has not answers with adjectives. Your team will be confident, empowered, AI-ready. None of that can be handed to someone who joins in March.",
+        ],
+      },
+      {
+        heading: "2. Is the material built on our work or on examples?",
+        paragraphs: [
+          "Ask them to describe how they would handle one specific recurring task from your week. A provider who builds on client material can do this in the conversation. One who runs a fixed curriculum will steer back to their module list.",
+          "Neither is wrong, but they are different products at different prices. A fixed curriculum is fine for general literacy. It will not fix a bottleneck.",
+        ],
+      },
+      {
+        heading: "3. How many people per facilitator, and is it one team?",
+        paragraphs: [
+          "Group size is where a low price usually comes from. Forty people in a room with one facilitator is a lecture, whatever it says on the invoice.",
+          "Ask also whether they want one team or a mixed room. Mixed rooms are easier to fill and much harder to make useful, because the work everyone brings has nothing in common.",
+        ],
+      },
+      {
+        heading: "4. What happens in the month after?",
+        paragraphs: [
+          "This is where adoption dies. People return to a full inbox and revert to how they worked before, and by week three the workshop is a memory.",
+          "Ask what support exists after delivery and whether it costs extra. A provider with no answer is selling an event.",
+        ],
+      },
+      {
+        heading: "5. Are they tied to one vendor?",
+        paragraphs: [
+          "Some providers are effectively resellers, and the training routes towards the tool they are certified in. That can still be useful, but you should know it going in.",
+          "Ask directly: which tools will we cover, and do you have a commercial relationship with any of them? Then ask what they would say if the right answer for a task is a tool they do not sell.",
+        ],
+      },
+      {
+        heading: "6. How do they handle data and privacy?",
+        paragraphs: [
+          "You will be putting real work in front of them, and their material will shape what your staff paste into tools for the next two years.",
+          "Ask what they will do with the documents you share, whether sessions use free or business tiers, and how they teach the Data Protection Act 2019 obligations. A provider who has not thought about this will teach your team habits you later have to undo.",
+        ],
+      },
+      {
+        heading: "7. Can they say what they are not good at?",
+        paragraphs: [
+          "A soft question that tells you a lot. Everyone can list strengths. A provider who can tell you which engagements they turn down, or where another approach would serve you better, is describing a real practice rather than a sales page.",
+          "For us: we are not the right choice if you want a certification programme or a large open cohort. We work with one team at a time on their own work, and that is a worse fit for organisations who mainly need credentials.",
+        ],
+      },
+      {
+        heading: "8. What proof do they have, and how specific is it?",
+        paragraphs: [
+          "Client logos are the weakest form of proof, because a logo does not tell you what was delivered or whether it worked. A named result with a mechanism is stronger: this team, this task, this measurement before and after.",
+          "Be equally sceptical of large round productivity numbers with no method attached. Ask how it was measured, and who measured it.",
+          "Where we stand: AkiliNest is a young company, and we do not have a long client list to show you. We were selected for H.E.R.O. 2026, one of 20 startups from 324 applications across 23 countries, and we have been running AI programmes with young people longer than we have with teams. If a track record of enterprise delivery is your main criterion, weigh that honestly.",
+        ],
+      },
+      {
+        heading: "9. Do they measure anything?",
+        paragraphs: [
+          "Most training is never evaluated, which is why the same organisations buy it repeatedly with no idea whether it worked.",
+          "Ask whether they establish a baseline before training and re-measure afterwards. If they do not, you will have no way of judging the result other than how people felt on the day.",
+          "Our programme measures 1 to 2 tasks per department in Session 1 and re-measures them in Session 5, so the number you end up quoting internally is yours.",
+        ],
+      },
+      {
+        heading: "The shortest version",
+        paragraphs: [
+          "If you only ask two questions, ask what exists at the end that did not exist before, and what happens in the month after. Those two separate providers who change how a team works from providers who deliver a good day out.",
+          "If you would like to put these questions to us, tell us your team size and what fills their week.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "corporate-ai-training-cost-kenya",
+    title: "What does corporate AI training cost in Kenya?",
+    description:
+      "What published prices in the Kenyan market actually look like, what drives the number up or down, and what to compare before you commit.",
+    audience: "workplace",
+    date: "2026-09-01",
+    readTime: "8 min",
+    sections: [
+      {
+        paragraphs: [
+          "This is the question every leadership team asks second, straight after deciding AI training is probably worth doing. It is also the one most providers avoid answering until they have you on a call.",
+          "We do not publish a rate card either, and further down we explain why. But you should not have to go into a conversation with no idea what the market looks like, so here is what actually drives the number.",
+        ],
+      },
+      {
+        heading: "What the Kenyan market currently looks like",
+        paragraphs: [
+          "A few providers publish prices. Engagements described as a readiness audit or assessment tend to sit at the lower end. Programme-style engagements that produce a shared operating framework sit higher. Cohort-based training for a whole team sits higher again.",
+          "As a rough orientation, published Kenyan corporate AI offers in 2026 range from roughly KES 80,000 for a short team programme to KES 350,000 and above for a full cohort. Anything materially below that band is usually a single half-day session, and anything materially above usually includes ongoing consulting.",
+          "Treat that as a shape rather than a quote. Two engagements at the same price can differ enormously in what they leave behind.",
+        ],
+      },
+      {
+        heading: "The five things that actually move the price",
+        paragraphs: [
+          "How many people, and whether they are in one team. Training one department on their shared work costs less per head and works better than training forty people from nine departments who have nothing in common.",
+          "How much customisation. Generic material delivered well is cheaper. Material rebuilt around your documents, your templates and your industry costs more and is the reason anything survives the workshop.",
+          "How many sessions, and over what period. A single day is the cheapest thing anyone can sell you. It is also the format most likely to leave no trace by the following month.",
+          "Whether anything is written down. A programme that produces an internal policy, a prompt library or a set of standards costs more than one that produces a slide deck, because someone has to write it.",
+          "Whether there is follow-up. Support after delivery is the most commonly cut item and the most commonly regretted one.",
+        ],
+      },
+      {
+        heading: "The cheapest option is usually the most expensive",
+        paragraphs: [
+          "A half-day generic workshop for a large group is the lowest number on any quote sheet. It is also the format with the worst record: people enjoy it, nothing changes, and six months later the organisation concludes AI training does not work.",
+          "The real cost of that is not the fee. It is the year you spend before anyone is willing to try again.",
+          "If budget is genuinely tight, the better move is to train one team properly rather than the whole organisation superficially. One department with working AI workflows becomes the internal proof that justifies the next round.",
+        ],
+      },
+      {
+        heading: "What to compare, not just the number",
+        paragraphs: [
+          "Ask every provider the same four questions and the quotes become comparable.",
+          "What will exist at the end that did not exist before? A prompt library, a written policy, documented workflows, measured baselines. If the answer is skills and awareness, there is nothing to hand to the next person who joins.",
+          "How many people per facilitator, and is it one team or a mixed room?",
+          "Is the material built on our work or on examples? Ask to see how they would handle one of your actual recurring tasks.",
+          "What happens in the month after? Adoption dies in that month, and support in it is worth more than an extra day of training.",
+        ],
+      },
+      {
+        heading: "Why we scope rather than publish",
+        paragraphs: [
+          "A published price forces the provider to design one programme and sell it to everyone, because that is the only way the number stays true. That works for a fixed catalogue course. It does not work when the whole value is that the sessions are built on your material.",
+          "So we scope on a discovery call: how many people, in which teams, what work repeats, what must never go near a tool, and what you want to be different in ninety days. Then we give you a figure and exactly what it covers.",
+          "It also means we will tell you when a smaller engagement is the right one. A team of eight does not need what a bank needs, and quoting them the same thing would be dishonest.",
+        ],
+      },
+      {
+        heading: "What you get for the money with us",
+        paragraphs: [
+          "The AkiliNest 6-Session Corporate AI Program runs as six live sessions with support between them. Session 1 measures baseline tasks so there is a before. Session 5 re-measures them, so the hours-saved figure is yours rather than a claim from our marketing.",
+          "You keep the prompt library, the documented workflows, the quality checklists, the written AI policy, and a 90-day scale roadmap with named owners.",
+          "Tell us your team size and what fills their week, and we will tell you the number.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "ai-data-safety-rules-for-teams-kenya",
     title: "What should a workplace team never put into a public AI tool?",
     description:
