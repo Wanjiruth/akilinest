@@ -2,10 +2,20 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
 import { TEAM_CTA_LABEL, TEAM_CTA_LABEL_SHORT } from "@/content/teams";
 
+/**
+ * Three audiences, then the umbrella. Kids and Youth are the people we serve;
+ * Teams is where the organisations that commission the work go, so it carries
+ * the corporate, educator and partnership pathways beneath it.
+ *
+ * "For Kids" points at /kids-ai-bootcamps rather than a tidier /for-kids. The
+ * label changed, the URL did not: it is the page that ranks hardest, and there
+ * is no reason to hand that back for symmetry with its neighbours.
+ */
 const navLinks = [
   { name: "Home", href: "/" },
-  { name: "For Teams", href: "/teams" },
-  { name: "Kids Bootcamps", href: "/kids-ai-bootcamps" },
+  { name: "For Kids", href: "/kids-ai-bootcamps" },
+  { name: "For Youth", href: "/for-youth" },
+  { name: "Teams", href: "/teams" },
   { name: "Insights", href: "/insights" },
   { name: "About", href: "/about" },
   { name: "Contact", href: "/contact" },

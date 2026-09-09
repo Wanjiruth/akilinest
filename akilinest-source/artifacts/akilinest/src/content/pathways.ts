@@ -177,6 +177,26 @@ export const teamPathways = [
     cta: "Explore Educator Solutions",
     href: "/teams/educators",
   },
+  {
+    key: "youth",
+    number: "3",
+    name: "Youth Programmes",
+    focus: "Practical AI capability for learning, work, career development and enterprise.",
+    who: "Young people entering a labour market where AI is part of how organisations research, communicate, create and get work done, and the institutions that reach them.",
+    offer: "AI for work, employability, learning, career exploration and entrepreneurship, delivered as cohorts with partner organisations.",
+    cta: "Explore Youth Programmes",
+    href: "/for-youth",
+  },
+  {
+    key: "organisations",
+    number: "4",
+    name: "Partner Organisations",
+    focus: "Programmes designed and implemented around a specific community and its needs.",
+    who: "Organisations working on education, youth development, employability, entrepreneurship, digital inclusion and career development, who need a delivery partner rather than a supplier.",
+    offer: "Programme design, curriculum development, implementation, capacity building, community engagement, and learning and impact.",
+    cta: "Explore Partnerships",
+    href: "/teams/organisations",
+  },
 ] as const;
 
 /**

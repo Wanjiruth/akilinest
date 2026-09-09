@@ -8,6 +8,7 @@ import VideoEmbed from "@/components/VideoEmbed";
 import { asset, IMAGES } from "@/lib/images";
 import { CAMPS_ANNOUNCED, VENUE } from "@/content/events";
 import { KIDS_QUOTE, kidsDomains, kidsStages } from "@/content/kids";
+import { kidsCapabilities } from "@/content/positioning";
 import { canonicalUrl } from "@/lib/seo";
 
 const stages = [
@@ -135,6 +136,43 @@ export default function KidsBootcamps() {
           </div>
         </section>
       )}
+
+      {/* FOUNDATIONS */}
+      <section className="bg-[#F9F5EE] px-6 md:px-14 py-20 md:py-24">
+        <div className="max-w-6xl mx-auto">
+          <Reveal>
+            <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-[#0B4D5F] mb-4 block font-sans">
+              What children build here
+            </span>
+            <h2 className="font-serif text-[clamp(1.9rem,3.8vw,3.2rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-5 max-w-2xl">
+              Build the foundations.
+            </h2>
+            <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-4 font-sans">
+              Children do not need to be prepared for a specific job yet. They need the underlying
+              capabilities that will help them navigate a world where technology and AI are
+              increasingly present.
+            </p>
+            <p className="text-base text-[#4A4860] max-w-2xl leading-relaxed mb-12 font-sans">
+              AkiliNest gives children opportunities to:
+            </p>
+          </Reveal>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {kidsCapabilities.map((capability, i) => (
+              <Reveal key={capability.title} delay={i * 70}>
+                <div className="bg-white border border-black/8 rounded-2xl p-7 h-full">
+                  <h3 className="font-serif text-xl font-bold text-[#0D0C18] mb-2">
+                    {capability.title}
+                  </h3>
+                  <p className="text-sm text-[#4A4860] leading-relaxed font-sans">
+                    {capability.desc}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* PROGRAMME STAGES */}
       <section className="bg-[#0D0C18] px-6 md:px-14 py-20 md:py-24">

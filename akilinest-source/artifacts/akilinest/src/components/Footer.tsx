@@ -4,7 +4,9 @@ import { TEAM_CTA_LABEL } from "@/content/teams";
 
 const footerLinks = {
   teams: [
-    { label: "AkiliNest Teams", href: "/teams" },
+    { label: "AI for youth", href: "/for-youth" },
+    { label: "All four pathways", href: "/teams" },
+    { label: "Partner organisations", href: "/teams/organisations" },
     { label: "Corporate teams", href: "/teams/corporate" },
     { label: "Educator teams", href: "/teams/educators" },
     { label: "Book a discovery call", href: "/contact" },
@@ -44,11 +46,12 @@ export default function Footer() {
               />
             </Link>
             <p className="font-serif text-lg md:text-xl font-bold text-white/90 leading-snug mb-3">
-              Practical AI upskilling for Kenyan teams.
+              Preparing young people for an AI-shaped world.
             </p>
             <p className="text-sm text-white/35 leading-relaxed font-sans">
-              AI workflows and responsible everyday use for workplace and educator teams, plus
-              creative AI bootcamps for young people aged 8 to 17.
+              An education and youth-development organisation in Nairobi: foundations for children
+              aged 8 to 17, practical AI capability for youth, and programmes designed and
+              delivered with partner organisations.
             </p>
           </div>
 
@@ -64,7 +67,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-10 mb-14">
           <div>
             <h5 className="text-[10px] font-bold tracking-[1.5px] uppercase text-white/30 mb-5 font-sans">
-              For Teams
+              Youth &amp; Organisations
             </h5>
             <div className="flex flex-col gap-1">
               {footerLinks.teams.map((link) => (
@@ -81,7 +84,7 @@ export default function Footer() {
 
           <div>
             <h5 className="text-[10px] font-bold tracking-[1.5px] uppercase text-white/30 mb-5 font-sans">
-              Kids Bootcamps
+              For Kids
             </h5>
             <div className="flex flex-col gap-1">
               {footerLinks.kids.map((link) => (

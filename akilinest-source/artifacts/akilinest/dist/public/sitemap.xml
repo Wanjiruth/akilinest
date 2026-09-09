@@ -16,6 +16,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://akilinest.co.ke/for-youth</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/teams/organisations</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://akilinest.co.ke/teams/corporate</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -96,6 +106,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://akilinest.co.ke/insights/ai-usage-policy-kenyan-organisations</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/insights/how-to-choose-ai-training-provider-kenya</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/insights/corporate-ai-training-cost-kenya</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://akilinest.co.ke/insights/ai-data-safety-rules-for-teams-kenya</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -121,31 +146,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://akilinest.co.ke/blog/is-ai-safe-for-my-child-nairobi</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/top-5-holiday-camps-nairobi-2026-future-skills</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/what-age-should-kids-start-learning-ai-akilnest</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/a-day-at-akilnest-what-children-learn</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/how-to-help-child-think-creatively-with-ai</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://akilinest.co.ke/blog/is-chatgpt-safe-for-my-child</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -156,67 +156,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://akilinest.co.ke/blog/what-is-my-child-doing-on-ai</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/ai-chatbots-inappropriate-kids</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/will-ai-harm-critical-thinking</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/best-ai-tools-kids-learning</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/extracurriculars-nairobi-confidence</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/after-school-nairobi-child-mind</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/creative-classes-nairobi-think</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/weekend-activities-nairobi-smarter</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/raise-confident-kids-kenya</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/shy-child-find-voice-nairobi</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/kids-not-interested-school-nairobi</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/parenting-digital-age-africa</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/cbc-promises-vs-reality</loc>
+    <loc>https://akilinest.co.ke/blog/what-age-should-kids-start-learning-ai-akilnest</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -226,7 +166,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://akilinest.co.ke/blog/school-principals-ai-question</loc>
+    <loc>https://akilinest.co.ke/blog/kes-investment-future-proof-mind</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/blog/best-ai-tools-kids-learning</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/blog/top-5-holiday-camps-nairobi-2026-future-skills</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -236,27 +186,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://akilinest.co.ke/blog/coding-certificate-wont-matter-2030</loc>
+    <loc>https://akilinest.co.ke/blog/how-to-help-child-think-creatively-with-ai</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://akilinest.co.ke/blog/african-stack-for-kids</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/50-nairobi-parents-ai-era</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/mom-google-says-to-mom-i-disagree</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/blog/kes-investment-future-proof-mind</loc>
+    <loc>https://akilinest.co.ke/blog/parenting-digital-age-africa</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

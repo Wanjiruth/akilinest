@@ -27,7 +27,7 @@ export default function Teams() {
               AkiliNest Teams
             </span>
             <h1 className="font-serif text-[clamp(2.2rem,5vw,4rem)] font-bold leading-[1.05] tracking-tight text-[#0D0C18] mb-6 max-w-3xl">
-              AI training and upskilling for teams in Kenya.
+              AI training and youth programmes for organisations in Kenya.
             </h1>
 
             <h2 className="font-serif text-[clamp(1.3rem,2.4vw,1.9rem)] font-bold text-[#0B4D5F] leading-snug mb-6 max-w-2xl">
@@ -42,8 +42,8 @@ export default function Teams() {
             <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-9 font-sans">
               At AkiliNest we bridge that gap. We do not teach abstract theory or sell one-off
               software subscriptions. We build practical, structured operating systems and hands-on
-              training tracks tailored for two distinct environments: enterprises driving commercial
-              growth, and educators shaping the future of learning.
+              training tracks, and we design and implement youth programmes with the organisations
+              already working alongside young people.
             </p>
             <a
               href="#pathways"
@@ -91,14 +91,14 @@ export default function Teams() {
               Choose your pathway
             </span>
             <h2 className="font-serif text-[clamp(1.9rem,3.6vw,3rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-4 max-w-2xl">
-              Which AI training pathway fits your organisation?
+              Which AkiliNest pathway fits your organisation?
             </h2>
             <p className="text-base text-[#4A4860] max-w-xl mb-12 font-sans leading-relaxed">
               Select the pathway below to see how we partner with your organisation.
             </p>
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
             {teamPathways.map((p, i) => (
               <Reveal key={p.key} delay={i * 80}>
                 <div className="bg-white border border-black/8 rounded-3xl p-8 md:p-10 h-full flex flex-col">

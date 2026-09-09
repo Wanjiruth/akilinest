@@ -17,18 +17,28 @@
  */
 export const PAGE_SEO = {
   "/": {
-    title: "AI Training in Kenya for Teams & Kids | AkiliNest",
+    title: "Preparing Young People for an AI-Shaped World | AkiliNest",
     description:
-      "Practical AI training in Kenya for workplace teams, educator teams and young people. AkiliNest helps people build useful AI skills and workflows for real work and learning.",
-    keywords: ["AI training Kenya", "AI upskilling Kenya", "AI training Nairobi", "AI bootcamp Kenya"],
-    h1: "Practical AI training in Kenya, for teams and for kids.",
+      "AkiliNest is an education and youth-development organisation in Kenya. Foundations for children aged 8 to 17, practical AI capability for youth, and programme partnerships for organisations.",
+    keywords: [
+      "youth development Kenya",
+      "AI education Kenya",
+      "AI training Kenya",
+      "AI bootcamp Kenya",
+    ],
+    h1: "Preparing young people for an AI-shaped world.",
   },
   "/about": {
-    title: "About AkiliNest | Practical AI Upskilling in Kenya",
+    title: "About AkiliNest | Education & Youth Development in Kenya",
     description:
-      "AkiliNest helps workplace and educator teams in Kenya use AI well, and runs creative AI bootcamps for young people aged 8 to 17. Based in Nairobi.",
-    keywords: ["AkiliNest", "AI upskilling Kenya", "AI training Kenya", "about AkiliNest"],
-    h1: "We help people in Kenya work and learn well with AI.",
+      "AkiliNest is an education and youth-development organisation based in Nairobi, working across AI literacy, career development and youth empowerment through practical, project-based learning.",
+    keywords: [
+      "AkiliNest",
+      "youth development organisation Kenya",
+      "AI literacy Kenya",
+      "about AkiliNest",
+    ],
+    h1: "Young people deserve more than access to technology.",
   },
   "/ai-training-kenya": {
     title: "AI Training in Kenya | Corporate, Teacher & Kids | AkiliNest",
@@ -158,16 +168,40 @@ export const PAGE_SEO = {
     h1: "Kids AI programme stages, ages 8 to 17.",
   },
   "/teams": {
-    title: "AI Training for Teams in Kenya | Corporate & Educator | AkiliNest",
+    title: "AI Training & Youth Programmes for Organisations in Kenya | AkiliNest",
     description:
-      "AI training for teams in Kenya, for two audiences: workplace teams and educator teams. Compare the corporate and educator programmes, readiness audits and applied cohorts.",
+      "Four pathways for organisations in Kenya: corporate AI training, educator AI training, youth AI capability cohorts, and programme partnerships for education and youth development.",
     keywords: [
       "corporate AI training Kenya",
       "AI training for teams Kenya",
+      "youth programmes Kenya",
       "AI upskilling Kenya",
-      "AI workshop Nairobi",
     ],
-    h1: "AI training and upskilling for teams in Kenya.",
+    h1: "AI training and youth programmes for organisations in Kenya.",
+  },
+  "/teams/organisations": {
+    title: "Youth Programme Design & Implementation Partner in Kenya | AkiliNest",
+    description:
+      "AkiliNest partners with organisations working on education, employability, entrepreneurship and digital inclusion in Kenya: programme design, curriculum development, implementation and capacity building.",
+    keywords: [
+      "youth programme partner Kenya",
+      "education programme design Kenya",
+      "curriculum development Kenya",
+      "youth development organisation Kenya",
+    ],
+    h1: "Helping organisations prepare young people for what comes next.",
+  },
+  "/for-youth": {
+    title: "AI Skills for Youth in Kenya | Work, Employability & Enterprise | AkiliNest",
+    description:
+      "Practical AI capabilities for young people in Kenya: AI for work, employability, learning, career exploration and entrepreneurship. Cohorts run with partner organisations.",
+    keywords: [
+      "AI skills for youth Kenya",
+      "youth employability Kenya",
+      "AI training for young people Nairobi",
+      "AI for entrepreneurship Kenya",
+    ],
+    h1: "AI capabilities for work, opportunity and everyday life.",
   },
   "/teams/corporate": {
     title: "Corporate AI Training in Kenya | Enterprise Solutions | AkiliNest",

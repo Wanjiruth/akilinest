@@ -14,6 +14,8 @@ import Teams from "@/pages/Teams";
 import AiTrainingKenya from "@/pages/AiTrainingKenya";
 import TeamsEducators from "@/pages/TeamsEducators";
 import TeamsCorporate from "@/pages/TeamsCorporate";
+import ForYouth from "@/pages/ForYouth";
+import TeamsOrganisations from "@/pages/TeamsOrganisations";
 import KidsBootcamps from "@/pages/KidsBootcamps";
 import Hero2026 from "@/pages/Hero2026";
 import Insights from "@/pages/Insights";
@@ -55,8 +57,10 @@ function AppRouter() {
           <Route path="/ai-training-kenya" component={AiTrainingKenya} />
           <Route path="/teams/educators" component={TeamsEducators} />
           <Route path="/teams/corporate" component={TeamsCorporate} />
+          <Route path="/teams/organisations" component={TeamsOrganisations} />
           <Route path="/teams" component={Teams} />
           <Route path="/kids-ai-bootcamps" component={KidsBootcamps} />
+          <Route path="/for-youth" component={ForYouth} />
           <Route path="/hero-2026" component={Hero2026} />
           <Route path="/insights" component={Insights} />
           <Route path="/insights/:slug" component={InsightPost} />

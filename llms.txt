@@ -1,32 +1,42 @@
 # AkiliNest
 
-> Practical AI upskilling for workplace and educator teams in Kenya, and creative AI bootcamps for young people aged 8 to 17. Based in Nairobi.
+> An education and youth-development organisation in Nairobi, Kenya, helping young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world.
 
-AkiliNest runs two programmes. For organisations, we help workplace and educator teams turn AI into practical workflows, better output and responsible everyday use, through the AI Workflow Bootcamp and related engagements. For families, we run creative AI bootcamps where children aged 8 to 17 build original projects with AI and digital tools across four stages: Sprouts (8-10), Explorers (11-12), Builders (13-14) and Innovators (15-17).
+AkiliNest serves three audiences, because what a nine-year-old needs from AI and what a twenty-two-year-old needs from it are not the same thing.
 
-AI use is running ahead of formal AI training. AkiliNest exists to close that gap on both sides.
+For children aged 8 to 17, we build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology. This runs as creative AI bootcamps across four stages: Sprouts (8-10), Explorers (11-12), Builders (13-14) and Innovators (15-17).
+
+For youth, we build practical AI capabilities for learning, work, career development, entrepreneurship and everyday life. AI should amplify a young person's capability, not replace their thinking.
+
+For organisations, we design and implement education and youth programmes that respond to changing skills, employment and technology needs, and we run practical AI training for workplace and educator teams.
+
+The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of workers' existing skill sets may be transformed or become outdated by 2030. Access to AI tools is only one part of the equation: young people also need to know how to use AI well, how to think alongside it, how to prepare for changing opportunities, and how to turn knowledge into capability.
 
 AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbit, one of 20 startups selected from 324 applications across 23 countries.
 
-## For Teams
-- AI training in Kenya: https://akilinest.co.ke/ai-training-kenya
-- AI upskilling for teams: https://akilinest.co.ke/teams
-- Corporate and enterprise solutions: https://akilinest.co.ke/teams/corporate
-- AI training for educator teams and teachers: https://akilinest.co.ke/teams/educators
-- Book a team discovery call: https://akilinest.co.ke/contact
-
-## For Families
-- Creative AI bootcamps for kids aged 8-17: https://akilinest.co.ke/kids-ai-bootcamps
+## For Kids
+- Creative AI bootcamps for children aged 8-17: https://akilinest.co.ke/kids-ai-bootcamps
 - Programme stages: https://akilinest.co.ke/programme
 - Camps and events: https://akilinest.co.ke/events
 - Parent Intelligence Series: https://akilinest.co.ke/pis
 - Parents' guide: https://akilinest.co.ke/parents-guide
+- Parent guides and articles: https://akilinest.co.ke/blog
+
+## For Youth
+- Practical AI capability for work, opportunity and everyday life: https://akilinest.co.ke/for-youth
+
+## For Organisations
+- All four pathways: https://akilinest.co.ke/teams
+- Programme design and implementation partnerships: https://akilinest.co.ke/teams/organisations
+- Corporate and enterprise AI training: https://akilinest.co.ke/teams/corporate
+- AI training for educator teams and teachers: https://akilinest.co.ke/teams/educators
+- AI training in Kenya: https://akilinest.co.ke/ai-training-kenya
+- Book a discovery call: https://akilinest.co.ke/contact
 
 ## Company
 - About AkiliNest: https://akilinest.co.ke/about
-- Insights for teams: https://akilinest.co.ke/insights
+- Insights: https://akilinest.co.ke/insights
 - H.E.R.O. 2026 selection: https://akilinest.co.ke/hero-2026
-- Parent guides and articles: https://akilinest.co.ke/blog
 - FAQ: https://akilinest.co.ke/faq
 - Contact: https://akilinest.co.ke/contact
 

@@ -25,7 +25,7 @@ export const ORG = {
   email: "akilinest@gmail.com",
   telephone: "+254702820845",
   description:
-    "AkiliNest provides practical AI upskilling for workplace and educator teams in Kenya, and creative AI bootcamps for young people aged 8 to 17.",
+    "AkiliNest is an education and youth-development organisation in Nairobi, Kenya. It builds foundations for children aged 8 to 17, practical AI capability for youth, and designs and implements education and youth programmes with partner organisations.",
   sameAs: ["https://www.linkedin.com/company/akilinest/", "https://wa.me/254702820845"],
 };
 

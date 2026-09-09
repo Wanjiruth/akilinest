@@ -6,6 +6,18 @@ import TeamCTA from "@/components/TeamCTA";
 import { asset, IMAGES } from "@/lib/images";
 import { HERO_2026 } from "@/content/hero2026";
 import { VENUE } from "@/content/events";
+import { ANCHOR, audiences } from "@/content/positioning";
+
+/**
+ * What young people deserve, said as four short lines. Kept as data so the
+ * page renders them on one rhythm rather than four hand-spaced paragraphs.
+ */
+const deserve = [
+  "The knowledge to understand it.",
+  "The judgement to use it well.",
+  "The confidence to create with it.",
+  "And the opportunity to benefit from it.",
+] as const;
 
 const beliefs = [
   {
@@ -14,7 +26,7 @@ const beliefs = [
   },
   {
     title: "People stay responsible for the output",
-    desc: "AI can draft, summarise and suggest. Deciding what is accurate, fair and worth sending stays with the person whose name is on it.",
+    desc: "AI can draft, summarise and suggest. Deciding what is accurate, fair and worth sending stays with the person whose name is on it, whether that person is running a department or in Year 6.",
   },
   {
     title: "Practise on real work",
@@ -40,68 +52,67 @@ export default function About() {
             <span className="text-[11px] font-bold tracking-[2px] uppercase text-[#0B4D5F] mb-6 block font-sans">
               About AkiliNest
             </span>
-            <h1 className="font-serif text-[clamp(2.2rem,5vw,4rem)] font-bold leading-[1.05] tracking-tight text-[#0D0C18] mb-6 max-w-3xl">
-              We help people in Kenya work and learn well with AI.
+            <h1 className="font-serif text-[clamp(2.2rem,5vw,4rem)] font-bold leading-[1.05] tracking-tight text-[#0D0C18] mb-8 max-w-3xl">
+              Young people deserve more than access to technology.
             </h1>
-            <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed font-sans">
-              AkiliNest is a Nairobi company doing two related things: helping workplace and
-              educator teams build practical AI workflows, and running creative AI bootcamps for
-              young people aged 8 to 17.
-            </p>
+            <div className="max-w-2xl space-y-2 mb-9">
+              {deserve.map((line) => (
+                <p
+                  key={line}
+                  className="font-serif text-[clamp(1.1rem,2.2vw,1.6rem)] font-bold text-[#4A4860] leading-snug"
+                >
+                  {line}
+                </p>
+              ))}
+            </div>
+            <blockquote className="border-l-2 border-[#E8693A] pl-6 max-w-2xl">
+              <p className="text-base md:text-lg text-[#0D0C18] leading-relaxed font-sans font-semibold">
+                {ANCHOR}
+              </p>
+            </blockquote>
           </Reveal>
         </div>
       </section>
 
-      {/* TWO PATHS */}
+      {/* HOW WE WORK ACROSS THE AGES */}
       <section className="bg-white px-6 md:px-14 py-20 md:py-24">
         <div className="max-w-6xl mx-auto">
           <Reveal>
             <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-[#0B4D5F] mb-4 block font-sans">
               What we do
             </span>
-            <h2 className="font-serif text-[clamp(1.9rem,3.6vw,3rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-12 max-w-2xl">
-              One company, two groups of people.
+            <h2 className="font-serif text-[clamp(1.9rem,3.6vw,3rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-5 max-w-2xl">
+              One organisation, three points in a young life.
             </h2>
+            <p className="text-base text-[#4A4860] max-w-2xl mb-12 font-sans leading-relaxed">
+              AkiliNest works across education, AI literacy, career development and youth
+              empowerment, through practical, project-based learning. Children build foundations.
+              Young people build capability they can use. Organisations reach both at a scale we
+              could not reach alone.
+            </p>
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <Reveal>
-              <div className="bg-[#F9F5EE] border border-black/8 rounded-3xl p-8 md:p-9 h-full flex flex-col">
-                <h3 className="font-serif text-2xl font-bold text-[#0D0C18] mb-3">Teams</h3>
-                <p className="text-sm text-[#4A4860] leading-relaxed mb-7 flex-1 font-sans">
-                  We work with workplace and educator teams to find where AI is genuinely useful,
-                  build workflows around their real tasks, and set shared standards for quality and
-                  responsible use.
-                </p>
-                <Link
-                  href="/teams"
-                  className="inline-flex items-center gap-2 text-sm font-bold text-[#0D0C18] hover:text-[#E8693A] transition-colors font-sans group self-start"
-                >
-                  AI upskilling for teams
-                  <span className="w-6 h-px bg-current transition-all group-hover:w-10" />
-                </Link>
-              </div>
-            </Reveal>
-
-            <Reveal delay={80}>
-              <div className="bg-[#F9F5EE] border border-black/8 rounded-3xl p-8 md:p-9 h-full flex flex-col">
-                <h3 className="font-serif text-2xl font-bold text-[#0D0C18] mb-3">
-                  Young people
-                </h3>
-                <p className="text-sm text-[#4A4860] leading-relaxed mb-7 flex-1 font-sans">
-                  Our creative AI bootcamps give children aged 8 to 17 hands-on experience with AI
-                  and digital tools, working through four stages from first ideas to finished
-                  projects they can explain themselves.
-                </p>
-                <Link
-                  href="/kids-ai-bootcamps"
-                  className="inline-flex items-center gap-2 text-sm font-bold text-[#0D0C18] hover:text-[#E8693A] transition-colors font-sans group self-start"
-                >
-                  Kids AI bootcamps
-                  <span className="w-6 h-px bg-current transition-all group-hover:w-10" />
-                </Link>
-              </div>
-            </Reveal>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {audiences.map((audience, i) => (
+              <Reveal key={audience.key} delay={i * 80}>
+                <div className="bg-[#F9F5EE] border border-black/8 rounded-3xl p-8 h-full flex flex-col">
+                  <h3 className="font-serif text-2xl font-bold text-[#0D0C18] mb-3">
+                    {audience.name}
+                  </h3>
+                  <p className="text-sm text-[#4A4860] leading-relaxed mb-7 flex-1 font-sans">
+                    {audience.desc}
+                  </p>
+                  <Link
+                    href={audience.href}
+                    data-testid={`link-about-${audience.key}`}
+                    className="inline-flex items-center gap-2 text-sm font-bold text-[#0D0C18] hover:text-[#E8693A] transition-colors font-sans group self-start"
+                  >
+                    {audience.cta}
+                    <span className="w-6 h-px bg-current transition-all group-hover:w-10" />
+                  </Link>
+                </div>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>

@@ -785,3 +785,15 @@ export const blogPosts: BlogPost[] = [
     ],
   },
 ];
+
+export function getPostBySlug(slug: string): BlogPost | undefined {
+  return blogPosts.find((p) => p.slug === slug);
+}
+
+export function getFeaturedPosts(): BlogPost[] {
+  return blogPosts.filter((p) => p.featured);
+}
+
+export function getPostsByCategory(category: BlogPost["category"]): BlogPost[] {
+  return blogPosts.filter((p) => p.category === category);
+}
