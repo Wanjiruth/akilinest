@@ -31,6 +31,96 @@
       "permanent": true
     },
     {
+      "source": "/blog/is-ai-safe-for-my-child-nairobi",
+      "destination": "/blog/is-chatgpt-safe-for-my-child",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-is-my-child-doing-on-ai",
+      "destination": "/blog/is-chatgpt-safe-for-my-child",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-chatbots-inappropriate-kids",
+      "destination": "/blog/is-chatgpt-safe-for-my-child",
+      "permanent": true
+    },
+    {
+      "source": "/blog/will-ai-harm-critical-thinking",
+      "destination": "/blog/how-to-help-child-think-creatively-with-ai",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kids-not-interested-school-nairobi",
+      "destination": "/blog/how-to-help-child-think-creatively-with-ai",
+      "permanent": true
+    },
+    {
+      "source": "/blog/raise-confident-kids-kenya",
+      "destination": "/blog/how-to-help-child-think-creatively-with-ai",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cbc-promises-vs-reality",
+      "destination": "/blog/cbc-digital-literacy-question-algorithm",
+      "permanent": true
+    },
+    {
+      "source": "/blog/50-nairobi-parents-ai-era",
+      "destination": "/blog/parenting-digital-age-africa",
+      "permanent": true
+    },
+    {
+      "source": "/blog/mom-google-says-to-mom-i-disagree",
+      "destination": "/blog/parenting-digital-age-africa",
+      "permanent": true
+    },
+    {
+      "source": "/blog/african-stack-for-kids",
+      "destination": "/blog/future-skills-2030-one-skill",
+      "permanent": true
+    },
+    {
+      "source": "/blog/coding-certificate-wont-matter-2030",
+      "destination": "/blog/future-skills-2030-one-skill",
+      "permanent": true
+    },
+    {
+      "source": "/blog/weekend-activities-nairobi-smarter",
+      "destination": "/blog/top-5-holiday-camps-nairobi-2026-future-skills",
+      "permanent": true
+    },
+    {
+      "source": "/blog/a-day-at-akilnest-what-children-learn",
+      "destination": "/kids-ai-bootcamps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/after-school-nairobi-child-mind",
+      "destination": "/kids-ai-bootcamps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/creative-classes-nairobi-think",
+      "destination": "/kids-ai-bootcamps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/extracurriculars-nairobi-confidence",
+      "destination": "/kids-ai-bootcamps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/shy-child-find-voice-nairobi",
+      "destination": "/kids-ai-bootcamps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/school-principals-ai-question",
+      "destination": "/teams/educators",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
