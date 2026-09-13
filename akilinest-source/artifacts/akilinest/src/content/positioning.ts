@@ -22,6 +22,13 @@ import faqs from "./faqs.json";
 export const ANCHOR =
   "We help young people build the capabilities to use AI well, navigate changing opportunities and create meaningful futures.";
 
+/**
+ * The one number the site states about reach. It is the founder's own count,
+ * given on 2026-09-13: more than 1,000 children taught technology so far. Do not
+ * round it up, and do not attach a start year to it.
+ */
+export const LEARNERS_PROOF = "More than 1,000 children taught technology skills by our team.";
+
 /** What AkiliNest is, in one sentence. The homepage hero subhead. */
 export const MISSION =
   "AkiliNest is an education and youth-development organisation helping young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world.";

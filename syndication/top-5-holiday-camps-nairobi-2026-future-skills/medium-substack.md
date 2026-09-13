@@ -40,7 +40,7 @@ One reliable rule for the holidays: for every hour of consumption, one hour of c
 
 ## The AkiliNest holiday camps
 
-AkiliNest holiday camps run across four stages for children aged 8 to 17, with two-hour daily sessions and limited spots by design, at heARTspace on Kabarnet Road.
+AkiliNest holiday camps run across four stages for children aged 8 to 17, in small groups, at heARTspace on Kabarnet Road.
 
 For the next intake and where it runs, see [the holiday AI camps](https://akilinest.co.ke/events?utm_source=medium&utm_medium=syndication&utm_campaign=top-5-holiday-camps-nairobi-2026-future-skills). To compare [programme stages by age](https://akilinest.co.ke/programme?utm_source=medium&utm_medium=syndication&utm_campaign=top-5-holiday-camps-nairobi-2026-future-skills), start with Sprouts and work up.
 

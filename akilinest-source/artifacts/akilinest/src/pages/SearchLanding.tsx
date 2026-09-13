@@ -6,6 +6,7 @@ import EventCTA from "@/components/EventCTA";
 import { pageSeo } from "@/lib/pageSeo.mjs";
 import { CAMPS_ANNOUNCED, EVENT_REGISTRATION_URL } from "@/content/events";
 import { CALL_NUMBER, CALL_TEL_URL } from "@/content/contact";
+import { LEARNERS_PROOF } from "@/content/positioning";
 import { findSearchPage, type SearchPage } from "@/content/searchPages";
 import NotFound from "./not-found";
 
@@ -72,6 +73,9 @@ function SearchLandingPage({ page }: { page: SearchPage }) {
                 Call {CALL_NUMBER}
               </a>
             </div>
+            {page.closing === "camp" ? (
+              <p className="mt-6 text-sm font-semibold text-[#0B4D5F] font-sans">{LEARNERS_PROOF}</p>
+            ) : null}
           </Reveal>
 
           <dl className="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-12">

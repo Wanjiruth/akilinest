@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { VENUE, WHATSAPP_URL } from "@/content/events";
 import { TEAM_CTA_LABEL } from "@/content/teams";
-import { CALL_NUMBER_INTL, CALL_TEL_URL, WHATSAPP_NUMBER_DISPLAY } from "@/content/contact";
+import { CALL_NUMBER_INTL, CALL_TEL_URL, SOCIAL_LINKS, WHATSAPP_NUMBER_DISPLAY } from "@/content/contact";
 
 const footerLinks = {
   teams: [
@@ -149,6 +149,18 @@ export default function Footer() {
               >
                 akilinest@gmail.com
               </a>
+              {SOCIAL_LINKS.map((social) => (
+                <a
+                  key={social.url}
+                  href={social.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors py-1"
+                  data-testid={`link-footer-${social.label.toLowerCase()}`}
+                >
+                  {social.label} {social.handle}
+                </a>
+              ))}
               <Link
                 href="/contact"
                 className="hover:text-white transition-colors font-semibold text-[#E8693A] py-1"

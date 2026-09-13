@@ -30,12 +30,12 @@ const steps = [
   {
     n: "02",
     title: "Choose the Right Stage",
-    desc: "Sprouts (6–8), Explorers (9–11), Builders (12–14), or Innovators (15–17). Age-appropriate creative intelligence.",
+    desc: "Sprouts (8–10), Explorers (11–12), Builders (13–14), or Innovators (15–17). Age-appropriate creative intelligence.",
   },
   {
     n: "03",
-    title: "Continue with Weekend Sessions",
-    desc: "After camp, ongoing weekend cohorts. Small groups, tangible outputs every week.",
+    title: "Think First, Then Create",
+    desc: "Every session follows the same cycle: think first, write creatively, use AI to challenge the idea, then present.",
   },
   {
     n: "04",

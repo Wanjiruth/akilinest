@@ -648,7 +648,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "The AkiliNest holiday camps",
         paragraphs: [
-          "AkiliNest holiday camps run across four stages for children aged 8 to 17, with two-hour daily sessions and limited spots by design, at heARTspace on Kabarnet Road.",
+          "AkiliNest holiday camps run across four stages for children aged 8 to 17, in small groups, at heARTspace on Kabarnet Road.",
           "For the next intake and where it runs, see [the holiday AI camps](/events). To compare [programme stages by age](/programme), start with Sprouts and work up.",
           "To reserve a place, [contact us](/contact) or message the team on WhatsApp.",
         ],

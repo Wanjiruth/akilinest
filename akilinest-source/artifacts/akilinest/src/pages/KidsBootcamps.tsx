@@ -9,7 +9,7 @@ import { asset, IMAGES } from "@/lib/images";
 import { CAMPS_ANNOUNCED, EVENT_REGISTRATION_URL, VENUE } from "@/content/events";
 import { KIDS_QUOTE, kidsDomains, kidsStages, teachingPrinciples } from "@/content/kids";
 import { AILIT_NAME, AILIT_PUBLISHERS, AILIT_URL, ailitDomains, competenceLabel } from "@/content/aiLiteracy";
-import { kidsCapabilities } from "@/content/positioning";
+import { kidsCapabilities, LEARNERS_PROOF } from "@/content/positioning";
 import { canonicalUrl } from "@/lib/seo";
 
 const stages = [
@@ -96,7 +96,7 @@ export default function KidsBootcamps() {
               aged 8 to 17, across four age stages. Over each intake, learners write, design
               and build original projects with AI and digital tools, then present work they can
               explain in their own words. It is the part of AkiliNest we have been doing longest,
-              and it is what we are best known for in Kenya.
+              and it is what we are best known for in Kenya. {LEARNERS_PROOF}
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               {CAMPS_ANNOUNCED ? (

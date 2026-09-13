@@ -10,7 +10,7 @@
  * - Every sentence is already true somewhere on the site: the stage lists in
  *   kids.ts, the age article in blog/posts.ts, the educator programme, the
  *   partner services. Nothing about session times or prices, which are not
- *   published, and nothing about weekend classes, which are "coming soon".
+ *   published, and nothing about session schedules the site has not announced.
  * - Each page has to be worth reading without the others.
  *
  * Plain data with no imports, so scripts/generate-seo.mjs can load it in Node

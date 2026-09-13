@@ -135,7 +135,7 @@ const staticPages = [
   {
     ...seo("/"),
     jsonLd: () => [organizationSchema(), websiteSchema()],
-    body: "AkiliNest teaches AI for kids in Nairobi, Kenya, through creative AI classes and holiday bootcamps for children aged 8 to 17. AkiliNest is an education and youth-development organisation based in Nairobi, Kenya. We help young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world. For children aged 8 to 17 we build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology. For youth we build practical AI capabilities for learning, work, career development, entrepreneurship and everyday life. For organisations we design and implement education and youth programmes that respond to changing skills, employment and technology needs. The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of workers' existing skill sets may be transformed or become outdated by 2030.",
+    body: "AkiliNest teaches AI for kids in Nairobi, Kenya, through creative AI classes and holiday bootcamps for children aged 8 to 17. More than 1,000 children have been taught technology skills by the AkiliNest team. AkiliNest is an education and youth-development organisation based in Nairobi, Kenya. We help young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world. For children aged 8 to 17 we build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology. For youth we build practical AI capabilities for learning, work, career development, entrepreneurship and everyday life. For organisations we design and implement education and youth programmes that respond to changing skills, employment and technology needs. The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of workers' existing skill sets may be transformed or become outdated by 2030.",
   },
   {
     ...seo("/ai-training-kenya"),
@@ -187,7 +187,7 @@ const staticPages = [
   {
     ...seo("/kids-ai-bootcamps"),
     jsonLd: () => kidsCoursesSchema(kidsStages),
-    body: "AI for kids in Nairobi, Kenya. Your child already uses AI; AkiliNest teaches them to think with it. The kids programme is mapped to the AI Literacy Framework published by the OECD and the European Commission in 2026, across its four domains: Engage with AI, Create with AI, Manage AI and Shape AI. AkiliNest runs creative AI classes and holiday bootcamps for children aged 8 to 17 in Nairobi and across Kenya. Four programme stages: Sprouts, Explorers, Builders and Innovators. Children do not need to be prepared for a specific job yet, they need the underlying capabilities that will help them navigate a world where technology and AI are increasingly present: to think critically, questioning and investigating and making sense of information; to create, turning ideas into stories, games, websites and animations; to solve problems, moving from ideas to practical solutions; to communicate, developing and expressing ideas clearly; and to use AI responsibly, understanding it as a tool that extends their capabilities without replacing their own thinking.",
+    body: "AI for kids in Nairobi, Kenya. Your child already uses AI; AkiliNest teaches them to think with it. More than 1,000 children have been taught technology skills by the AkiliNest team. The kids programme is mapped to the AI Literacy Framework published by the OECD and the European Commission in 2026, across its four domains: Engage with AI, Create with AI, Manage AI and Shape AI. AkiliNest runs creative AI classes and holiday bootcamps for children aged 8 to 17 in Nairobi and across Kenya. Four programme stages: Sprouts, Explorers, Builders and Innovators. Children do not need to be prepared for a specific job yet, they need the underlying capabilities that will help them navigate a world where technology and AI are increasingly present: to think critically, questioning and investigating and making sense of information; to create, turning ideas into stories, games, websites and animations; to solve problems, moving from ideas to practical solutions; to communicate, developing and expressing ideas clearly; and to use AI responsibly, understanding it as a tool that extends their capabilities without replacing their own thinking.",
   },
   {
     ...seo("/hero-2026"),
@@ -582,6 +582,8 @@ Sitemap: ${SITE}/sitemap.xml
 
 > AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for children aged 8 to 17. AkiliNest is an education and youth-development organisation in Nairobi, Kenya, helping young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world.
 
+More than 1,000 children have been taught technology skills by the AkiliNest team.
+
 AkiliNest serves three audiences, because what a nine-year-old needs from AI and what a twenty-two-year-old needs from it are not the same thing.
 
 For children aged 8 to 17, we build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology. This runs as creative AI bootcamps across four stages: Sprouts (8-10), Explorers (11-12), Builders (13-14) and Innovators (15-17).
@@ -606,7 +608,7 @@ AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbi
 - Parent guides and articles: ${SITE}/blog
 
 ## For Youth
-- Practical AI capability for work, opportunity and everyday life: ${SITE}/for-youth
+- AI training for young people aged 18 to 34, individually or as a group: ${SITE}/for-youth
 
 ## For Organisations
 - All four pathways: ${SITE}/teams
@@ -627,6 +629,8 @@ AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbi
 ## Contact
 - Email: akilinest@gmail.com
 - Calls: +254 742 238 684
+- Instagram: https://www.instagram.com/akilinestkids/
+- TikTok: https://www.tiktok.com/@akili.nest
 - WhatsApp: +254 702 820 845
 - Location: Nairobi, Kenya
 - Kids bootcamp venue: heARTspace, Kabarnet Road, off Ngong Road, Nairobi

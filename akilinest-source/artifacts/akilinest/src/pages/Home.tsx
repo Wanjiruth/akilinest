@@ -8,6 +8,7 @@ import TeamCTA from "@/components/TeamCTA";
 import { asset, IMAGES } from "@/lib/images";
 import {
   ANCHOR,
+  LEARNERS_PROOF,
   MISSION,
   OUR_RESPONSE,
   PROBLEM_HEADING,
@@ -87,6 +88,7 @@ export default function Home() {
                 Partner With Us
               </Link>
             </div>
+            <p className="mt-6 text-sm font-semibold text-[#0B4D5F] font-sans">{LEARNERS_PROOF}</p>
           </Reveal>
         </div>
       </section>

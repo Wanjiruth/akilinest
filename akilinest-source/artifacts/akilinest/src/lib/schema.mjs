@@ -36,7 +36,11 @@ export const ORG = {
     "AI skills for youth",
     "AI training for teachers",
   ],
-  sameAs: ["https://www.linkedin.com/company/akilinest/", "https://wa.me/254702820845"],
+  sameAs: [
+    "https://www.instagram.com/akilinestkids/",
+    "https://www.tiktok.com/@akili.nest",
+    "https://www.linkedin.com/company/akilinest/",
+  ],
 };
 
 /** The room the kids bootcamps and camps actually run in. */

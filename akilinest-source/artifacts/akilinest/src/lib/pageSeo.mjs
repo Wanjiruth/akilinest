@@ -195,10 +195,11 @@ export const PAGE_SEO = {
     h1: "Helping organisations prepare young people for what comes next.",
   },
   "/for-youth": {
-    title: "AI Skills for Youth in Kenya | Work, Employability & Enterprise | AkiliNest",
+    title: "AI Training for Youth in Kenya | Work, Employability & Enterprise | AkiliNest",
     description:
-      "Practical AI capabilities for young people in Kenya: AI for work, employability, learning, career exploration and entrepreneurship. Cohorts run with partner organisations.",
+      "AI training for young people in Kenya: practical AI for work, employability, learning, careers and entrepreneurship. Sign up yourself, or bring a group through your organisation.",
     keywords: [
+      "AI training for youth Kenya",
       "AI skills for youth Kenya",
       "youth employability Kenya",
       "AI training for young people Nairobi",

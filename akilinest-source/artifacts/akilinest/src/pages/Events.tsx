@@ -1,4 +1,3 @@
-import { Link } from "wouter";
 import { Reveal } from "@/components/Reveal";
 import PageMeta from "@/components/PageMeta";
 import Faq from "@/components/Faq";
@@ -181,15 +180,6 @@ export default function Events() {
             </div>
           </Reveal>
 
-          <Reveal delay={140}>
-            <div className="bg-black/40 backdrop-blur-md border border-white/10 rounded-2xl p-6">
-              <h3 className="font-serif text-lg font-bold text-white mb-2">AkiliNest weekend programmes coming soon</h3>
-              <p className="text-sm text-white/50 leading-relaxed mb-4">Weekend sessions across all four stages. Join the early access list to be first to know.</p>
-              <Link href="/contact" className="text-sm font-semibold text-[#1A7A97] hover:text-white transition-colors">
-                Get early access →
-              </Link>
-            </div>
-          </Reveal>
         </div>
       </section>
 

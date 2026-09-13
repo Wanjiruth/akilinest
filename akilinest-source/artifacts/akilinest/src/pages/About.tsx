@@ -198,8 +198,9 @@ export default function About() {
             </h2>
           </Reveal>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
+              { label: "Learners", value: "More than 1,000 children taught technology skills" },
               { label: "Team sessions", value: "On site at your offices, or at our Nairobi space" },
               { label: "Kids bootcamps", value: VENUE },
               { label: "Get in touch", value: "akilinest@gmail.com · Call 0742 238 684 · WhatsApp 0702 820 845" },

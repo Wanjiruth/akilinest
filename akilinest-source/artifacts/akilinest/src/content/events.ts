@@ -59,7 +59,7 @@ export const holidayCampsFlyer = {
   tagline: "Creative AI Bootcamps for Kids",
   subtitle: "November - December 2026 intake",
   ages: "For children aged 8-17",
-  time: "Daily sessions during school holidays",
+  time: "Session times confirmed on registration",
   duration: "Small groups, hands-on projects",
   image: "images/flyer-holiday-camps.jpg",
   pillars: ["Think First", "Create Boldly", "Use AI Wisely"],
