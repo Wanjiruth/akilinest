@@ -19,13 +19,23 @@ const SITE = "https://akilinest.co.ke";
 
 export const ORG = {
   name: "AkiliNest",
+  alternateName: ["Akili Nest", "AkiliNest Kenya"],
   url: `${SITE}/`,
   logo: `${SITE}/logo.png`,
   image: `${SITE}/opengraph.jpg`,
   email: "akilinest@gmail.com",
-  telephone: "+254702820845",
+  /** The calls line. WhatsApp is a separate number, 0702 820 845. */
+  telephone: "+254742238684",
   description:
-    "AkiliNest is an education and youth-development organisation in Nairobi, Kenya. It builds foundations for children aged 8 to 17, practical AI capability for youth, and designs and implements education and youth programmes with partner organisations.",
+    "AkiliNest teaches AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for children aged 8 to 17. It also builds practical AI capability for youth, and designs and implements education and youth programmes with partner organisations.",
+  knowsAbout: [
+    "AI for kids",
+    "AI education for children",
+    "Creative AI bootcamps",
+    "AI literacy",
+    "AI skills for youth",
+    "AI training for teachers",
+  ],
   sameAs: ["https://www.linkedin.com/company/akilinest/", "https://wa.me/254702820845"],
 };
 
@@ -62,7 +72,9 @@ export function organizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "EducationalOrganization",
+    "@id": `${SITE}/#organization`,
     name: ORG.name,
+    alternateName: ORG.alternateName,
     url: ORG.url,
     logo: ORG.logo,
     image: ORG.image,
@@ -72,13 +84,58 @@ export function organizationSchema() {
     address: orgAddress(),
     areaServed: { "@type": "Country", name: "Kenya" },
     sameAs: ORG.sameAs,
+    knowsAbout: ORG.knowsAbout,
     contactPoint: {
       "@type": "ContactPoint",
-      contactType: "sales",
+      contactType: "customer service",
       telephone: ORG.telephone,
       email: ORG.email,
       areaServed: "KE",
       availableLanguage: ["en", "sw"],
+    },
+  };
+}
+
+/**
+ * Google takes the name it shows beside results from WebSite data on the
+ * homepage. Without it a young brand can come out as the bare domain.
+ */
+export function websiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE}/#website`,
+    name: ORG.name,
+    alternateName: ORG.alternateName,
+    url: ORG.url,
+    publisher: { "@id": `${SITE}/#organization` },
+    inLanguage: "en-KE",
+  };
+}
+
+/**
+ * A blog post as BlogPosting, so each article stands on its own in search
+ * with a date and a publisher rather than as an anonymous page.
+ */
+export function blogPostingSchema({ title, description, slug, date, image }) {
+  const url = `${SITE}/blog/${slug}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: title,
+    description,
+    datePublished: date,
+    dateModified: date,
+    inLanguage: "en-KE",
+    image: image ? `${SITE}/${image.replace(/^\//, "")}` : ORG.image,
+    url,
+    mainEntityOfPage: url,
+    author: { "@type": "Organization", name: ORG.name, url: ORG.url },
+    publisher: {
+      "@type": "Organization",
+      "@id": `${SITE}/#organization`,
+      name: ORG.name,
+      logo: { "@type": "ImageObject", url: ORG.logo },
     },
   };
 }

@@ -202,7 +202,7 @@ export default function About() {
             {[
               { label: "Team sessions", value: "On site at your offices, or at our Nairobi space" },
               { label: "Kids bootcamps", value: VENUE },
-              { label: "Get in touch", value: "akilinest@gmail.com · +254 702 820 845" },
+              { label: "Get in touch", value: "akilinest@gmail.com · Call 0742 238 684 · WhatsApp 0702 820 845" },
             ].map((item, i) => (
               <Reveal key={item.label} delay={i * 70}>
                 <div className="bg-[#F9F5EE] border border-black/8 rounded-2xl p-6 h-full">

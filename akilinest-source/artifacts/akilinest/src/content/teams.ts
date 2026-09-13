@@ -75,6 +75,14 @@ export const teamSizeOptions = [
   "More than 50 people",
 ] as const;
 
+/** How many young people a youth cohort or partner programme would reach. */
+export const reachOptions = [
+  "Under 20 young people",
+  "20 to 50 young people",
+  "51 to 200 young people",
+  "More than 200 young people",
+] as const;
+
 /**
  * FAQ copy lives in faqs.json so the visible questions and the FAQPage
  * structured data emitted at build time can never drift apart.

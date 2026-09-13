@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Reveal } from "@/components/Reveal";
 import PageMeta from "@/components/PageMeta";
 import { pageSeo } from "@/lib/pageSeo.mjs";
-import { organizationSchema } from "@/lib/schema.mjs";
+import { organizationSchema, websiteSchema } from "@/lib/schema.mjs";
 import CredibilityStrip from "@/components/CredibilityStrip";
 import TeamCTA from "@/components/TeamCTA";
 import { asset, IMAGES } from "@/lib/images";
@@ -43,7 +43,7 @@ const audienceArt = {
 export default function Home() {
   return (
     <>
-      <PageMeta {...pageSeo("/")} jsonLd={organizationSchema()} />
+      <PageMeta {...pageSeo("/")} jsonLd={[organizationSchema(), websiteSchema()]} />
 
       {/* HERO */}
       <section className="relative bg-[#F9F5EE] overflow-hidden">
@@ -54,7 +54,7 @@ export default function Home() {
         <div className="relative z-10 max-w-6xl mx-auto px-6 md:px-14 pt-32 md:pt-40 pb-16 md:pb-24">
           <Reveal>
             <span className="text-[11px] font-bold tracking-[2px] uppercase text-[#0B4D5F] mb-6 block font-sans">
-              AkiliNest &middot; Education &amp; Youth Development
+              AkiliNest &middot; AI for Kids, Youth &amp; Organisations in Kenya
             </span>
             <h1 className="font-serif text-[clamp(2.2rem,5vw,3.9rem)] font-bold leading-[1.05] tracking-tight text-[#0D0C18] mb-6 max-w-3xl">
               Preparing young people for an AI-shaped world.
@@ -70,7 +70,7 @@ export default function Home() {
                 data-testid="button-hero-kids"
                 className="inline-flex items-center justify-center w-full sm:w-auto bg-[#E8693A] text-white font-bold text-base px-9 py-4 rounded-full hover:bg-[#C4561A] hover:-translate-y-0.5 hover:shadow-xl transition-all font-sans"
               >
-                For Kids
+                AI for Kids
               </Link>
               <Link
                 href="/for-youth"

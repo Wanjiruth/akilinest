@@ -35,7 +35,7 @@ export const MISSION =
 export const audiences = [
   {
     key: "kids",
-    name: "For Kids",
+    name: "AI for Kids",
     lead: "Build the foundations.",
     desc: "We build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology.",
     cta: "Explore the kids programme",
@@ -43,7 +43,7 @@ export const audiences = [
   },
   {
     key: "youth",
-    name: "For Youth",
+    name: "AI for Youth",
     lead: "Build practical capability.",
     desc: "We build practical AI capabilities for learning, work, career development, entrepreneurship and everyday life.",
     cta: "Explore AI for youth",

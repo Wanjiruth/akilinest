@@ -60,6 +60,8 @@ function seo(path) {
 
 const {
   organizationSchema,
+  websiteSchema,
+  blogPostingSchema,
   kidsCoursesSchema,
   standaloneCourse,
   campEventSchema,
@@ -118,8 +120,8 @@ const SITE = "https://akilinest.co.ke";
 const staticPages = [
   {
     ...seo("/"),
-    jsonLd: () => organizationSchema(),
-    body: "AkiliNest is an education and youth-development organisation based in Nairobi, Kenya. We help young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world. For children aged 8 to 17 we build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology. For youth we build practical AI capabilities for learning, work, career development, entrepreneurship and everyday life. For organisations we design and implement education and youth programmes that respond to changing skills, employment and technology needs. The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of workers' existing skill sets may be transformed or become outdated by 2030.",
+    jsonLd: () => [organizationSchema(), websiteSchema()],
+    body: "AkiliNest teaches AI for kids in Nairobi, Kenya, through creative AI classes and holiday bootcamps for children aged 8 to 17. AkiliNest is an education and youth-development organisation based in Nairobi, Kenya. We help young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world. For children aged 8 to 17 we build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology. For youth we build practical AI capabilities for learning, work, career development, entrepreneurship and everyday life. For organisations we design and implement education and youth programmes that respond to changing skills, employment and technology needs. The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of workers' existing skill sets may be transformed or become outdated by 2030.",
   },
   {
     ...seo("/ai-training-kenya"),
@@ -170,7 +172,7 @@ const staticPages = [
   {
     ...seo("/kids-ai-bootcamps"),
     jsonLd: () => kidsCoursesSchema(kidsStages),
-    body: "Creative AI bootcamps for children aged 8 to 17 in Nairobi and across Kenya. Four programme stages: Sprouts, Explorers, Builders and Innovators. Children do not need to be prepared for a specific job yet, they need the underlying capabilities that will help them navigate a world where technology and AI are increasingly present: to think critically, questioning and investigating and making sense of information; to create, turning ideas into stories, games, websites and animations; to solve problems, moving from ideas to practical solutions; to communicate, developing and expressing ideas clearly; and to use AI responsibly, understanding it as a tool that extends their capabilities without replacing their own thinking.",
+    body: "AI for kids in Nairobi, Kenya. AkiliNest runs creative AI classes and holiday bootcamps for children aged 8 to 17 in Nairobi and across Kenya. Four programme stages: Sprouts, Explorers, Builders and Innovators. Children do not need to be prepared for a specific job yet, they need the underlying capabilities that will help them navigate a world where technology and AI are increasingly present: to think critically, questioning and investigating and making sense of information; to create, turning ideas into stories, games, websites and animations; to solve problems, moving from ideas to practical solutions; to communicate, developing and expressing ideas clearly; and to use AI responsibly, understanding it as a tool that extends their capabilities without replacing their own thinking.",
   },
   {
     ...seo("/hero-2026"),
@@ -211,7 +213,7 @@ const staticPages = [
   },
   {
     ...seo("/contact"),
-    body: "Contact AkiliNest Nairobi. Book a team discovery call, or join the kids bootcamp waiting list. WhatsApp 0702820845. Email akilinest@gmail.com.",
+    body: "Contact AkiliNest Nairobi. Book a team discovery call, or join the kids bootcamp waiting list. Call 0742 238 684. WhatsApp 0702 820 845. Email akilinest@gmail.com.",
   },
   {
     ...seo("/pis"),
@@ -240,6 +242,8 @@ function readBlogPosts() {
     const slug = chunk.slice(0, chunk.indexOf('"'));
     const title = /title:\s*\n?\s*"((?:[^"\\]|\\.)*)"/.exec(chunk);
     const description = /description:\s*\n?\s*"((?:[^"\\]|\\.)*)"/.exec(chunk);
+    const date = /date:\s*"([^"]+)"/.exec(chunk);
+    const heroImage = /heroImage:\s*"([^"]+)"/.exec(chunk);
     // Every paragraph, so the shell carries the article rather than a repeat
     // of its own meta description.
     const paragraphs = [];
@@ -247,7 +251,14 @@ function readBlogPosts() {
       for (const m of block.matchAll(/"((?:[^"\\]|\\.)*)"/g)) paragraphs.push(unescape(m[1]));
     }
     if (title && description) {
-      out.push({ slug, title: unescape(title[1]), description: unescape(description[1]), paragraphs });
+      out.push({
+        slug,
+        title: unescape(title[1]),
+        description: unescape(description[1]),
+        date: date?.[1],
+        heroImage: heroImage?.[1],
+        paragraphs,
+      });
     }
   }
   return out;
@@ -335,8 +346,8 @@ ${(() => { const d = jsonLd?.(); return d ? `  <script type="application/ld+json
       <nav>
         <a href="${SITE}/">Home</a> |
         <a href="${SITE}/ai-training-kenya">AI Training Kenya</a> |
-        <a href="${SITE}/kids-ai-bootcamps">For Kids</a> |
-        <a href="${SITE}/for-youth">For Youth</a> |
+        <a href="${SITE}/kids-ai-bootcamps">AI for Kids</a> |
+        <a href="${SITE}/for-youth">AI for Youth</a> |
         <a href="${SITE}/teams">Teams</a> |
         <a href="${SITE}/teams/corporate">Corporate Teams</a> |
         <a href="${SITE}/teams/educators">Educator Teams</a> |
@@ -412,7 +423,7 @@ function writeRoute(pagePath, html, indexHtml) {
     // Organization data is emitted by react-helmet at runtime, so it never
     // reaches crawlers that do not execute JavaScript. Emit it statically too,
     // from the same builder the page uses rather than a second copy that drifts.
-    const orgLd = organizationSchema();
+    const orgLd = [organizationSchema(), websiteSchema()];
     root = root.replace(
       "</head>",
       `  <script type="application/ld+json" data-prerender-ld>${JSON.stringify(orgLd)}</script>\n  ${PRERENDER_HEAD}\n</head>`,
@@ -436,20 +447,25 @@ function writeRoute(pagePath, html, indexHtml) {
 }
 
 function generateSitemap() {
+  // lastmod only where the content records a real date; a build timestamp on
+  // every URL tells crawlers nothing and teaches them to ignore the field.
+  const blogDates = Object.fromEntries(blogSlugs.map((b) => [`/blog/${b.slug}`, b.date]));
   const urls = [
     ...staticPages.map((p) => p.path),
     ...insightPosts.map((p) => `/insights/${p.slug}`),
     ...blogSlugs.map((b) => `/blog/${b.slug}`),
   ];
+  const priority = (u) =>
+    u === "/" ? "1.0" : u === "/kids-ai-bootcamps" ? "0.95" : u === "/blog" ? "0.9" : "0.8";
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls
   .map(
     (u) => `  <url>
-    <loc>${SITE}${u === "/" ? "" : u}</loc>
+    <loc>${SITE}${u === "/" ? "" : u}</loc>${blogDates[u] ? `\n    <lastmod>${blogDates[u]}</lastmod>` : ""}
     <changefreq>${u.startsWith("/blog") ? "weekly" : "monthly"}</changefreq>
-    <priority>${u === "/" ? "1.0" : u === "/blog" ? "0.9" : "0.8"}</priority>
+    <priority>${priority(u)}</priority>
   </url>`,
   )
   .join("\n")}
@@ -503,6 +519,16 @@ function main() {
       path: `/blog/${post.slug}`,
       title: post.title,
       description: post.description,
+      jsonLd: () =>
+        post.date
+          ? blogPostingSchema({
+              title: post.title,
+              description: post.description,
+              slug: post.slug,
+              date: post.date,
+              image: post.heroImage,
+            })
+          : undefined,
       bodyHtml: post.paragraphs.length
         ? post.paragraphs.map(richTextToHtml).join("</p>\n      <p>")
         : esc(post.description),
@@ -526,7 +552,7 @@ Sitemap: ${SITE}/sitemap.xml
   // is regenerated with every build and cannot drift from the real routes.
   const llms = `# AkiliNest
 
-> An education and youth-development organisation in Nairobi, Kenya, helping young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world.
+> AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for children aged 8 to 17. AkiliNest is an education and youth-development organisation in Nairobi, Kenya, helping young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world.
 
 AkiliNest serves three audiences, because what a nine-year-old needs from AI and what a twenty-two-year-old needs from it are not the same thing.
 
@@ -568,6 +594,7 @@ AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbi
 
 ## Contact
 - Email: akilinest@gmail.com
+- Calls: +254 742 238 684
 - WhatsApp: +254 702 820 845
 - Location: Nairobi, Kenya
 - Kids bootcamp venue: heARTspace, Kabarnet Road, off Ngong Road, Nairobi

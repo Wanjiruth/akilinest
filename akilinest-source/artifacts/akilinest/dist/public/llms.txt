@@ -1,6 +1,6 @@
 # AkiliNest
 
-> An education and youth-development organisation in Nairobi, Kenya, helping young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world.
+> AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for children aged 8 to 17. AkiliNest is an education and youth-development organisation in Nairobi, Kenya, helping young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world.
 
 AkiliNest serves three audiences, because what a nine-year-old needs from AI and what a twenty-two-year-old needs from it are not the same thing.
 
@@ -42,6 +42,7 @@ AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbi
 
 ## Contact
 - Email: akilinest@gmail.com
+- Calls: +254 742 238 684
 - WhatsApp: +254 702 820 845
 - Location: Nairobi, Kenya
 - Kids bootcamp venue: heARTspace, Kabarnet Road, off Ngong Road, Nairobi

@@ -3,6 +3,7 @@ type Json = Record<string, unknown>;
 
 export declare const ORG: {
   name: string;
+  alternateName: string[];
   url: string;
   logo: string;
   image: string;
@@ -10,11 +11,20 @@ export declare const ORG: {
   telephone: string;
   description: string;
   sameAs: string[];
+  knowsAbout: string[];
 };
 export declare const VENUE_NAME: string;
 export declare const VENUE_STREET: string;
 
 export declare function organizationSchema(): Json;
+export declare function websiteSchema(): Json;
+export declare function blogPostingSchema(args: {
+  title: string;
+  description: string;
+  slug: string;
+  date: string;
+  image?: string;
+}): Json;
 
 export declare function courseSchema(args: {
   name: string;

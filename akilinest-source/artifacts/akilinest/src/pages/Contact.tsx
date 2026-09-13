@@ -5,6 +5,7 @@ import PageMeta from "@/components/PageMeta";
 import { pageSeo } from "@/lib/pageSeo.mjs";
 import TeamEnquiryForm from "@/components/TeamEnquiryForm";
 import { VENUE } from "@/content/events";
+import { CALL_NUMBER_INTL, CALL_TEL_URL } from "@/content/contact";
 import { asset, IMAGES } from "@/lib/images";
 
 const WHATSAPP_NUMBER = "254702820845";
@@ -242,6 +243,18 @@ export default function Contact() {
                   data-testid="link-contact-email"
                 >
                   akilinest@gmail.com
+                </a>
+              </div>
+              <div>
+                <span className="text-[10px] font-bold tracking-[1.5px] uppercase text-[#0B4D5F] mb-1.5 block font-sans">
+                  Call us
+                </span>
+                <a
+                  href={CALL_TEL_URL}
+                  className="text-sm text-[#0D0C18] hover:text-[#E8693A] transition-colors font-sans"
+                  data-testid="link-contact-call"
+                >
+                  {CALL_NUMBER_INTL}
                 </a>
               </div>
               <div>

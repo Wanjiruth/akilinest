@@ -52,7 +52,7 @@ export default function Terms() {
             <p>These terms are governed by the laws of the Republic of Kenya. Any disputes shall be resolved through mediation or the courts of Kenya.</p>
 
             <h2>Contact</h2>
-            <p>For questions about these terms, contact <a href="mailto:akilinest@gmail.com">akilinest@gmail.com</a> or WhatsApp <a href={WHATSAPP_URL}>+254 702 820 845</a>.</p>
+            <p>For questions about these terms, contact <a href="mailto:akilinest@gmail.com">akilinest@gmail.com</a>, call <a href="tel:+254742238684">+254 742 238 684</a>, or WhatsApp <a href={WHATSAPP_URL}>+254 702 820 845</a>.</p>
 
             <p className="text-sm text-[#5C5A70] mt-8"><Link href="/" className="text-[#0B4D5F] hover:underline">← Back to home</Link></p>
           </Reveal>

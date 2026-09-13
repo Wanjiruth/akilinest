@@ -84,7 +84,7 @@ export default function KidsBootcamps() {
               AkiliNest Kids Bootcamps
             </span>
             <h1 className="font-serif text-[clamp(2.2rem,5.2vw,4rem)] font-bold leading-[1.04] tracking-tight text-white mb-5 max-w-3xl">
-              The best AI training for kids in Kenya.
+              AI for kids in Nairobi, Kenya.
             </h1>
 
             <h2 className="font-serif text-[clamp(1.3rem,2.4vw,1.9rem)] font-bold text-[#E8693A] leading-snug mb-5 max-w-2xl">

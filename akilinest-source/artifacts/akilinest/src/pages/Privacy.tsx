@@ -43,7 +43,7 @@ export default function Privacy() {
             <p>We implement appropriate technical and organisational measures to protect your personal information against unauthorised access, alteration, disclosure, or destruction.</p>
 
             <h2>Contact Us</h2>
-            <p>For any questions about this privacy policy or to exercise your data rights, contact us at <a href="mailto:akilinest@gmail.com">akilinest@gmail.com</a> or WhatsApp <a href={WHATSAPP_URL}>+254 702 820 845</a>.</p>
+            <p>For any questions about this privacy policy or to exercise your data rights, contact us at <a href="mailto:akilinest@gmail.com">akilinest@gmail.com</a>, call <a href="tel:+254742238684">+254 742 238 684</a>, or WhatsApp <a href={WHATSAPP_URL}>+254 702 820 845</a>.</p>
 
             <p className="text-sm text-[#5C5A70] mt-8"><Link href="/" className="text-[#0B4D5F] hover:underline">← Back to home</Link></p>
           </Reveal>

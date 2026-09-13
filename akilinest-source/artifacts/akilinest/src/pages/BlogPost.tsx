@@ -3,7 +3,7 @@ import { Reveal } from "@/components/Reveal";
 import PageMeta from "@/components/PageMeta";
 import BlogPostBody from "@/components/BlogPostBody";
 import { getPostBySlug, CATEGORY_LABELS } from "@/content/blog";
-import { canonicalUrl } from "@/lib/seo";
+import { blogPostingSchema } from "@/lib/schema.mjs";
 import NotFound from "./not-found";
 
 export default function BlogPost() {
@@ -23,20 +23,13 @@ export default function BlogPost() {
         type="article"
         keywords={[post.searchQuery, "AkiliNest Nairobi", "parenting AI era"]}
         image={post.heroImage}
-        jsonLd={{
-          "@context": "https://schema.org",
-          "@type": "Article",
-          headline: post.title,
+        jsonLd={blogPostingSchema({
+          title: post.title,
           description: post.description,
-          datePublished: post.date,
-          author: { "@type": "Organization", name: "AkiliNest" },
-          publisher: {
-            "@type": "Organization",
-            name: "AkiliNest",
-            url: canonicalUrl("/"),
-          },
-          mainEntityOfPage: canonicalUrl(path),
-        }}
+          slug: post.slug,
+          date: post.date,
+          image: post.heroImage,
+        })}
       />
 
       <div className="bg-[#F9F5EE] min-h-screen">

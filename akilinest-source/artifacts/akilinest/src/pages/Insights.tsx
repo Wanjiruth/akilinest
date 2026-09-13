@@ -30,8 +30,7 @@ export default function Insights() {
             </h1>
             <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-8 font-sans">
               Short, founder-led pieces written from what we see in real workshops with Kenyan
-              teams and classrooms. No generic AI commentary, no invented numbers, and every
-              external figure carries its source.
+              teams and classrooms.
             </p>
             <div className="flex flex-wrap gap-2">
               {FILTERS.map((f) => (

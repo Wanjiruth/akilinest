@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { VENUE, WHATSAPP_URL } from "@/content/events";
 import { TEAM_CTA_LABEL } from "@/content/teams";
+import { CALL_NUMBER_INTL, CALL_TEL_URL, WHATSAPP_NUMBER_DISPLAY } from "@/content/contact";
 
 const footerLinks = {
   teams: [
@@ -12,7 +13,7 @@ const footerLinks = {
     { label: "Book a discovery call", href: "/contact" },
   ],
   kids: [
-    { label: "Kids AI bootcamps", href: "/kids-ai-bootcamps" },
+    { label: "AI for kids bootcamps", href: "/kids-ai-bootcamps" },
     { label: "Programme stages", href: "/programme" },
     { label: "Parent Intelligence Series", href: "/pis" },
     { label: "Camps & events", href: "/events" },
@@ -84,7 +85,7 @@ export default function Footer() {
 
           <div>
             <h5 className="text-[10px] font-bold tracking-[1.5px] uppercase text-white/30 mb-5 font-sans">
-              For Kids
+              AI for Kids
             </h5>
             <div className="flex flex-col gap-1">
               {footerLinks.kids.map((link) => (
@@ -123,13 +124,20 @@ export default function Footer() {
             <div className="flex flex-col gap-3 text-sm text-white/45 font-sans">
               <p className="leading-relaxed">{VENUE}</p>
               <a
+                href={CALL_TEL_URL}
+                className="hover:text-white transition-colors py-1"
+                data-testid="link-footer-call"
+              >
+                Call {CALL_NUMBER_INTL}
+              </a>
+              <a
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-white transition-colors py-1"
                 data-testid="link-footer-whatsapp"
               >
-                +254 702 820 845
+                WhatsApp {WHATSAPP_NUMBER_DISPLAY}
               </a>
               <a
                 href="mailto:akilinest@gmail.com"

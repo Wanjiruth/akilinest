@@ -1,27 +1,87 @@
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
-import { teamEnquiryInterests, teamSizeOptions } from "@/content/teams";
+import { reachOptions, teamEnquiryInterests, teamSizeOptions } from "@/content/teams";
+import { partnerServices, youthFocus } from "@/content/positioning";
 
 const WHATSAPP_NUMBER = "254702820845";
+
+/**
+ * One form, three askers. A workplace team, an organisation running a youth
+ * cohort and a programme partner all leave the same kind of details, but
+ * "Team size" and "What would you like AI to help your team with?" only make
+ * sense to the first. Each variant words the fields for the person reading them.
+ */
+export type EnquiryVariant = "team" | "youth" | "partner";
+
+const VARIANTS = {
+  team: {
+    source: "team-enquiry",
+    whatsappLead: "Team enquiry",
+    orgPlaceholder: "Your company or school",
+    emailLabel: "Work email",
+    emailPlaceholder: "you@organisation.co.ke",
+    sizeLabel: "Team size",
+    sizePlaceholder: "Select team size",
+    sizeOptions: teamSizeOptions,
+    interestLabel: "Interested in",
+    interestOptions: teamEnquiryInterests,
+    messageLabel: "What would you like AI to help your team with?",
+    messagePlaceholder: "The work that repeats every week is usually the best place to start.",
+    submit: "Request a discovery call",
+  },
+  youth: {
+    source: "youth-cohort-enquiry",
+    whatsappLead: "Youth cohort enquiry",
+    orgPlaceholder: "University, programme or group",
+    emailLabel: "Email",
+    emailPlaceholder: "you@organisation.org",
+    sizeLabel: "Number of young people",
+    sizePlaceholder: "Select a range",
+    sizeOptions: reachOptions,
+    interestLabel: "Focus area",
+    interestOptions: [...youthFocus.map((f) => f.name), "Not sure yet"],
+    messageLabel: "Who are the young people, and what are they working towards?",
+    messagePlaceholder: "Their age or stage, and what they are preparing for: study, a first job, a business.",
+    submit: "Talk to us about a cohort",
+  },
+  partner: {
+    source: "partner-enquiry",
+    whatsappLead: "Partnership enquiry",
+    orgPlaceholder: "Your organisation",
+    emailLabel: "Work email",
+    emailPlaceholder: "you@organisation.org",
+    sizeLabel: "Young people you aim to reach",
+    sizePlaceholder: "Select a range",
+    sizeOptions: reachOptions,
+    interestLabel: "Where you need us",
+    interestOptions: [...partnerServices.map((s) => s.name), "Not sure yet"],
+    messageLabel: "What outcome are you working towards?",
+    messagePlaceholder: "The community you serve, and the change you want the programme to make.",
+    submit: "Start the conversation",
+  },
+} as const;
 
 type TeamEnquiryFormProps = {
   /** Pre-selects the interest dropdown, e.g. from the educator page. */
   defaultInterest?: string;
+  variant?: EnquiryVariant;
 };
 
 /**
- * Team-side enquiry form. Posts to VITE_API_URL when configured, and otherwise
- * hands off to WhatsApp so an enquiry is never silently lost.
+ * Organisation-side enquiry form. Posts to VITE_API_URL when configured, and
+ * otherwise hands off to WhatsApp so an enquiry is never silently lost.
  */
-export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProps) {
+export default function TeamEnquiryForm({ defaultInterest, variant = "team" }: TeamEnquiryFormProps) {
+  const v = VARIANTS[variant];
   const { toast } = useToast();
+  const initialInterest = defaultInterest ?? "Not sure yet";
   const [form, setForm] = useState({
     company: "",
     name: "",
     email: "",
     phone: "",
     teamSize: "",
-    interest: defaultInterest ?? (teamEnquiryInterests[teamEnquiryInterests.length - 1] as string),
+    interest: initialInterest,
     message: "",
   });
   const [submitting, setSubmitting] = useState(false);
@@ -30,7 +90,7 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
     e.preventDefault();
     if (!form.company || !form.name || !form.email) {
       toast({
-        title: "Please add your organisation, name and work email",
+        title: `Please add your organisation, name and ${v.emailLabel.toLowerCase()}`,
         variant: "destructive",
       });
       return;
@@ -38,7 +98,7 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
     setSubmitting(true);
     try {
       const apiUrl = import.meta.env.VITE_API_URL;
-      const payload = { ...form, source: "team-enquiry" };
+      const payload = { ...form, source: v.source };
 
       if (apiUrl) {
         const res = await fetch(apiUrl, {
@@ -53,20 +113,20 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
           email: "",
           phone: "",
           teamSize: "",
-          interest: defaultInterest ?? "Not sure yet",
+          interest: initialInterest,
           message: "",
         });
         toast({
           title: "Enquiry sent",
-          description: "We will get back to you shortly to arrange a discovery call.",
+          description: "We will get back to you shortly to arrange a call.",
         });
       } else {
         const lines = [
-          `Team enquiry from ${form.name} at ${form.company}.`,
-          `Work email: ${form.email}`,
+          `${v.whatsappLead} from ${form.name} at ${form.company}.`,
+          `${v.emailLabel}: ${form.email}`,
           form.phone ? `Phone: ${form.phone}` : null,
-          form.teamSize ? `Team size: ${form.teamSize}` : null,
-          `Interested in: ${form.interest}`,
+          form.teamSize ? `${v.sizeLabel}: ${form.teamSize}` : null,
+          `${v.interestLabel}: ${form.interest}`,
           form.message ? `Notes: ${form.message}` : null,
         ].filter(Boolean);
         const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
@@ -93,7 +153,7 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
   const labelClass = "block text-xs font-bold text-[#0D0C18] mb-2 font-sans";
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5" data-testid="form-team-enquiry">
+    <form onSubmit={handleSubmit} className="space-y-5" data-testid={`form-${v.source}`}>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div>
           <label htmlFor="te-company" className={labelClass}>
@@ -103,7 +163,7 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
             id="te-company"
             type="text"
             required
-            placeholder="Your company or school"
+            placeholder={v.orgPlaceholder}
             value={form.company}
             onChange={(e) => setForm({ ...form, company: e.target.value })}
             className={inputClass}
@@ -126,13 +186,13 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
         </div>
         <div>
           <label htmlFor="te-email" className={labelClass}>
-            Work email <span className="text-[#E8693A]">*</span>
+            {v.emailLabel} <span className="text-[#E8693A]">*</span>
           </label>
           <input
             id="te-email"
             type="email"
             required
-            placeholder="you@organisation.co.ke"
+            placeholder={v.emailPlaceholder}
             value={form.email}
             onChange={(e) => setForm({ ...form, email: e.target.value })}
             className={inputClass}
@@ -154,7 +214,7 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
         </div>
         <div>
           <label htmlFor="te-size" className={labelClass}>
-            Team size
+            {v.sizeLabel}
           </label>
           <select
             id="te-size"
@@ -163,8 +223,8 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
             className={inputClass}
             data-testid="select-team-size"
           >
-            <option value="">Select team size</option>
-            {teamSizeOptions.map((opt) => (
+            <option value="">{v.sizePlaceholder}</option>
+            {v.sizeOptions.map((opt) => (
               <option key={opt} value={opt}>
                 {opt}
               </option>
@@ -173,7 +233,7 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
         </div>
         <div>
           <label htmlFor="te-interest" className={labelClass}>
-            Interested in
+            {v.interestLabel}
           </label>
           <select
             id="te-interest"
@@ -182,7 +242,7 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
             className={inputClass}
             data-testid="select-team-interest"
           >
-            {teamEnquiryInterests.map((opt) => (
+            {v.interestOptions.map((opt) => (
               <option key={opt} value={opt}>
                 {opt}
               </option>
@@ -193,12 +253,12 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
 
       <div>
         <label htmlFor="te-message" className={labelClass}>
-          What would you like AI to help your team with?
+          {v.messageLabel}
         </label>
         <textarea
           id="te-message"
           rows={4}
-          placeholder="The work that repeats every week is usually the best place to start."
+          placeholder={v.messagePlaceholder}
           value={form.message}
           onChange={(e) => setForm({ ...form, message: e.target.value })}
           className={`${inputClass} resize-none`}
@@ -212,7 +272,7 @@ export default function TeamEnquiryForm({ defaultInterest }: TeamEnquiryFormProp
         data-testid="button-team-submit"
         className="w-full bg-[#E8693A] hover:bg-[#C4561A] disabled:opacity-60 text-white font-bold text-sm py-4 rounded-full transition-all font-sans"
       >
-        {submitting ? "Sending…" : "Request a discovery call"}
+        {submitting ? "Sending…" : v.submit}
       </button>
 
       <p className="text-xs text-[#5C5A70] text-center font-sans">

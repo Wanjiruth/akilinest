@@ -172,7 +172,7 @@ export default function ForYouth() {
           </Reveal>
           <Reveal delay={100}>
             <div className="bg-white border border-black/8 rounded-3xl p-7 md:p-9">
-              <TeamEnquiryForm />
+              <TeamEnquiryForm variant="youth" />
             </div>
           </Reveal>
         </div>

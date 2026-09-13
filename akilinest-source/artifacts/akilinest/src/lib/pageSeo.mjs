@@ -17,14 +17,15 @@
  */
 export const PAGE_SEO = {
   "/": {
-    title: "Preparing Young People for an AI-Shaped World | AkiliNest",
+    title: "AkiliNest | AI for Kids in Nairobi, Kenya",
     description:
-      "AkiliNest is an education and youth-development organisation in Kenya. Foundations for children aged 8 to 17, practical AI capability for youth, and programme partnerships for organisations.",
+      "AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for ages 8 to 17. AkiliNest also builds practical AI skills for youth and runs programmes with organisations.",
     keywords: [
-      "youth development Kenya",
+      "AI for kids Kenya",
+      "AI for kids Nairobi",
+      "AI classes for kids Nairobi",
+      "AkiliNest",
       "AI education Kenya",
-      "AI training Kenya",
-      "AI bootcamp Kenya",
     ],
     h1: "Preparing young people for an AI-shaped world.",
   },
@@ -54,7 +55,7 @@ export const PAGE_SEO = {
     h1: "AI training in Kenya.",
   },
   "/blog": {
-    title: "Parent Guides & Insights for Raising Kids in the AI Era | AkiliNest",
+    title: "AI for Kids: Parent Guides for Raising Kids in the AI Era | AkiliNest",
     description:
       "Research-backed guides for Kenyan parents: AI safety, CBC gaps, extracurriculars, future skills, and creative programmes for children aged 8-17.",
     keywords: [
@@ -66,9 +67,9 @@ export const PAGE_SEO = {
     ],
   },
   "/contact": {
-    title: "Contact AkiliNest | Book a Team Discovery Call",
+    title: "Contact AkiliNest | AI for Kids, Youth & Teams in Nairobi",
     description:
-      "Book a team discovery call or ask about kids bootcamps. Email akilinest@gmail.com or WhatsApp 0702 820 845.",
+      "Ask about AI classes for kids or book a team discovery call. Call 0742 238 684, WhatsApp 0702 820 845 or email akilinest@gmail.com.",
     keywords: ["contact AkiliNest", "AI training Kenya", "AI bootcamp Nairobi"],
     h1: "Tell us what you are trying to do.",
   },
@@ -122,15 +123,17 @@ export const PAGE_SEO = {
     h1: "Practical notes on using AI well.",
   },
   "/kids-ai-bootcamps": {
-    title: "The Best AI Training for Kids in Kenya | AI Bootcamps Nairobi | AkiliNest",
+    title: "AI for Kids in Nairobi, Kenya | AI Classes & Bootcamps, Ages 8–17 | AkiliNest",
     description:
-      "AkiliNest is Kenya's leading AI training company for kids. Creative AI bootcamps for children aged 8-17 in Nairobi, across four age stages, during the school holidays.",
+      "AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for ages 8 to 17. Children think first, then build stories, games and websites with AI.",
     keywords: [
+      "AI for kids Nairobi",
+      "AI for kids Kenya",
+      "AI classes for kids Nairobi",
       "AI bootcamp for kids Nairobi",
-      "AI bootcamp Kenya",
       "creative classes children Nairobi",
     ],
-    h1: "The best AI training for kids in Kenya.",
+    h1: "AI for kids in Nairobi, Kenya.",
   },
   "/parents-guide": {
     title: "The Nairobi Parent's Guide to Raising Thinkers in the AI Era | AkiliNest",
@@ -156,7 +159,7 @@ export const PAGE_SEO = {
       "How AkiliNest collects, uses, and protects your personal information.",
   },
   "/programme": {
-    title: "Kids AI Programme Stages, Ages 8 to 17 | AkiliNest",
+    title: "AI for Kids Programme Stages, Ages 8 to 17 | AkiliNest",
     description:
       "Four age-appropriate programmes for children 8–17 across Kenya: Sprouts, Explorers, Builders, and Innovators. Thinking-first creative intelligence.",
     keywords: [
