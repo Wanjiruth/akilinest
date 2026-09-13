@@ -17,9 +17,9 @@
  */
 export const PAGE_SEO = {
   "/": {
-    title: "AkiliNest | AI for Kids in Nairobi, Kenya",
+    title: "AkiliNest | Best AI for Kids & AI Upskilling for Youth in Kenya",
     description:
-      "AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for ages 8 to 17. AkiliNest also builds practical AI skills for youth and runs programmes with organisations.",
+      "The best AI training for kids and youth in Kenya: holiday AI bootcamps for ages 8 to 17 in Nairobi, and AI upskilling that keeps young people relevant at work and in business.",
     keywords: [
       "AI for kids Kenya",
       "AI for kids Nairobi",
@@ -123,9 +123,9 @@ export const PAGE_SEO = {
     h1: "Practical notes on using AI well.",
   },
   "/kids-ai-bootcamps": {
-    title: "AI for Kids in Nairobi, Kenya | AI Classes & Bootcamps, Ages 8–17 | AkiliNest",
+    title: "AI for Kids in Nairobi, Kenya | Best AI Bootcamps for Ages 8–17 | AkiliNest",
     description:
-      "AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for ages 8 to 17. Children think first, then build stories, games and websites with AI.",
+      "AI for kids in Nairobi, Kenya: the best AI bootcamps for ages 8 to 17, run in the school holidays. Children think first, then build stories, games and websites with AI.",
     keywords: [
       "AI for kids Nairobi",
       "AI for kids Kenya",
@@ -195,9 +195,9 @@ export const PAGE_SEO = {
     h1: "Helping organisations prepare young people for what comes next.",
   },
   "/for-youth": {
-    title: "AI Training for Youth in Kenya | Work, Employability & Enterprise | AkiliNest",
+    title: "AI Training & Upskilling for Youth in Kenya | Jobs & Enterprise | AkiliNest",
     description:
-      "AI training for young people in Kenya: practical AI for work, employability, learning, careers and entrepreneurship. Sign up yourself, or bring a group through your organisation.",
+      "AI upskilling for young people in Kenya: stay relevant in the job market and grow the skills to build better enterprises. Sign up yourself, or bring a group through your organisation.",
     keywords: [
       "AI training for youth Kenya",
       "AI skills for youth Kenya",

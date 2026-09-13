@@ -29,6 +29,33 @@ export const ANCHOR =
  */
 export const LEARNERS_PROOF = "More than 1,000 children taught technology skills by our team.";
 
+/**
+ * "The best" is the founder's positioning, decided on 2026-09-13: AkiliNest
+ * teaches kids and upskills youth, where competitors do one or the other.
+ * Wherever the site says it, these reasons sit next to it, so the claim always
+ * comes with something a parent can check. Only add a reason that is true.
+ */
+export const BEST_HEADING = "The best AI training for kids and youth in Kenya, and why we can say so.";
+
+export const whyAkiliNest = [
+  {
+    title: "Kids and youth, under one roof",
+    desc: "Creative AI bootcamps for children aged 8 to 17 in the school holidays, and AI upskilling that keeps young people relevant in the job market and growing their enterprises.",
+  },
+  {
+    title: "More than 1,000 children taught",
+    desc: "Our team has taught more than 1,000 children technology skills.",
+  },
+  {
+    title: "Measured against an international standard",
+    desc: "The kids programme is mapped to the AI Literacy Framework from the OECD and the European Commission.",
+  },
+  {
+    title: "Selected for H.E.R.O. 2026",
+    desc: "One of 20 startups chosen from 324 applications across 23 countries.",
+  },
+] as const;
+
 /** What AkiliNest is, in one sentence. The homepage hero subhead. */
 export const MISSION =
   "AkiliNest is an education and youth-development organisation helping young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world.";
@@ -54,7 +81,7 @@ export const audiences = [
     key: "youth",
     name: "AI for Youth",
     lead: "Build practical capability.",
-    desc: "We build practical AI capabilities for learning, work, career development, entrepreneurship and everyday life.",
+    desc: "We upskill young people with practical AI, so they stay relevant in the job market and grow the skills to build better enterprises.",
     cta: "Explore AI for youth",
     href: "/for-youth",
   },

@@ -82,7 +82,7 @@ export default function KidsBootcamps() {
         <div className="relative z-10 w-full px-6 md:px-14 pt-32 md:pt-36 pb-16">
           <div className="max-w-6xl mx-auto">
             <span className="text-[11px] font-bold tracking-[2px] uppercase text-[#E8693A] mb-5 block font-sans">
-              AkiliNest Kids Bootcamps
+              The best AI bootcamps for kids in Kenya
             </span>
             <h1 className="font-serif text-[clamp(2.2rem,5.2vw,4rem)] font-bold leading-[1.04] tracking-tight text-white mb-5 max-w-3xl">
               AI for kids in Nairobi, Kenya.

@@ -8,7 +8,9 @@ import TeamCTA from "@/components/TeamCTA";
 import { asset, IMAGES } from "@/lib/images";
 import {
   ANCHOR,
+  BEST_HEADING,
   LEARNERS_PROOF,
+  whyAkiliNest,
   MISSION,
   OUR_RESPONSE,
   PROBLEM_HEADING,
@@ -55,7 +57,7 @@ export default function Home() {
         <div className="relative z-10 max-w-6xl mx-auto px-6 md:px-14 pt-32 md:pt-40 pb-16 md:pb-24">
           <Reveal>
             <span className="text-[11px] font-bold tracking-[2px] uppercase text-[#0B4D5F] mb-6 block font-sans">
-              AkiliNest &middot; AI for Kids, Youth &amp; Organisations in Kenya
+              AkiliNest &middot; The best AI training for kids &amp; youth in Kenya
             </span>
             <h1 className="font-serif text-[clamp(2.2rem,5vw,3.9rem)] font-bold leading-[1.05] tracking-tight text-[#0D0C18] mb-6 max-w-3xl">
               Preparing young people for an AI-shaped world.
@@ -152,6 +154,30 @@ export default function Home() {
                 </Reveal>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* WHY AKILINEST */}
+      <section className="bg-[#0B4D5F] px-6 md:px-14 py-20 md:py-24">
+        <div className="max-w-6xl mx-auto">
+          <Reveal>
+            <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-white/60 mb-4 block font-sans">
+              Why AkiliNest
+            </span>
+            <h2 className="font-serif text-[clamp(1.9rem,3.8vw,3.2rem)] font-bold text-white tracking-tight leading-tight mb-12 max-w-3xl">
+              {BEST_HEADING}
+            </h2>
+          </Reveal>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {whyAkiliNest.map((reason, i) => (
+              <Reveal key={reason.title} delay={i * 70}>
+                <div className="bg-white/5 border border-white/10 rounded-2xl p-7 h-full">
+                  <h3 className="font-serif text-xl font-bold text-white mb-2">{reason.title}</h3>
+                  <p className="text-sm text-white/70 leading-relaxed font-sans">{reason.desc}</p>
+                </div>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>

@@ -64,8 +64,9 @@ export default function ForYouth() {
             </div>
 
             <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-9 font-sans">
-              AkiliNest helps young people develop practical AI capabilities they can apply to
-              learning, work, career development, entrepreneurship and everyday problem-solving.
+              AkiliNest upskills young people with practical AI, so they stay relevant in the job
+              market and grow the skills to build better enterprises: at work, in a job search, in
+              their studies and in their own businesses.
             </p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
               <button
