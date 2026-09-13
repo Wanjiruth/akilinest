@@ -1,0 +1,6 @@
+# Only the built site at the repo root is deployed. The source tree (including
+# node_modules and a second copy of every page) and the syndication kit stay
+# in git but off akilinest.co.ke.
+/akilinest-source
+/syndication
+/fix_logo.mjs

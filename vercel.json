@@ -130,6 +130,22 @@
       ],
       "destination": "https://akilinest.co.ke/:path*",
       "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "akilinest.vercel.app"
+        }
+      ],
+      "destination": "https://akilinest.co.ke/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/ai-for-kids",
+      "destination": "/kids-ai-bootcamps",
+      "permanent": true
     }
   ],
   "rewrites": [
