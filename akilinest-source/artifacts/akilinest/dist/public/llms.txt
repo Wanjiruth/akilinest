@@ -15,7 +15,8 @@ The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of work
 AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbit, one of 20 startups selected from 324 applications across 23 countries.
 
 ## For Kids
-- Creative AI bootcamps for children aged 8-17: https://akilinest.co.ke/kids-ai-bootcamps
+- AI for kids: creative AI bootcamps for children aged 8-17, mapped to the OECD and European Commission AI Literacy Framework: https://akilinest.co.ke/kids-ai-bootcamps
+- What AI literacy for kids means, explained for parents: https://akilinest.co.ke/blog/ai-literacy-framework-explained-for-parents
 - Programme stages: https://akilinest.co.ke/programme
 - Camps and events: https://akilinest.co.ke/events
 - Parent Intelligence Series: https://akilinest.co.ke/pis

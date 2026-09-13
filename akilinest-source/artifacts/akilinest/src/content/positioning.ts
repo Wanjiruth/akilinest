@@ -16,6 +16,8 @@
  * language wrapped around it.
  */
 
+import faqs from "./faqs.json";
+
 /** The sentence the whole brand hangs from. Used on /about and the homepage. */
 export const ANCHOR =
   "We help young people build the capabilities to use AI well, navigate changing opportunities and create meaningful futures.";
@@ -199,6 +201,32 @@ export const partnerServices = [
     desc: "We document what works, gather feedback and use implementation insights to improve programmes.",
   },
 ] as const;
+
+/** How a partnership runs, first conversation to hand-back. */
+export const partnerProcess = [
+  {
+    title: "A first conversation",
+    desc: "You tell us who the young people are and the outcome you are working towards. No proposal yet.",
+  },
+  {
+    title: "Scoping",
+    desc: "We work out what the programme needs: who delivers it, where, for how long, and what it will cost.",
+  },
+  {
+    title: "Design",
+    desc: "Curriculum, sessions and materials built around the community the programme is meant to serve.",
+  },
+  {
+    title: "Delivery",
+    desc: "We run it, prepare your facilitators to run it, or both.",
+  },
+  {
+    title: "Learning",
+    desc: "We document what worked and what did not, and hand those insights back to you.",
+  },
+] as const;
+
+export const partnerFaqs = faqs.partnerFaqs;
 
 export const PARTNER_CTA_HEADING =
   "Have a youth-development challenge you're trying to solve?";

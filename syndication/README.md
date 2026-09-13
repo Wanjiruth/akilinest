@@ -24,6 +24,7 @@ fresh mention of AkiliNest; dumped at once they read as a content farm.
 
 ## Posts, newest first
 
+- 2026-09-13: [What Is AI Literacy for Kids? The New International Framework, Explained for Kenyan Parents](https://akilinest.co.ke/blog/ai-literacy-framework-explained-for-parents) → `ai-literacy-framework-explained-for-parents/`
 - 2026-06-12: [What Age Should Kids Start Learning AI?](https://akilinest.co.ke/blog/what-age-should-kids-start-learning-ai-akilnest) → `what-age-should-kids-start-learning-ai-akilnest/`
 - 2026-06-11: [Holiday Camps in Nairobi 2026: How to Choose One That Builds Real Skills](https://akilinest.co.ke/blog/top-5-holiday-camps-nairobi-2026-future-skills) → `top-5-holiday-camps-nairobi-2026-future-skills/`
 - 2026-06-01: [How to Help Your Child Think Creatively with AI (Without Letting AI Do the Thinking)](https://akilinest.co.ke/blog/how-to-help-child-think-creatively-with-ai) → `how-to-help-child-think-creatively-with-ai/`

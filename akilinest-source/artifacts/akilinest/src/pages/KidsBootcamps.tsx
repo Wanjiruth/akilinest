@@ -7,7 +7,8 @@ import EventCTA from "@/components/EventCTA";
 import VideoEmbed from "@/components/VideoEmbed";
 import { asset, IMAGES } from "@/lib/images";
 import { CAMPS_ANNOUNCED, VENUE } from "@/content/events";
-import { KIDS_QUOTE, kidsDomains, kidsStages } from "@/content/kids";
+import { KIDS_QUOTE, kidsDomains, kidsStages, teachingPrinciples } from "@/content/kids";
+import { AILIT_NAME, AILIT_PUBLISHERS, AILIT_URL, ailitDomains, competenceLabel } from "@/content/aiLiteracy";
 import { kidsCapabilities } from "@/content/positioning";
 import { canonicalUrl } from "@/lib/seo";
 
@@ -88,11 +89,11 @@ export default function KidsBootcamps() {
             </h1>
 
             <h2 className="font-serif text-[clamp(1.3rem,2.4vw,1.9rem)] font-bold text-[#E8693A] leading-snug mb-5 max-w-2xl">
-              Creative AI bootcamps for children aged 8 to 17.
+              Your child already uses AI. We teach them to think with it.
             </h2>
             <p className="text-base md:text-lg text-white/70 max-w-2xl leading-relaxed mb-8 font-sans">
-              AkiliNest runs creative AI bootcamps in Nairobi during the school holidays for young
-              people aged 8 to 17, across four age stages. Over each intake, learners write, design
+              AkiliNest runs creative AI bootcamps in Nairobi during the school holidays for children
+              aged 8 to 17, across four age stages. Over each intake, learners write, design
               and build original projects with AI and digital tools, then present work they can
               explain in their own words. It is the part of AkiliNest we have been doing longest,
               and it is what we are best known for in Kenya.
@@ -246,6 +247,64 @@ export default function KidsBootcamps() {
         </div>
       </section>
 
+      {/* AI LITERACY FRAMEWORK */}
+      <section className="bg-white px-6 md:px-14 py-20 md:py-24">
+        <div className="max-w-6xl mx-auto">
+          <Reveal>
+            <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-[#1A7A97] mb-4 block font-sans">
+              Measured against an international standard
+            </span>
+            <h2 className="font-serif text-[clamp(1.9rem,3.8vw,3.2rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-5 max-w-3xl">
+              Mapped to the {AILIT_NAME} from {AILIT_PUBLISHERS}.
+            </h2>
+            <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-12 font-sans">
+              The framework, launched in June 2026, sets out what children in primary and secondary
+              school should be able to do with AI across four areas. Here is where each area shows
+              up in the AkiliNest stages.
+            </p>
+          </Reveal>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {ailitDomains.map((domain, i) => (
+              <Reveal key={domain.key} delay={i * 70}>
+                <div className="bg-[#F9F5EE] border border-black/8 rounded-3xl p-7 md:p-8 h-full">
+                  <h3 className="font-serif text-2xl font-bold text-[#0D0C18] mb-2">{domain.name}</h3>
+                  <p className="text-sm text-[#4A4860] leading-relaxed mb-6 font-sans">{domain.gloss}</p>
+                  <ul className="space-y-4">
+                    {domain.stages.map((row) => (
+                      <li key={row.stage} className="border-t border-black/8 pt-4">
+                        <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 mb-1">
+                          <span className="text-sm font-bold text-[#0D0C18] font-sans">{row.stage}</span>
+                          <span className="text-[10px] font-bold tracking-[1px] uppercase text-[#1A7A97] font-sans">
+                            {competenceLabel(domain.name, row.competences)}
+                          </span>
+                        </div>
+                        <p className="text-sm text-[#4A4860] leading-relaxed font-sans">{row.does}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
+          <p className="text-xs text-[#5C5A70] leading-relaxed mt-8 max-w-3xl font-sans">
+            The mapping is AkiliNest&rsquo;s own and has not been reviewed or endorsed by the OECD or
+            the European Commission. Competence numbers refer to the framework, which you can read
+            in full at{" "}
+            <a
+              href={AILIT_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2 hover:text-[#0B4D5F]"
+            >
+              ailiteracyframework.org
+            </a>
+            .
+          </p>
+        </div>
+      </section>
+
       {/* QUOTE */}
       <section className="bg-[#0B4D5F] px-6 md:px-14 py-16 md:py-20 text-center">
         <Reveal>
@@ -273,7 +332,7 @@ export default function KidsBootcamps() {
               the ideas and the tools stay in service of them.
             </p>
           </Reveal>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
             {steps.map((s, i) => (
               <Reveal key={s.label} delay={i * 80}>
                 <div className="bg-[#F9F5EE] border border-black/8 rounded-3xl p-7 h-full hover:-translate-y-1 hover:shadow-lg transition-all">
@@ -285,6 +344,25 @@ export default function KidsBootcamps() {
                   </div>
                   <h3 className="font-serif text-xl font-bold text-[#0D0C18] mb-2">{s.label}</h3>
                   <p className="text-sm text-[#4A4860] leading-relaxed font-sans">{s.desc}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal>
+            <h3 className="font-serif text-2xl md:text-3xl font-bold text-[#0D0C18] mb-6">
+              What we hold ourselves to
+            </h3>
+          </Reveal>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-5">
+            {teachingPrinciples.map((p, i) => (
+              <Reveal key={p.title} delay={i * 50}>
+                <div className="flex items-start gap-4">
+                  <span aria-hidden className="mt-2 w-2 h-2 rounded-full bg-[#E8693A] shrink-0" />
+                  <div>
+                    <p className="font-serif text-lg font-bold text-[#0D0C18] leading-snug">{p.title}</p>
+                    <p className="text-sm text-[#4A4860] leading-relaxed font-sans">{p.desc}</p>
+                  </div>
                 </div>
               </Reveal>
             ))}

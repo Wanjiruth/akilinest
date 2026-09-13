@@ -137,6 +137,7 @@ const staticPages = [
   },
   {
     ...seo("/teams/organisations"),
+    jsonLd: () => faqPage(faqs.partnerFaqs),
     body: "Many organisations are already working to improve education, employability, entrepreneurship and youth opportunity. AkiliNest helps translate those goals into practical programmes, working with organisations across education, youth development, employability, entrepreneurship, digital inclusion and career development. We offer Programme Design, developing practical learning experiences around the needs of a specific community or target group; Curriculum Development, creating accessible, age-appropriate content around AI, work, careers and practical capability; Programme Implementation, delivering directly or working with partner teams and facilitators; Capacity Building, equipping educators, facilitators and youth-serving organisations with practical AI knowledge; Community Engagement, designing programmes around the realities of the communities they serve; and Learning and Impact, documenting what works and using implementation insights to improve programmes.",
   },
   {
@@ -172,7 +173,7 @@ const staticPages = [
   {
     ...seo("/kids-ai-bootcamps"),
     jsonLd: () => kidsCoursesSchema(kidsStages),
-    body: "AI for kids in Nairobi, Kenya. AkiliNest runs creative AI classes and holiday bootcamps for children aged 8 to 17 in Nairobi and across Kenya. Four programme stages: Sprouts, Explorers, Builders and Innovators. Children do not need to be prepared for a specific job yet, they need the underlying capabilities that will help them navigate a world where technology and AI are increasingly present: to think critically, questioning and investigating and making sense of information; to create, turning ideas into stories, games, websites and animations; to solve problems, moving from ideas to practical solutions; to communicate, developing and expressing ideas clearly; and to use AI responsibly, understanding it as a tool that extends their capabilities without replacing their own thinking.",
+    body: "AI for kids in Nairobi, Kenya. Your child already uses AI; AkiliNest teaches them to think with it. The kids programme is mapped to the AI Literacy Framework published by the OECD and the European Commission in 2026, across its four domains: Engage with AI, Create with AI, Manage AI and Shape AI. AkiliNest runs creative AI classes and holiday bootcamps for children aged 8 to 17 in Nairobi and across Kenya. Four programme stages: Sprouts, Explorers, Builders and Innovators. Children do not need to be prepared for a specific job yet, they need the underlying capabilities that will help them navigate a world where technology and AI are increasingly present: to think critically, questioning and investigating and making sense of information; to create, turning ideas into stories, games, websites and animations; to solve problems, moving from ideas to practical solutions; to communicate, developing and expressing ideas clearly; and to use AI responsibly, understanding it as a tool that extends their capabilities without replacing their own thinking.",
   },
   {
     ...seo("/hero-2026"),
@@ -567,7 +568,8 @@ The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of work
 AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbit, one of 20 startups selected from 324 applications across 23 countries.
 
 ## For Kids
-- Creative AI bootcamps for children aged 8-17: ${SITE}/kids-ai-bootcamps
+- AI for kids: creative AI bootcamps for children aged 8-17, mapped to the OECD and European Commission AI Literacy Framework: ${SITE}/kids-ai-bootcamps
+- What AI literacy for kids means, explained for parents: ${SITE}/blog/ai-literacy-framework-explained-for-parents
 - Programme stages: ${SITE}/programme
 - Camps and events: ${SITE}/events
 - Parent Intelligence Series: ${SITE}/pis

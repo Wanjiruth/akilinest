@@ -22,6 +22,7 @@ export const kidsStages = [
       "Colours, shapes and emotions",
       "Imagination and world-building",
       "Creative confidence and articulation",
+      "Whose idea is it? Giving credit for work",
     ],
     tools: ["Book Creator", "Canva AI", "FlipaClip", "ElevenLabs"],
     grad: "from-[#0B4D5F] to-[#1AB5DC]",
@@ -39,6 +40,7 @@ export const kidsStages = [
       "Prompting with intention",
       "Digital safety and media literacy",
       "Articulating ideas in their own words",
+      "Where AI's data comes from, and its cost to the planet",
     ],
     tools: ["Perplexity", "CapCut", "Google Slides"],
     grad: "from-[#6B3900] to-[#E8980A]",
@@ -56,6 +58,7 @@ export const kidsStages = [
       "AI-assisted content with intent",
       "User research and feedback",
       "Portfolio development",
+      "Copyright, credit and AI-made content",
     ],
     tools: ["Figma", "Lovable", "NotebookLM", "Canva Pro"],
     grad: "from-[#6B1A0A] to-[#E8523A]",
@@ -73,9 +76,38 @@ export const kidsStages = [
       "Product strategy and innovation",
       "Research methodology",
       "Entrepreneurship and ethical AI",
+      "Bias and the data behind AI systems",
     ],
     tools: ["Notion", "Zapier", "Behance", "Shopify"],
     grad: "from-[#1A0B6B] to-[#7F5AF0]",
+  },
+] as const;
+
+/**
+ * How we teach, as principles a parent can hold us to. Each one restates
+ * something the method already does (think first, AI critiques rather than
+ * answers, children present and defend), so none of it is a new promise.
+ */
+export const teachingPrinciples = [
+  {
+    title: "We ask before we tell.",
+    desc: "Children form their own view before anyone, or anything, offers one.",
+  },
+  {
+    title: "AI never hands over the answer.",
+    desc: "It critiques, expands and challenges work a child has already started.",
+  },
+  {
+    title: "If they can't explain it, it isn't finished.",
+    desc: "Every project ends with the child presenting it and defending their choices.",
+  },
+  {
+    title: "Wrong answers are part of the lesson.",
+    desc: "Catching an AI being confidently wrong teaches more than a tool that always seems right.",
+  },
+  {
+    title: "The tool should matter less over time.",
+    desc: "Software changes every year. The thinking we build has to outlast all of it.",
   },
 ] as const;
 
