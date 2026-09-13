@@ -14,6 +14,9 @@ const footerLinks = {
   ],
   kids: [
     { label: "AI for kids bootcamps", href: "/kids-ai-bootcamps" },
+    { label: "AI classes, ages 8 to 12", href: "/ai-classes-for-kids-8-12-nairobi" },
+    { label: "AI classes for teens", href: "/ai-for-teens-nairobi" },
+    { label: "AI for schools", href: "/ai-for-schools-kenya" },
     { label: "Programme stages", href: "/programme" },
     { label: "Parent Intelligence Series", href: "/pis" },
     { label: "Camps & events", href: "/events" },

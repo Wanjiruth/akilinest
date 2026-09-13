@@ -1,6 +1,8 @@
 import { Link } from "wouter";
 import { Reveal } from "@/components/Reveal";
 import PageMeta from "@/components/PageMeta";
+import Faq from "@/components/Faq";
+import { campFaqs } from "@/content/searchPages";
 import { pageSeo } from "@/lib/pageSeo.mjs";
 import { campEventSchema } from "@/lib/schema.mjs";
 import EventCTA from "@/components/EventCTA";
@@ -190,6 +192,8 @@ export default function Events() {
           </Reveal>
         </div>
       </section>
+
+      <Faq items={campFaqs} heading="Holiday camp questions" eyebrow="Before you register" surface="white" />
 
       <EventCTA />
     </>

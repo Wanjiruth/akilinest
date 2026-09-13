@@ -74,7 +74,7 @@ export const PAGE_SEO = {
     h1: "Tell us what you are trying to do.",
   },
   "/events": {
-    title: "Holiday AI Camps for Kids in Nairobi 2026 | AkiliNest",
+    title: "Holiday AI Camp for Kids in Nairobi, November–December 2026 | AkiliNest",
     description:
       "AkiliNest creative AI bootcamps and holiday camps for children aged 8-17 at heARTspace, Nairobi. The November to December 2026 intake is open for registration.",
     keywords: [
@@ -229,6 +229,42 @@ export const PAGE_SEO = {
       "AI training Kenya",
     ],
     h1: "AI training for teachers in Kenya.",
+  },
+  "/ai-classes-for-kids-8-12-nairobi": {
+    title: "AI Classes for Kids Aged 8 to 12 in Nairobi | AkiliNest",
+    description:
+      "AI classes for kids aged 8 to 12 in Nairobi. Sprouts (8–10) builds creativity before AI; Explorers (11–12) learns to question it. Small-group holiday bootcamps off Ngong Road.",
+    keywords: [
+      "AI classes for kids Nairobi",
+      "AI for 8 year olds",
+      "AI classes for 10 year olds Nairobi",
+      "AI for primary school kids Kenya",
+    ],
+    h1: "AI classes for kids aged 8 to 12 in Nairobi.",
+  },
+  "/ai-for-teens-nairobi": {
+    title: "AI Classes for Teens in Nairobi, Ages 13 to 17 | AkiliNest",
+    description:
+      "AI classes for teenagers in Nairobi. Builders (13–14) make real digital products; Innovators (15–17) tackle real problems with research and ethics. Holiday bootcamps off Ngong Road.",
+    keywords: [
+      "AI for teens Nairobi",
+      "AI classes for teenagers Kenya",
+      "AI bootcamp for teens Nairobi",
+      "tech holiday programme teens Nairobi",
+    ],
+    h1: "AI classes for teens in Nairobi, ages 13 to 17.",
+  },
+  "/ai-for-schools-kenya": {
+    title: "AI for Schools in Kenya | Teacher Training & Learner Programmes | AkiliNest",
+    description:
+      "AI for schools in Kenya: a six-session AI programme for teaching teams, and AI learning for learners designed with your school. On site, aligned to Kenya's Data Protection Act.",
+    keywords: [
+      "AI for schools Kenya",
+      "AI programme for schools Kenya",
+      "AI curriculum for schools Kenya",
+      "AI in schools Nairobi",
+    ],
+    h1: "AI for schools in Kenya.",
   },
   "/terms": {
     title: "Terms of Service | AkiliNest",

@@ -32,6 +32,7 @@ import ParentsGuide from "@/pages/ParentsGuide";
 import FutureSkillsReport from "@/pages/FutureSkillsReport";
 import Privacy from "@/pages/Privacy";
 import Terms from "@/pages/Terms";
+import SearchLanding from "@/pages/SearchLanding";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -61,6 +62,9 @@ function AppRouter() {
           <Route path="/teams" component={Teams} />
           <Route path="/kids-ai-bootcamps" component={KidsBootcamps} />
           <Route path="/for-youth" component={ForYouth} />
+          <Route path="/ai-classes-for-kids-8-12-nairobi" component={SearchLanding} />
+          <Route path="/ai-for-teens-nairobi" component={SearchLanding} />
+          <Route path="/ai-for-schools-kenya" component={SearchLanding} />
           <Route path="/hero-2026" component={Hero2026} />
           <Route path="/insights" component={Insights} />
           <Route path="/insights/:slug" component={InsightPost} />

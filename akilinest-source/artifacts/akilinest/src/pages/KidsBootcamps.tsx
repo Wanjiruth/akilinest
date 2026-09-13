@@ -6,7 +6,7 @@ import { kidsCoursesSchema } from "@/lib/schema.mjs";
 import EventCTA from "@/components/EventCTA";
 import VideoEmbed from "@/components/VideoEmbed";
 import { asset, IMAGES } from "@/lib/images";
-import { CAMPS_ANNOUNCED, VENUE } from "@/content/events";
+import { CAMPS_ANNOUNCED, EVENT_REGISTRATION_URL, VENUE } from "@/content/events";
 import { KIDS_QUOTE, kidsDomains, kidsStages, teachingPrinciples } from "@/content/kids";
 import { AILIT_NAME, AILIT_PUBLISHERS, AILIT_URL, ailitDomains, competenceLabel } from "@/content/aiLiteracy";
 import { kidsCapabilities } from "@/content/positioning";
@@ -99,13 +99,25 @@ export default function KidsBootcamps() {
               and it is what we are best known for in Kenya.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
-              <Link
-                href="/contact"
-                data-testid="button-kids-hero-cta"
-                className="inline-flex items-center justify-center w-full sm:w-auto bg-[#E8693A] text-white font-bold text-base px-9 py-4 rounded-full hover:bg-[#C4561A] hover:-translate-y-0.5 hover:shadow-xl transition-all font-sans"
-              >
-                {CAMPS_ANNOUNCED ? "Register your child" : "Join the waiting list"}
-              </Link>
+              {CAMPS_ANNOUNCED ? (
+                <a
+                  href={EVENT_REGISTRATION_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="button-kids-hero-cta"
+                  className="inline-flex items-center justify-center w-full sm:w-auto bg-[#E8693A] text-white font-bold text-base px-9 py-4 rounded-full hover:bg-[#C4561A] hover:-translate-y-0.5 hover:shadow-xl transition-all font-sans"
+                >
+                  Register your child
+                </a>
+              ) : (
+                <Link
+                  href="/contact"
+                  data-testid="button-kids-hero-cta"
+                  className="inline-flex items-center justify-center w-full sm:w-auto bg-[#E8693A] text-white font-bold text-base px-9 py-4 rounded-full hover:bg-[#C4561A] hover:-translate-y-0.5 hover:shadow-xl transition-all font-sans"
+                >
+                  Join the waiting list
+                </Link>
+              )}
               <Link
                 href="/parents-guide"
                 className="inline-flex items-center justify-center w-full sm:w-auto text-sm font-semibold text-white/75 hover:text-white px-7 py-4 rounded-full border border-white/15 hover:border-white/30 transition-all font-sans"
@@ -185,10 +197,25 @@ export default function KidsBootcamps() {
             <h2 className="font-serif text-[clamp(2rem,4vw,3.6rem)] font-bold text-white tracking-tight leading-tight mb-4">
               What do children do at an AI bootcamp?
             </h2>
-            <p className="text-base text-white/55 max-w-xl mb-12 font-sans leading-relaxed">
+            <p className="text-base text-white/55 max-w-xl mb-6 font-sans leading-relaxed">
               Four stages by age. Each one starts with the child&rsquo;s own idea, and only then
               brings in a tool.
             </p>
+            <div className="flex flex-wrap gap-x-6 gap-y-2 mb-12">
+              {[
+                { label: "Ages 8 to 12 in detail", href: "/ai-classes-for-kids-8-12-nairobi" },
+                { label: "Teens, 13 to 17, in detail", href: "/ai-for-teens-nairobi" },
+                { label: "For schools", href: "/ai-for-schools-kenya" },
+              ].map((l) => (
+                <Link
+                  key={l.href}
+                  href={l.href}
+                  className="text-sm font-bold text-[#E8693A] hover:text-white underline underline-offset-4 transition-colors font-sans"
+                >
+                  {l.label} &rarr;
+                </Link>
+              ))}
+            </div>
           </Reveal>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

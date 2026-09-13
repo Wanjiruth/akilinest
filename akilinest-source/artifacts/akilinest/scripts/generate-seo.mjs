@@ -103,6 +103,20 @@ function readFeaturedCamp() {
 }
 
 const kidsStages = readKidsStages();
+
+/** Search pages and camp FAQs load straight from the TypeScript; Node 24 strips the types. */
+const { searchPages, campFaqs } = await import("../src/content/searchPages.ts");
+const searchPageShells = searchPages.map((page) => ({
+  ...seo(page.path),
+  jsonLd: () => faqPage(page.faqs),
+  body: [
+    ...page.lead,
+    ...page.sections.flatMap((s) => [s.heading + ".", ...s.paragraphs, ...(s.bullets ?? []), s.note ?? ""]),
+    ...page.faqs.flatMap((f) => [f.q, f.a]),
+  ]
+    .filter(Boolean)
+    .join(" "),
+}));
 const featuredCamp = readFeaturedCamp();
 
 const faqPage = (items) => ({
@@ -189,7 +203,7 @@ const staticPages = [
   },
   {
     ...seo("/events"),
-    jsonLd: () => (featuredCamp ? campEventSchema(featuredCamp) : undefined),
+    jsonLd: () => [...(featuredCamp ? [campEventSchema(featuredCamp)] : []), faqPage(campFaqs)],
     body: "AkiliNest creative AI bootcamps and holiday camps for children aged 8 to 17 at heARTspace, Kabarnet Road, off Ngong Road, Nairobi. The next intake runs November to December 2026, across all four programme stages, with session times confirmed on registration.",
   },
   {
@@ -224,6 +238,7 @@ const staticPages = [
     ...seo("/privacy"),
     body: "AkiliNest privacy policy: your data rights and how we protect your information.",
   },
+  ...searchPageShells,
   {
     ...seo("/terms"),
     body: "AkiliNest terms of service: enrolment terms, cancellation policy, and website use.",
@@ -348,6 +363,9 @@ ${(() => { const d = jsonLd?.(); return d ? `  <script type="application/ld+json
         <a href="${SITE}/">Home</a> |
         <a href="${SITE}/ai-training-kenya">AI Training Kenya</a> |
         <a href="${SITE}/kids-ai-bootcamps">AI for Kids</a> |
+        <a href="${SITE}/ai-classes-for-kids-8-12-nairobi">AI Classes for Kids 8-12</a> |
+        <a href="${SITE}/ai-for-teens-nairobi">AI for Teens</a> |
+        <a href="${SITE}/ai-for-schools-kenya">AI for Schools</a> |
         <a href="${SITE}/for-youth">AI for Youth</a> |
         <a href="${SITE}/teams">Teams</a> |
         <a href="${SITE}/teams/corporate">Corporate Teams</a> |
@@ -579,6 +597,8 @@ AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbi
 ## For Kids
 - AI for kids: creative AI bootcamps for children aged 8-17, mapped to the OECD and European Commission AI Literacy Framework: ${SITE}/kids-ai-bootcamps
 - What AI literacy for kids means, explained for parents: ${SITE}/blog/ai-literacy-framework-explained-for-parents
+- AI classes for kids aged 8 to 12: ${SITE}/ai-classes-for-kids-8-12-nairobi
+- AI classes for teens aged 13 to 17: ${SITE}/ai-for-teens-nairobi
 - Programme stages: ${SITE}/programme
 - Camps and events: ${SITE}/events
 - Parent Intelligence Series: ${SITE}/pis
@@ -593,6 +613,7 @@ AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbi
 - Programme design and implementation partnerships: ${SITE}/teams/organisations
 - Corporate and enterprise AI training: ${SITE}/teams/corporate
 - AI training for educator teams and teachers: ${SITE}/teams/educators
+- AI for schools, teachers and learners: ${SITE}/ai-for-schools-kenya
 - AI training in Kenya: ${SITE}/ai-training-kenya
 - Book a discovery call: ${SITE}/contact
 
