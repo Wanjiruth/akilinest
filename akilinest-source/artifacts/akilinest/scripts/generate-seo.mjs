@@ -396,6 +396,15 @@ function writeRoute(pagePath, html, indexHtml) {
   }
   patched = patched.replace('href="/logo.png"', `href="${prefix}logo.png"`);
 
+  // The Google tag lives in index.html, and only the homepage is built from
+  // index.html, so every other route shipped without it: a visitor landing on
+  // a blog post from Google or Medium was never counted. Copy the same block
+  // across rather than a second hand-kept snippet. Search Console verification
+  // also depends on this tag, so it must never silently disappear.
+  const gtag = indexHtml.match(/<!-- Google tag \(gtag\.js\) -->[\s\S]*?<\/script>\s*<script>[\s\S]*?<\/script>/)?.[0];
+  if (!gtag) throw new Error("Google tag not found in index.html; Analytics and Search Console verification depend on it");
+  patched = patched.replace("<head>\n", `<head>\n  ${gtag}\n`);
+
   const outFile = pagePath === "/" ? path.join(DIST, "index.html") : path.join(dir, "index.html");
 
   if (pagePath === "/") {
