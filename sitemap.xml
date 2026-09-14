@@ -121,6 +121,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://akilinest.co.ke/insights/claude-for-teachers-what-it-means-for-kenyan-educators</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/insights/kenya-has-ai-builders-the-gap-is-ai-users</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://akilinest.co.ke/insights/ai-usage-policy-kenyan-organisations</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -163,6 +173,30 @@
   <url>
     <loc>https://akilinest.co.ke/blog/ai-literacy-framework-explained-for-parents</loc>
     <lastmod>2026-09-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/blog/unicef-children-adopting-ai-faster-than-adults</loc>
+    <lastmod>2026-07-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/blog/thinkers-vs-prompters-ai-divide-kenyan-children</loc>
+    <lastmod>2026-07-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/blog/what-singapore-teaches-children-about-ai</loc>
+    <lastmod>2026-07-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/blog/my-child-wants-to-be-a-youtuber</loc>
+    <lastmod>2026-07-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

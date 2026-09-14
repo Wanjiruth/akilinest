@@ -31,6 +31,100 @@ export const AUDIENCE_LABELS: Record<InsightAudience, string> = {
 
 export const insights: InsightPost[] = [
   {
+    slug: "claude-for-teachers-what-it-means-for-kenyan-educators",
+    title: "Claude for Teachers, and what it means for educators in Kenya",
+    description:
+      "Anthropic’s teacher-focused AI launched in July 2026 for US schools. The more important signal is that AI companies now build for teachers, not around them. What Kenyan schools can take from it today.",
+    audience: "educators",
+    date: "2026-07-23",
+    readTime: "6 min",
+    sections: [
+      {
+        paragraphs: [
+          "For two years, most talk about AI in schools has been about students: should they use it, should schools ban it, does homework still mean anything when an essay takes seconds to generate. Those questions matter, but they skip the people at the centre of learning. Teachers.",
+          "That is why Anthropic’s launch of Claude for Teachers on 14 July 2026 is worth a Kenyan educator’s attention, even though it is not yet available here. It is free for verified K-12 teachers in the United States, with lesson and activity tools connected to curricula mapped to US state standards.",
+        ],
+      },
+      {
+        heading: "The signal matters more than the product",
+        paragraphs: [
+          "Google, OpenAI, Khan Academy and now Anthropic are all building tools aimed at teachers. Whatever you think of any one product, the direction is clear. The question is shifting from whether AI can replace teachers to how AI can support them.",
+          "That is a far more useful question. Technology companies have promised to transform education for decades: computers in classrooms, internet in schools, learning platforms everywhere. One thing has held throughout. Technology on its own does not improve learning. The teacher using it, and the environment it lands in, decide the outcome.",
+        ],
+      },
+      {
+        heading: "AI makes the teacher’s role bigger, not smaller",
+        paragraphs: [
+          "When information is instant, learners need someone to help them judge what is accurate and worth trusting. When AI can produce an answer in seconds, students need teachers who can show them how to ask a better question. And as the tools get more powerful, human judgement, creativity and ethics matter more, not less.",
+          "In our own work teaching AI literacy to children, the same lesson keeps coming back. Access to technology is not the hard part. Guidance is, and that guidance comes from educators.",
+        ],
+      },
+      {
+        heading: "The concerns are real",
+        paragraphs: [
+          "Many teachers, especially across Africa, still have little access to AI tools or training. There are serious questions about learner privacy, equity and responsible use, and a real risk that AI widens the gaps between well-resourced schools and everyone else. Some US commentators have raised concerns about the Claude for Teachers launch for similar reasons.",
+          "Those concerns deserve answers, not dismissal. But they are arguments for training teachers well, not for keeping them out of the conversation.",
+        ],
+      },
+      {
+        heading: "What Kenyan schools can do now",
+        paragraphs: [
+          "Kenyan teachers do not need to wait for a US product to arrive. TSC and Microsoft Elevate already offer free, self-paced AI pathways for TSC-employed teachers. Start there if your staff are eligible.",
+          "Then build the habits no product provides: agreeing what learner information never goes into an AI tool under Kenya’s Data Protection Act 2019, checking AI-drafted material before it reaches learners, and deciding, as a department, which tasks are worth using AI for at all.",
+          "The future of education was never going to be teachers against AI. The opportunity is teachers who understand AI, learners who use it responsibly, and schools that bring out the strengths of both. Our [six-session programme for educator teams](/teams/educators) is built for exactly that, and [AI for schools in Kenya](/ai-for-schools-kenya) sets out how we work with learners too.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "kenya-has-ai-builders-the-gap-is-ai-users",
+    title: "Kenya has AI builders. The bigger gap is everyone who could use AI.",
+    description:
+      "A weekend of Kenyan builders solving local problems with AI showed what the ecosystem can do. It also showed the real gap: most people who could benefit from AI still do not know how to use it.",
+    audience: "workplace",
+    date: "2026-09-10",
+    readTime: "6 min",
+    sections: [
+      {
+        paragraphs: [
+          "Most conversations about AI revolve around the technology: the newest models, the latest tools, the race to build something bigger.",
+          "Impact Lab: AI Mashinani, run by Claude Community Nairobi with Anthropic’s backing at Hackhouse Africa over the weekend of 25 and 26 July 2026, felt different. Kenyan developers, founders, students and innovators spent the weekend using AI to solve problems ordinary people actually face.",
+        ],
+      },
+      {
+        heading: "Starting with the problem, not the tool",
+        paragraphs: [
+          "The event ran five tracks with Kenyan names: Afya (health), Kilimo (agriculture), Elimu (education), Huduma (government services) and Biashara (small business). Instead of starting with AI and hunting for a use, teams started with the people they were building for.",
+          "One team worked on helping teachers prepare lessons where internet access is unreliable and resources are thin. Another looked at getting farmers the information they need before a costly trip to buy inputs. Others took on health and small-business problems.",
+          "For years, African technology has been criticised for importing solutions designed elsewhere. This room was doing the opposite: building for local realities, by people who understand them first-hand.",
+        ],
+      },
+      {
+        heading: "The question we left with",
+        paragraphs: [
+          "As encouraging as the weekend was, we left with a bigger question. Who will use these tools?",
+          "The success of AI in Kenya will not be decided by how many hackathons we host, prototypes we build or startups we launch. It will be decided by whether ordinary people know how to use AI in the first place.",
+          "Many Kenyans have heard of ChatGPT or Claude, and some have tried them. But a large number still do not know how to use them well. Writing a clear request is unfamiliar. Many people cannot yet see how AI could support their work, save them time or help with everyday problems. The distance between the people building AI and the people who could benefit from it is enormous.",
+        ],
+      },
+      {
+        heading: "What AI could do for ordinary work",
+        paragraphs: [
+          "A boda boda rider could use AI to draft messages to customers, plan the day or keep simple records. A duka owner could use it for marketing, bookkeeping support and customer communication. A teacher could prepare lessons faster. A farmer could get information before making a costly decision.",
+          "None of that happens on its own. People need the skills and the confidence to use these tools well and safely.",
+        ],
+      },
+      {
+        heading: "AI literacy is the next digital literacy",
+        paragraphs: [
+          "Just as digital literacy became essential in the internet era, AI literacy is becoming essential now. The builders are here. The energy is here. The will to solve African problems is here.",
+          "The work now is making sure AI knowledge reaches beyond developers and tech communities, to young people entering the job market, to small business owners, and to the teams that keep organisations running. The future of AI in Africa will not be defined only by the tools we build, but by how many people we equip to use them.",
+          "That is why AkiliNest upskills young people with practical AI so they stay relevant in the job market and grow their enterprises. See [AI training for youth](/for-youth), or bring practical AI to your organisation through [corporate AI training](/teams/corporate).",
+        ],
+      },
+    ],
+  },
+  {
     slug: "ai-usage-policy-kenyan-organisations",
     title: "How to write an AI usage policy for a Kenyan organisation",
     description:

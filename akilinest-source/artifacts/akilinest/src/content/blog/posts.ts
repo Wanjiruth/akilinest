@@ -64,6 +64,216 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
+    slug: "unicef-children-adopting-ai-faster-than-adults",
+    title: "Children Are Adopting AI Three Times Faster Than Adults. What UNICEF’s Findings Mean for Kenyan Parents",
+    description:
+      "UNICEF estimates at least 20 million children have already used AI, adopting it more than three times faster than adults. What that means at home, and the skills that matter now.",
+    searchQuery: "UNICEF children AI adoption parents Kenya",
+    category: "ai-safety",
+    date: "2026-07-14",
+    readTime: "6 min",
+    heroImage: "images/parent-learning-3.jpg",
+    sections: [
+      {
+        paragraphs: [
+          "On 30 June 2026, ahead of the first Global Dialogue on AI Governance at the United Nations, UNICEF published a finding every parent should sit with for a minute: children are adopting AI technologies more than three times faster than adults.",
+          "Drawing on data from 10 countries, UNICEF estimates that at least 20 million children have already used AI. Around 13 million use it for learning and homework. More than 2 million, roughly one in ten, say they turn to AI for advice on things that worry them.",
+          "Children are not waiting for the curriculum to change, for policies to be written, or for parents to work out what these tools do. They are already using them.",
+        ],
+      },
+      {
+        heading: "Why this should make us pause, not panic",
+        paragraphs: [
+          "The point is not that AI is dangerous. It is that childhood is changing faster than the adults responsible for it. UNICEF itself warns that the rules protecting children are struggling to keep pace with how quickly they are adopting these tools.",
+          "Every generation has had a defining technology: television for some, the internet for others. The difference this time is speed. The internet took years to become ordinary. AI has gone from novelty to daily habit in a very short time, and a child can now put almost any question to a machine and get an instant, confident answer.",
+        ],
+      },
+      {
+        heading: "The homework question is the easy one",
+        paragraphs: [
+          "Most of the conversation in Kenyan homes is about homework: is my child using ChatGPT to finish assignments? That matters, and we have written about [how to tell whether your child is cheating with AI](/blog/is-my-kid-cheating-with-ai).",
+          "But the statistic that stays with us is the two million children asking AI for advice about what worries them. A tool that answers instantly and never gets tired is an attractive confidant, and it has no idea who the child is, what is really going on, or when an adult needs to know.",
+        ],
+      },
+      {
+        heading: "What happens when answers come before thinking?",
+        paragraphs: [
+          "Education was built for a world where information was scarce. Teachers had it, books held it, and students worked to acquire it. That world is gone. Information is no longer scarce. Judgement is. So is creativity, and the ability to ask a better question.",
+          "AI can be a remarkable learning companion. It can open ideas a child would never have met and make learning more accessible. It can also tempt a child to skip the struggle that learning needs: the struggle to solve, to imagine, to work something out alone. That struggle is where growth happens.",
+        ],
+      },
+      {
+        heading: "The skills that matter most now",
+        paragraphs: [
+          "If children are adopting AI faster than we are, teaching them how to use it is no longer enough. They also need to think critically about what AI tells them, recognise misinformation and bias, ask better questions, create rather than only consume, and use technology without depending on it.",
+          "None of those are really AI skills. They are human skills, and they may turn out to be the most valuable ones a child can have.",
+        ],
+      },
+      {
+        heading: "What parents can do this week",
+        paragraphs: [
+          "Ask your child to show you how they use AI, and watch without judging. Agree that anything strange or upsetting a tool says gets mentioned, and that nobody gets in trouble for it. And keep one habit at home: before any tool opens, your child says what they think first.",
+          "That habit sits at the centre of how we teach [AI for kids at AkiliNest](/kids-ai-bootcamps). For a fuller checklist, read [Is AI safe for my child?](/blog/is-chatgpt-safe-for-my-child)",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "thinkers-vs-prompters-ai-divide-kenyan-children",
+    title: "Thinkers vs Prompters: The New Divide Kenyan Children Face in the AI Era",
+    description:
+      "Every child will have AI. Not every child will have judgement. Why the next divide is between children who think with AI and children who only prompt it, and how to tell which way yours is heading.",
+    searchQuery: "critical thinking AI children Kenya",
+    category: "future-skills",
+    date: "2026-07-08",
+    readTime: "5 min",
+    heroImage: "images/session-laptop.jpg",
+    sections: [
+      {
+        paragraphs: [
+          "For generations, the divide that shaped a child’s future was easy to predict: which family they were born into, which school their parents could afford, which part of town they grew up in.",
+          "That divide has not gone away. But another one is forming beside it, and this one pays no attention to school fees.",
+        ],
+      },
+      {
+        heading: "The question that actually matters",
+        paragraphs: [
+          "Can your child think? Not recall, not retrieve, not type a question into a chatbot and copy down what comes back. Actually think: question what they are told, make something that did not exist before, and stand in front of people and defend an idea in their own words.",
+          "Two kinds of students are emerging. Thinkers use AI as a tool they direct, and bring their own judgement and creativity to it, so the tool makes them more capable. Prompters have learned the tools but not what lies beyond them. When a tool hands them an answer, they have no way to tell whether it is right, shallow or missing the point.",
+          "Both groups will have exactly the same AI. The difference is what they bring to it.",
+        ],
+      },
+      {
+        heading: "What the numbers tell us about Kenya",
+        paragraphs: [
+          "Kenyan young people are among the most connected in the world. DataReportal’s Digital 2025 Global Overview Report found that 42.1% of Kenyan internet users had used ChatGPT in the previous month, the highest rate of any country surveyed.",
+          "That curiosity is genuinely good news. But access without guidance does not build judgement. It builds habit, and the habit of accepting the first answer without questioning it is one of the most expensive a young person can form.",
+        ],
+      },
+      {
+        heading: "The gap you cannot see yet",
+        paragraphs: [
+          "A student who prompts well looks capable today. The gap appears later: when they are asked for an original idea, or someone challenges their reasoning and they have nothing of their own to answer with. By the time it is visible, it has been years in the making.",
+        ],
+      },
+      {
+        heading: "The encouraging part",
+        paragraphs: [
+          "None of this is fixed. Creativity can be practised. Judgement can be built. The young people who stand out will not be the ones with the most access to technology, but the ones who learned to think alongside it rather than behind it.",
+          "Every child will have AI. Not every child will have judgement. Every child will be able to generate content. Not every child will be able to generate ideas.",
+        ],
+      },
+      {
+        heading: "How we build thinkers",
+        paragraphs: [
+          "AkiliNest was built around one idea: children should learn to direct AI, not depend on it. Every session starts with the child’s own thinking, uses AI to challenge it, and ends with the child explaining what they made.",
+          "See how that works at each age in [AI classes for kids aged 8 to 12](/ai-classes-for-kids-8-12-nairobi) and [AI classes for teens](/ai-for-teens-nairobi).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "what-singapore-teaches-children-about-ai",
+    title: "What Singapore Is Teaching Children About AI, and What Kenyan Parents Can Take From It",
+    description:
+      "Singapore has built AI literacy into schooling through its Four Learns: learn about AI, learn to use it, learn with it and learn beyond it. What that approach gets right, and how Kenyan families can apply it now.",
+    searchQuery: "AI education for children Singapore Kenya",
+    category: "future-skills",
+    date: "2026-07-01",
+    readTime: "6 min",
+    heroImage: "images/session-classroom.jpg",
+    sections: [
+      {
+        paragraphs: [
+          "A few years ago, artificial intelligence was a technology story. Today it is an education story, and some countries have already decided how to tell it.",
+          "Singapore is one of them. Its Ministry of Education has made AI part of how children learn, as part of the country’s National AI Strategy and its EdTech Masterplan 2030, rather than a niche subject for future engineers.",
+        ],
+      },
+      {
+        heading: "The Four Learns",
+        paragraphs: [
+          "Singapore describes its approach in four parts: students learn about AI, learn to use AI, learn with AI and, in the ministry’s words most importantly, learn beyond AI.",
+          "The order is deliberate. Understanding comes before use, and the final goal is not skill with a tool but the ability to think past it. The ministry has also said students are taught to think critically about AI’s biases, question what it produces, and spot false or misleading information.",
+          "It is careful about age, too. From Primary 4, around nine or ten, pupils begin using AI tools designed specifically for education, and only under teacher supervision. (Source: Ministry of Education, Singapore, Artificial Intelligence in Education.)",
+        ],
+      },
+      {
+        heading: "What Singapore sees coming",
+        paragraphs: [
+          "The reasoning is simple. Today’s children will work, create and solve problems alongside AI whether they become doctors, lawyers, designers, teachers or entrepreneurs. Being able to judge these tools will be as basic as being able to use the internet.",
+          "So the question is not only how do we use AI. It is how do we prepare young people to use it well. Those are very different questions.",
+        ],
+      },
+      {
+        heading: "What Kenyan parents can take from it, today",
+        paragraphs: [
+          "You do not need a national masterplan to apply the Four Learns at home.",
+          "Learn about AI: talk with your child about what these tools are. They predict likely answers; they do not know things.",
+          "Learn to use AI: let them use it for something real, with you nearby, and talk about what worked.",
+          "Learn with AI: when it helps with schoolwork, the child’s own attempt comes first and AI comes second, to question or extend it.",
+          "Learn beyond AI: regularly give your child problems with no tool at all. The thinking they build there is what makes the tool useful later.",
+        ],
+      },
+      {
+        heading: "Kenya does not have to wait",
+        paragraphs: [
+          "Kenya has one of the highest rates of ChatGPT use in the world, so our children are not behind on access. What they need is the understanding Singapore is building deliberately: when AI helps, when it is wrong, how to check it, and how to create with it rather than simply consume.",
+          "That is the work we do at AkiliNest. Our [AI for kids programme](/kids-ai-bootcamps) is mapped to the international AI Literacy Framework from the OECD and the European Commission, and [this guide explains what AI literacy for kids means](/blog/ai-literacy-framework-explained-for-parents).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "my-child-wants-to-be-a-youtuber",
+    title: "“I Want to Be a YouTuber”: The Skills Hiding Behind Your Child’s Dream",
+    description:
+      "Children’s role models are now creators and streamers. Instead of dismissing it, look at what they are really drawn to: storytelling, communication, design and turning ideas into something people value.",
+    searchQuery: "my child wants to be a YouTuber Kenya",
+    category: "nairobi-parenting",
+    date: "2026-07-28",
+    readTime: "5 min",
+    heroImage: "images/kids-crafts.jpg",
+    sections: [
+      {
+        paragraphs: [
+          "Watch a popular livestreamer walk through a theme park and you will notice something odd. The children are not looking at the rides. They are pointing at the creator, calling their friends over, gathering to watch someone with a camera.",
+          "Many Kenyan adults have never heard of the biggest streamers. Millions of children follow them daily. That gap raises a question worth asking: who is shaping childhood now?",
+        ],
+      },
+      {
+        heading: "The role models have changed",
+        paragraphs: [
+          "Many of us grew up looking up to athletes, musicians, teachers and business leaders. We saw them on television or read about them in the newspaper. They influenced us, but from a distance.",
+          "Today’s children know their role models’ personalities, opinions and daily routines. The distance between a role model and their audience has almost disappeared, and not only in America. UNESCO has noted the growing influence of digital creators across Africa as smartphone access spreads.",
+          "Unsurprisingly, aspirations have moved too. In our sessions, children regularly tell us they want to be YouTubers, streamers or content creators, careers that barely existed twenty years ago.",
+        ],
+      },
+      {
+        heading: "What children are really drawn to",
+        paragraphs: [
+          "It would be easy to wave this away as a social media phase. Something more interesting is happening. Children are watching people build communities around ideas, tell stories, entertain, and create opportunities for themselves with digital tools.",
+          "What they see is the outcome: the followers, the views, the recognition. What they do not see are the skills underneath. Behind every successful creator is storytelling, communication, design, problem-solving, persistence, and the ability to turn an idea into something other people value.",
+          "Those skills matter whether a child becomes a creator, an engineer, an entrepreneur or something that does not exist yet.",
+        ],
+      },
+      {
+        heading: "Why this matters in Kenya",
+        paragraphs: [
+          "Kenyan young people increasingly get their information from creators, podcasts and short video rather than traditional media. Education that ignores that is teaching for a world children no longer live in.",
+          "The answer is not teaching children to go viral. It is building the creativity, confidence and problem-solving that make meaningful creation possible.",
+        ],
+      },
+      {
+        heading: "What to do when your child says it",
+        paragraphs: [
+          "Take it seriously, and get curious. Ask what they would make, who it would be for, and why someone would watch. Then help them make one small thing: a storyboard, a two-minute video with a beginning and an end, a poster for their channel.",
+          "At AkiliNest we teach in a simple order: think first, create second, use AI third. Before a child picks up any tool, a camera, a computer or AI, they need an idea of their own and the confidence to explore it. See what that looks like for [kids aged 8 to 12](/ai-classes-for-kids-8-12-nairobi) and [teenagers](/ai-for-teens-nairobi).",
+          "Behind every child who says I want to be a YouTuber, there may be a storyteller, a designer or an entrepreneur waiting. Our job is not to choose the path for them. It is to make sure they have the skills to build it.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "is-chatgpt-safe-for-my-child",
     title: "Is AI Safe for My Child? A Nairobi Parent's Guide to ChatGPT, Chatbots and Supervision",
     description:
