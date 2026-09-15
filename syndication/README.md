@@ -24,6 +24,7 @@ fresh mention of AkiliNest; dumped at once they read as a content farm.
 
 ## Posts, newest first
 
+- 2026-09-15: [The UAE Made AI a School Subject From Kindergarten. What Should Kenyan Children Be Learning?](https://akilinest.co.ke/blog/uae-ai-school-subject-kindergarten-kenya) → `uae-ai-school-subject-kindergarten-kenya/`
 - 2026-09-13: [What Is AI Literacy for Kids? The New International Framework, Explained for Kenyan Parents](https://akilinest.co.ke/blog/ai-literacy-framework-explained-for-parents) → `ai-literacy-framework-explained-for-parents/`
 - 2026-07-28: [“I Want to Be a YouTuber”: The Skills Hiding Behind Your Child’s Dream](https://akilinest.co.ke/blog/my-child-wants-to-be-a-youtuber) → `my-child-wants-to-be-a-youtuber/`
 - 2026-07-14: [Children Are Adopting AI Three Times Faster Than Adults. What UNICEF’s Findings Mean for Kenyan Parents](https://akilinest.co.ke/blog/unicef-children-adopting-ai-faster-than-adults) → `unicef-children-adopting-ai-faster-than-adults/`
