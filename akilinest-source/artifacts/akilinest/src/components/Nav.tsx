@@ -61,10 +61,10 @@ export default function Nav() {
             aria-label="AkiliNest home"
           >
             <img
-              src={`${import.meta.env.BASE_URL}logo-wordmark.png`}
+              src={`${import.meta.env.BASE_URL}logo-wordmark.webp`}
               alt="AkiliNest"
-              width="587"
-              height="437"
+              width="215"
+              height="160"
               loading="eager"
               decoding="async"
               className={`w-auto object-contain transition-all duration-300 ${
@@ -152,10 +152,10 @@ export default function Nav() {
         >
           <div className="flex items-center justify-between px-6 py-5 border-b border-black/8">
             <img
-              src={`${import.meta.env.BASE_URL}logo-wordmark.png`}
+              src={`${import.meta.env.BASE_URL}logo-wordmark.webp`}
               alt="AkiliNest"
-              width="587"
-              height="437"
+              width="215"
+              height="160"
               loading="eager"
               decoding="async"
               className="h-11 w-auto object-contain"

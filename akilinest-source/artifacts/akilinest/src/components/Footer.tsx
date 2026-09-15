@@ -40,10 +40,10 @@ export default function Footer() {
           <div className="max-w-md">
             <Link href="/" data-testid="link-footer-logo" className="inline-block mb-5">
               <img
-                src={`${import.meta.env.BASE_URL}logo-wordmark-light.png`}
+                src={`${import.meta.env.BASE_URL}logo-wordmark-light.webp`}
                 alt="AkiliNest"
-                width="587"
-                height="437"
+                width="215"
+                height="160"
                 loading="lazy"
                 decoding="async"
                 className="h-16 md:h-20 w-auto object-contain"

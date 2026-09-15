@@ -19,7 +19,7 @@ export const IMAGES = {
   heroCohort: "images/hero-cohort.jpg",
   pitchStage2: "images/pitch-stage-2.jpg",
   sessionScreen: "images/session-screen.jpg",
-  workSprouts: "work-sprouts.png",
-  workExplorers: "work-explorers.png",
-  workBuilders: "work-builders.png",
+  workSprouts: "work-sprouts.webp",
+  workExplorers: "work-explorers.webp",
+  workBuilders: "work-builders.webp",
 } as const;

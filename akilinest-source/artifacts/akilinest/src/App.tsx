@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { Switch, Route, Router, useLocation } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -10,30 +10,37 @@ import WhatsAppFab from "@/components/WhatsAppFab";
 import { CursorTrail } from "@/components/CursorTrail";
 
 import Home from "@/pages/Home";
-import Teams from "@/pages/Teams";
-import AiTrainingKenya from "@/pages/AiTrainingKenya";
-import TeamsEducators from "@/pages/TeamsEducators";
-import TeamsCorporate from "@/pages/TeamsCorporate";
-import ForYouth from "@/pages/ForYouth";
-import TeamsOrganisations from "@/pages/TeamsOrganisations";
-import KidsBootcamps from "@/pages/KidsBootcamps";
-import Hero2026 from "@/pages/Hero2026";
-import Insights from "@/pages/Insights";
-import InsightPost from "@/pages/InsightPost";
-import Programme from "@/pages/Programme";
-import ParentSeries from "@/pages/ParentSeries";
-import Events from "@/pages/Events";
-import About from "@/pages/About";
-import Faq from "@/pages/Faq";
-import Contact from "@/pages/Contact";
-import Blog from "@/pages/Blog";
-import BlogPost from "@/pages/BlogPost";
-import ParentsGuide from "@/pages/ParentsGuide";
-import FutureSkillsReport from "@/pages/FutureSkillsReport";
-import Privacy from "@/pages/Privacy";
-import Terms from "@/pages/Terms";
-import SearchLanding from "@/pages/SearchLanding";
 import NotFound from "@/pages/not-found";
+
+/**
+ * Every page but the homepage loads on demand, so a parent opening one blog
+ * post does not download every other page's copy, the full blog and all the
+ * insights with it. The prerendered shell covers crawlers; this is for people
+ * on mobile data.
+ */
+const Teams = lazy(() => import("@/pages/Teams"));
+const AiTrainingKenya = lazy(() => import("@/pages/AiTrainingKenya"));
+const TeamsEducators = lazy(() => import("@/pages/TeamsEducators"));
+const TeamsCorporate = lazy(() => import("@/pages/TeamsCorporate"));
+const ForYouth = lazy(() => import("@/pages/ForYouth"));
+const TeamsOrganisations = lazy(() => import("@/pages/TeamsOrganisations"));
+const KidsBootcamps = lazy(() => import("@/pages/KidsBootcamps"));
+const Hero2026 = lazy(() => import("@/pages/Hero2026"));
+const Insights = lazy(() => import("@/pages/Insights"));
+const InsightPost = lazy(() => import("@/pages/InsightPost"));
+const Programme = lazy(() => import("@/pages/Programme"));
+const ParentSeries = lazy(() => import("@/pages/ParentSeries"));
+const Events = lazy(() => import("@/pages/Events"));
+const About = lazy(() => import("@/pages/About"));
+const Faq = lazy(() => import("@/pages/Faq"));
+const Contact = lazy(() => import("@/pages/Contact"));
+const Blog = lazy(() => import("@/pages/Blog"));
+const BlogPost = lazy(() => import("@/pages/BlogPost"));
+const ParentsGuide = lazy(() => import("@/pages/ParentsGuide"));
+const FutureSkillsReport = lazy(() => import("@/pages/FutureSkillsReport"));
+const Privacy = lazy(() => import("@/pages/Privacy"));
+const Terms = lazy(() => import("@/pages/Terms"));
+const SearchLanding = lazy(() => import("@/pages/SearchLanding"));
 
 const queryClient = new QueryClient();
 
@@ -53,6 +60,7 @@ function AppRouter() {
       <ScrollToTop />
       <Nav />
       <main className="flex-1">
+        <Suspense fallback={<div className="min-h-screen bg-[#F9F5EE]" />}>
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/ai-training-kenya" component={AiTrainingKenya} />
@@ -82,6 +90,7 @@ function AppRouter() {
           <Route path="/terms" component={Terms} />
           <Route component={NotFound} />
         </Switch>
+        </Suspense>
       </main>
       <Footer />
       <WhatsAppFab />
