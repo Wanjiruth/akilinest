@@ -7,12 +7,12 @@ export default function BlogPostBody({ post }: { post: BlogPost }) {
   return (
     <article className="max-w-none font-sans">
       {post.sections.map((section, i) => (
-        <div key={i} className="mb-8">
+        <div key={i} className="mb-10">
           {section.heading ? (
-            <h2 className="font-serif text-2xl font-bold text-[#0D0C18] mb-4">{section.heading}</h2>
+            <h2 className="font-serif text-[26px] leading-snug font-bold text-[#0D0C18] mb-4">{section.heading}</h2>
           ) : null}
           {section.paragraphs.map((p, j) => (
-            <RichText key={j} text={p} className="text-base text-[#4A4860] leading-relaxed mb-4 font-sans" />
+            <RichText key={j} text={p} className="text-lg text-[#24222F] leading-[1.75] mb-5 font-sans" />
           ))}
         </div>
       ))}
@@ -24,7 +24,7 @@ export default function BlogPostBody({ post }: { post: BlogPost }) {
         <h3 className="font-serif text-2xl font-bold text-white mb-3">
           See the AkiliNest approach in action
         </h3>
-        <p className="text-white/70 mb-7 max-w-lg font-sans">
+        <p className="text-white/90 mb-7 max-w-lg font-sans">
           We run creative AI bootcamps for children aged 8 to 17 during the school holidays, and
           practical AI upskilling for workplace and educator teams.
         </p>
@@ -37,7 +37,7 @@ export default function BlogPostBody({ post }: { post: BlogPost }) {
             <span className="block font-serif text-lg font-bold text-white mb-1">
               For your child
             </span>
-            <span className="block text-sm text-white/60 font-sans">
+            <span className="block text-sm text-white/85 font-sans">
               Creative AI bootcamps, ages 8 to 17
             </span>
           </Link>
@@ -48,7 +48,7 @@ export default function BlogPostBody({ post }: { post: BlogPost }) {
             <span className="block font-serif text-lg font-bold text-white mb-1">
               For your school
             </span>
-            <span className="block text-sm text-white/60 font-sans">
+            <span className="block text-sm text-white/85 font-sans">
               AI upskilling for teaching teams
             </span>
           </Link>

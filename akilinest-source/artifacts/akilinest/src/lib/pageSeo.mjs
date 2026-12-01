@@ -19,7 +19,7 @@ export const PAGE_SEO = {
   "/": {
     title: "AkiliNest | Best AI for Kids & AI Upskilling for Youth in Kenya",
     description:
-      "The best AI training for kids and youth in Kenya: holiday AI bootcamps for ages 8 to 17 in Nairobi, and AI upskilling that keeps young people relevant at work and in business.",
+      "AI for kids in Kenya: the best AI training for ages 8 to 17, with holiday AI bootcamps in Nairobi and practical AI skills for youth.",
     keywords: [
       "AI for kids Kenya",
       "AI for kids Nairobi",

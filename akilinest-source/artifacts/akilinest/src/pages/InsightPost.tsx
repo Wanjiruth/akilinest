@@ -90,8 +90,7 @@ export default function InsightPost() {
       <article className="bg-white px-6 md:px-14 py-16 md:py-20">
         <div className="max-w-2xl mx-auto">
           {post.sections.map((section, i) => (
-            <Reveal key={section.heading ?? i}>
-              <div className="mb-10">
+            <div key={section.heading ?? i} className="mb-10">
                 {section.heading ? (
                   <h2 className="font-serif text-2xl md:text-3xl font-bold text-[#0D0C18] tracking-tight leading-snug mb-4">
                     {section.heading}
@@ -100,13 +99,12 @@ export default function InsightPost() {
                 {section.paragraphs.map((p, j) => (
                   <p
                     key={j}
-                    className="text-base md:text-lg text-[#4A4860] leading-relaxed mb-4 font-sans"
+                    className="text-lg text-[#24222F] leading-[1.75] mb-4 font-sans"
                   >
                     {p}
                   </p>
                 ))}
               </div>
-            </Reveal>
           ))}
 
           <Reveal>

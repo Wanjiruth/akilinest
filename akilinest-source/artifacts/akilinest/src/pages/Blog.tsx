@@ -15,13 +15,13 @@ export default function Blog() {
 
       <div className="relative h-[40vh] min-h-[280px] flex flex-col justify-end overflow-hidden bg-gradient-to-br from-[#0B4D5F] to-[#0D0C18]">
         <div className="relative z-10 px-6 md:px-14 pb-12 pt-28">
-          <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-white/35 mb-3 block">
+          <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-white/80 mb-3 block">
             For Parents
           </span>
           <h1 className="font-serif text-[clamp(2.2rem,5vw,4rem)] font-bold text-white tracking-tight leading-tight mb-3">
             Parent guides &amp; insights
           </h1>
-          <p className="text-base text-white/60 max-w-xl leading-relaxed">
+          <p className="text-lg text-white/90 max-w-xl leading-relaxed">
             Answers to what Kenyan parents actually search: AI safety, school gaps, weekend activities, and future skills.
           </p>
         </div>

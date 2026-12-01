@@ -17,6 +17,28 @@ const faqs = JSON.parse(
  * Insight articles are parsed straight out of insights.ts at build time, so
  * there is no second copy of the metadata to fall out of step with the pages.
  */
+function readSections(src) {
+  const un = (v) => v.replace(/\\"/g, '"').replace(/\\n/g, "\n");
+  const out = [];
+  const re = /(?:heading:\s*"((?:[^"\\]|\\.)*)",\s*)?paragraphs:\s*\[([\s\S]*?)\n\s*\],/g;
+  for (const m of src.matchAll(re)) {
+    out.push({
+      heading: m[1] ? un(m[1]) : undefined,
+      paragraphs: [...m[2].matchAll(/"((?:[^"\\]|\\.)*)"/g)].map((p) => un(p[1])),
+    });
+  }
+  return out;
+}
+
+/** Headings and paragraphs for the crawlable shell: the article a reader sees. */
+function sectionsToHtml(sections) {
+  const html = sections
+    .map((s) => (s.heading ? `<h2>${esc(s.heading)}</h2>\n      ` : "") +
+      s.paragraphs.map((p) => `<p>${richTextToHtml(p)}</p>`).join("\n      "))
+    .join("\n      ");
+  return html;
+}
+
 function readInsights() {
   const src = fs.readFileSync(path.resolve(__dirname, "../src/content/insights.ts"), "utf8");
   const unescape = (v) => v.replace(/\\"/g, '"').replace(/\\n/g, "\n");
@@ -26,12 +48,17 @@ function readInsights() {
   let m;
   while ((m = re.exec(src))) {
     const rest = src.slice(m.index + m[0].length);
-    const first = /paragraphs:\s*\[\s*\n\s*"((?:[^"\\]|\\.)*)"/.exec(rest);
+    const next = rest.search(/\n  \{\n    slug:/);
+    const own = next === -1 ? rest : rest.slice(0, next);
+    const first = /paragraphs:\s*\[\s*\n\s*"((?:[^"\\]|\\.)*)"/.exec(own);
+    const date = /date:\s*"([^"]+)"/.exec(own);
     out.push({
       slug: m[1],
       title: unescape(m[2]),
       description: unescape(m[3]),
       audience: m[4],
+      date: date?.[1],
+      sections: readSections(own),
       body: first ? unescape(first[1]) : unescape(m[3]),
     });
   }
@@ -262,6 +289,7 @@ function readBlogPosts() {
     const heroImage = /heroImage:\s*"([^"]+)"/.exec(chunk);
     // Every paragraph, so the shell carries the article rather than a repeat
     // of its own meta description.
+    const sections = readSections(chunk);
     const paragraphs = [];
     for (const block of chunk.match(/paragraphs:\s*\[([\s\S]*?)\n\s*\],/g) || []) {
       for (const m of block.matchAll(/"((?:[^"\\]|\\.)*)"/g)) paragraphs.push(unescape(m[1]));
@@ -274,6 +302,7 @@ function readBlogPosts() {
         date: date?.[1],
         heroImage: heroImage?.[1],
         paragraphs,
+        sections,
       });
     }
   }
@@ -350,6 +379,7 @@ function buildHtml({ title, description, path: pagePath, body, bodyHtml, h1, jso
   <meta name="twitter:description" content="${esc(description)}" />
   <meta name="twitter:image" content="${SITE}/opengraph.jpg" />
   <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="apple-touch-icon" href="/logo.png" />
 ${(() => { const d = jsonLd?.(); return d ? `  <script type="application/ld+json" data-prerender-ld>${JSON.stringify(d)}</script>\n` : ""; })()}  ${FONT_HEAD}
   ${PRERENDER_HEAD}
 </head>
@@ -358,7 +388,7 @@ ${(() => { const d = jsonLd?.(); return d ? `  <script type="application/ld+json
     <main data-prerender>
       <h1>${esc(h1 ?? title.split(" | ")[0])}</h1>
       <p>${esc(description)}</p>
-      <p>${bodyHtml ?? esc(body)}</p>
+      ${bodyHtml ?? `<p>${esc(body)}</p>`}
       <nav>
         <a href="${SITE}/">Home</a> |
         <a href="${SITE}/ai-training-kenya">AI Training Kenya</a> |
@@ -477,7 +507,10 @@ function writeRoute(pagePath, html, indexHtml) {
 function generateSitemap() {
   // lastmod only where the content records a real date; a build timestamp on
   // every URL tells crawlers nothing and teaches them to ignore the field.
-  const blogDates = Object.fromEntries(blogSlugs.map((b) => [`/blog/${b.slug}`, b.date]));
+  const blogDates = Object.fromEntries([
+    ...blogSlugs.map((b) => [`/blog/${b.slug}`, b.date]),
+    ...insightPosts.map((p) => [`/insights/${p.slug}`, p.date]),
+  ]);
   const urls = [
     ...staticPages.map((p) => p.path),
     ...insightPosts.map((p) => `/insights/${p.slug}`),
@@ -524,11 +557,13 @@ function main() {
       h1: post.title,
       description: post.description,
       body: post.body,
+      bodyHtml: post.sections.length ? sectionsToHtml(post.sections) : undefined,
       jsonLd: () => ({
         "@context": "https://schema.org",
         "@type": "Article",
         headline: post.title,
         description: post.description,
+        datePublished: post.date,
         author: { "@type": "Organization", name: "AkiliNest" },
         publisher: {
           "@type": "Organization",
@@ -557,9 +592,7 @@ function main() {
               image: post.heroImage,
             })
           : undefined,
-      bodyHtml: post.paragraphs.length
-        ? post.paragraphs.map(richTextToHtml).join("</p>\n      <p>")
-        : esc(post.description),
+      bodyHtml: post.sections.length ? sectionsToHtml(post.sections) : `<p>${esc(post.description)}</p>`,
     });
     writeRoute(`/blog/${post.slug}`, html, indexHtml);
     console.log(`SEO blog: /blog/${post.slug}`);

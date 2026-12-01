@@ -17,6 +17,7 @@ const navLinks = [
   { name: "For Youth", href: "/for-youth" },
   { name: "Teams", href: "/teams" },
   { name: "Insights", href: "/insights" },
+  { name: "Blog", href: "/blog" },
   { name: "About", href: "/about" },
   { name: "Contact", href: "/contact" },
 ];
