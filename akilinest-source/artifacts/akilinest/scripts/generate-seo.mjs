@@ -682,7 +682,7 @@ AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbi
 - Email: akilinest@gmail.com
 - Calls: +254 742 238 684
 - Instagram: https://www.instagram.com/akilinestkids/
-- TikTok: https://www.tiktok.com/@akili.nest
+- TikTok: https://www.tiktok.com/@akilinest
 - WhatsApp: +254 702 820 845
 - Location: Nairobi, Kenya
 - Kids bootcamp venue: heARTspace, Kabarnet Road, off Ngong Road, Nairobi

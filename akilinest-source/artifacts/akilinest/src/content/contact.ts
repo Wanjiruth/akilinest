@@ -12,5 +12,5 @@ export const WHATSAPP_NUMBER_DISPLAY = "+254 702 820 845";
 /** Social profiles that link back to the site. Also listed as sameAs in schema.mjs. */
 export const SOCIAL_LINKS = [
   { label: "Instagram", handle: "@akilinestkids", url: "https://www.instagram.com/akilinestkids/" },
-  { label: "TikTok", handle: "@akili.nest", url: "https://www.tiktok.com/@akili.nest" },
+  { label: "TikTok", handle: "@akilinest", url: "https://www.tiktok.com/@akilinest" },
 ] as const;

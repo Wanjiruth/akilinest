@@ -38,7 +38,7 @@ export const ORG = {
   ],
   sameAs: [
     "https://www.instagram.com/akilinestkids/",
-    "https://www.tiktok.com/@akili.nest",
+    "https://www.tiktok.com/@akilinest",
     "https://www.linkedin.com/company/akilinest/",
   ],
 };
