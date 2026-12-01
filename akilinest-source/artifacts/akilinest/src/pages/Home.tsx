@@ -4,6 +4,8 @@ import PageMeta from "@/components/PageMeta";
 import { pageSeo } from "@/lib/pageSeo.mjs";
 import { organizationSchema, websiteSchema } from "@/lib/schema.mjs";
 import CredibilityStrip from "@/components/CredibilityStrip";
+import RichText from "@/components/RichText";
+import homeFaqs from "@/content/homeFaqs.json";
 import TeamCTA from "@/components/TeamCTA";
 import { asset, IMAGES } from "@/lib/images";
 import {
@@ -285,6 +287,21 @@ export default function Home() {
               {ANCHOR}
             </blockquote>
           </Reveal>
+        </div>
+      </section>
+
+      {/* WHAT PARENTS ASK */}
+      <section className="bg-white px-6 md:px-14 py-20 md:py-24 border-t border-black/5">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="font-serif text-[clamp(1.8rem,3.4vw,2.6rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-10">
+            {homeFaqs.heading}
+          </h2>
+          {homeFaqs.items.map((item) => (
+            <div key={item.q} className="mb-9">
+              <h3 className="font-serif text-xl font-bold text-[#0D0C18] mb-2">{item.q}</h3>
+              <RichText text={item.a} className="text-lg text-[#24222F] leading-[1.7] font-sans" />
+            </div>
+          ))}
         </div>
       </section>
 

@@ -544,8 +544,27 @@ function main() {
 
   const indexHtml = fs.readFileSync(path.join(DIST, "index.html"), "utf8");
 
+  // The homepage shell carries the words a visitor reads, and the two article
+  // lists carry real links, so a crawler that runs no JavaScript sees both.
+  const read = (p) => JSON.parse(fs.readFileSync(path.resolve(__dirname, p), "utf8"));
+  const home = read("./homeShell.json");
+  const homeFaqs = read("../src/content/homeFaqs.json");
+  const list = (base, posts) =>
+    `<h2>Articles</h2>\n      <ul>${posts
+      .map((p) => `<li><a href="${SITE}${base}/${p.slug}">${esc(p.title)}</a>: ${esc(p.description)}</li>`)
+      .join("\n      ")}</ul>`;
+  const shells = {
+    "/":
+      home.map((b) => `<${b.tag}>${esc(b.text)}</${b.tag}>`).join("\n      ") +
+      `<h2>${esc(homeFaqs.heading)}</h2>` +
+      homeFaqs.items.map((i) => `<h3>${esc(i.q)}</h3>\n      <p>${richTextToHtml(i.a)}</p>`).join("\n      "),
+    "/blog": list("/blog", blogSlugs),
+    "/insights": list("/insights", insightPosts),
+  };
+
   for (const page of staticPages) {
-    const html = buildHtml(page);
+    const extra = shells[page.path];
+    const html = buildHtml(extra ? { ...page, bodyHtml: `<p>${esc(page.body)}</p>\n      ${extra}` } : page);
     writeRoute(page.path, html, indexHtml);
     console.log(`SEO page: ${page.path}`);
   }
