@@ -1,8 +1,7 @@
 import { Link } from "wouter";
-import { Reveal } from "@/components/Reveal";
 import PageMeta from "@/components/PageMeta";
 import { pageSeo } from "@/lib/pageSeo.mjs";
-import { WHATSAPP_URL, VENUE } from "@/content/events";
+import { WHATSAPP_URL } from "@/content/events";
 
 export default function Privacy() {
   return (
@@ -18,7 +17,7 @@ export default function Privacy() {
       </div>
       <section className="bg-[#F9F5EE] px-6 md:px-14 py-16">
         <div className="max-w-3xl mx-auto prose prose-lg">
-          <Reveal>
+          <div>
             <h2>Information We Collect</h2>
             <p>When you contact AkiliNest via our website, WhatsApp, email, or registration forms, we collect the personal information you provide: your name, email address, phone number, and your child's age or stage. We use this information solely to communicate with you about AkiliNest programmes, events, and enrolment.</p>
 
@@ -46,7 +45,7 @@ export default function Privacy() {
             <p>For any questions about this privacy policy or to exercise your data rights, contact us at <a href="mailto:akilinest@gmail.com">akilinest@gmail.com</a>, call <a href="tel:+254742238684">+254 742 238 684</a>, or WhatsApp <a href={WHATSAPP_URL}>+254 702 820 845</a>.</p>
 
             <p className="text-sm text-[#5C5A70] mt-8"><Link href="/" className="text-[#0B4D5F] hover:underline">← Back to home</Link></p>
-          </Reveal>
+          </div>
         </div>
       </section>
     </>

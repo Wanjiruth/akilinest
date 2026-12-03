@@ -10,28 +10,10 @@ export const KIDS_QUOTE = {
 
 export const kidsStages = [
   {
-    id: "sprouts",
-    letter: "S",
-    name: "Sprouts",
-    age: "Ages 8 to 10",
-    mantra: "I can imagine and express myself creatively.",
-    about:
-      "Playful creativity, storytelling and imagination. AI enters only after children express their own ideas.",
-    learn: [
-      "Storytelling and character creation",
-      "Colours, shapes and emotions",
-      "Imagination and world-building",
-      "Creative confidence and articulation",
-      "Whose idea is it? Giving credit for work",
-    ],
-    tools: ["Book Creator", "Canva AI", "FlipaClip", "ElevenLabs"],
-    grad: "from-[#0B4D5F] to-[#1AB5DC]",
-  },
-  {
     id: "explorers",
     letter: "E",
     name: "Explorers",
-    age: "Ages 11 to 12",
+    age: "Ages 10 to 12",
     mantra: "I can understand technology and think critically about it.",
     about:
       "Critical thinking, digital literacy and AI understanding. Children question how AI works and form independent perspectives.",
@@ -67,10 +49,10 @@ export const kidsStages = [
     id: "innovators",
     letter: "I",
     name: "Innovators",
-    age: "Ages 15 to 17",
+    age: "15 to Form 4 leavers",
     mantra: "I can solve real-world problems with technology and AI.",
     about:
-      "Real problems, original research and solutions children can defend and communicate with confidence.",
+      "Real problems, original research and solutions learners can defend and communicate with confidence.",
     learn: [
       "Advanced AI literacy",
       "Product strategy and innovation",

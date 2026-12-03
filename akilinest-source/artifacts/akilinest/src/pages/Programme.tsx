@@ -7,36 +7,20 @@ import { asset, IMAGES } from "@/lib/images";
 
 const stages = [
   {
-    id: "sprouts",
-    letter: "S",
-    color: "#1A7A97",
-    agePill: "Ages 8 to 10",
-    pillBg: "rgba(26,122,150,0.22)",
-    pillText: "#7BCFE8",
-    name: "Sprouts",
-    mantra: '"I can imagine and express myself creatively."',
-    about: "Playful creativity, storytelling, and imagination. AI enters only after children express their own ideas.",
-    learn: ["Storytelling and character creation", "Colours, shapes, and emotions", "Imagination and world-building", "Creative confidence and articulation", "Whose idea is it? Giving credit for work"],
-    tools: ["Bing Image Creator", "Canva AI", "ElevenLabs", "FlipaClip", "Book Creator", "AI Assistant"],
-    avoid: ["Prompt-only activities", "Copy-paste workflows", "Fixed-answer learning", "Passive AI consumption"],
-    image: IMAGES.kidsCrafts,
-    imageAlt: "Children doing hands-on creative crafts at a learning workshop",
-  },
-  {
     id: "explorers",
     letter: "E",
     color: "#E8693A",
-    agePill: "Ages 11 to 12",
+    agePill: "Ages 10 to 12",
     pillBg: "rgba(232,105,58,0.2)",
     pillText: "#F9B090",
     name: "Explorers",
     mantra: '"I can understand technology and think critically about it."',
     about: "Critical thinking, digital literacy, and AI understanding. Children question how AI works and form independent perspectives.",
     learn: ["How AI works and learns", "Prompting with intention", "Digital safety and media literacy", "Articulating ideas in their own words", "Where AI's data comes from, and its cost to the planet"],
-    tools: ["AI Assistant", "Perplexity", "CapCut", "Google Slides", "All Sprouts tools"],
+    tools: ["AI Assistant", "Perplexity", "CapCut", "Google Slides"],
     avoid: ["AI replacing reasoning", "Template-based thinking", "Passive AI output consumption"],
-    image: IMAGES.parentLearning2,
-    imageAlt: "A mother and child learning together with laptop and tablet at home",
+    image: IMAGES.learnerComic,
+    imageAlt: "A learner showing a digital comic on a laptop",
   },
   {
     id: "builders",
@@ -58,17 +42,17 @@ const stages = [
     id: "innovators",
     letter: "I",
     color: "#7F5AF0",
-    agePill: "Ages 15 to 17",
+    agePill: "15 to Form 4 leavers",
     pillBg: "rgba(127,90,240,0.2)",
     pillText: "#A892FF",
     name: "Innovators",
     mantra: '"I can solve real-world problems with technology and AI."',
-    about: "Real problems, original research, and solutions children can defend and communicate with confidence.",
+    about: "Real problems, original research, and solutions learners can defend and communicate with confidence.",
     learn: ["Advanced AI literacy", "Product strategy and innovation", "Research methodology", "Entrepreneurship and ethical AI", "Bias and the data behind AI systems"],
     tools: ["Zapier", "Notion", "Behance", "LinkedIn", "Spotify for Creators", "Shopify"],
     avoid: ["AI strategies without understanding", "Shortcutting reasoning with tools", "Fixed-answer innovation models"],
-    image: IMAGES.parentLearning3,
-    imageAlt: "Parent and teenager working on creative projects at home in Nairobi",
+    image: IMAGES.learnersSearch,
+    imageAlt: "Two learners searching for information on a laptop",
   },
 ];
 
@@ -87,7 +71,7 @@ function StageDetails({ stage }: { stage: (typeof stages)[0] }) {
       <p className="text-base text-white/60 leading-relaxed mb-6 max-w-xl">{stage.about}</p>
 
       <span className="text-[10px] font-bold tracking-[1.5px] uppercase mb-3 block" style={{ color: stage.color }}>
-        What Children Learn
+        What they learn
       </span>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 mb-6">
         {stage.learn.map((l) => (
@@ -126,7 +110,7 @@ function StageDetails({ stage }: { stage: (typeof stages)[0] }) {
 }
 
 export default function Programme() {
-  const [activeStage, setActiveStage] = useState("sprouts");
+  const [activeStage, setActiveStage] = useState("explorers");
 
   useEffect(() => {
     const observers: IntersectionObserver[] = [];
@@ -150,29 +134,19 @@ export default function Programme() {
       />
 
       <div className="relative h-[52vh] min-h-[340px] flex flex-col justify-end overflow-hidden">
-        <video
-          // Performance: avoid autoplay/loop on load; reduce Lighthouse impact.
-          muted
-          playsInline
-          preload="metadata"
-          className="absolute inset-0 w-full h-full object-cover"
-          poster={`${import.meta.env.BASE_URL}programs-poster.jpg`}
-        >
-          <source src={`${import.meta.env.BASE_URL}programs-painting.mp4`} type="video/mp4" />
-        </video>
         <div className="absolute inset-0 bg-gradient-to-br from-[#0B4D5F] to-[#1A7A97]" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0B1220]/70 via-transparent to-transparent" />
         <div className="relative z-10 px-6 md:px-14 pb-12 pt-28">
           <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-white/35 mb-3 block">Our Programmes</span>
-          <h1 className="font-serif text-[clamp(2.4rem,5vw,5rem)] font-bold text-white tracking-tight leading-tight mb-3">Kids AI programme stages,<br />ages 8 to 17.</h1>
-          <p className="text-base text-white/60 max-w-lg leading-relaxed">Age-appropriate programmes that grow with your child, from Sprouts to Innovators.</p>
+          <h1 className="font-serif text-[clamp(2.4rem,5vw,5rem)] font-bold text-white tracking-tight leading-tight mb-3">Kids AI programme stages,<br />ages 10 to Form 4 leavers.</h1>
+          <p className="text-base text-white/60 max-w-lg leading-relaxed">Age-appropriate programmes that grow with your child, from Explorers to Innovators.</p>
         </div>
       </div>
 
       {/* STAGE OVERVIEW CARDS */}
       <section className="bg-[#F9F5EE] px-6 md:px-14 py-16 border-b border-black/5">
         <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {stages.map((s) => (
               <a
                 key={s.id}

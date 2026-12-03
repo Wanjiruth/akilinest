@@ -71,7 +71,7 @@ export const insights: InsightPost[] = [
         paragraphs: [
           "Kenyan teachers do not need to wait for a US product to arrive. TSC and Microsoft Elevate already offer free, self-paced AI pathways for TSC-employed teachers. Start there if your staff are eligible.",
           "Then build the habits no product provides: agreeing what learner information never goes into an AI tool under Kenya’s Data Protection Act 2019, checking AI-drafted material before it reaches learners, and deciding, as a department, which tasks are worth using AI for at all.",
-          "The future of education was never going to be teachers against AI. The opportunity is teachers who understand AI, learners who use it responsibly, and schools that bring out the strengths of both. Our [six-session programme for educator teams](/teams/educators) is built for exactly that, and [AI for schools in Kenya](/ai-for-schools-kenya) sets out how we work with learners too.",
+          "The future of education was never going to be teachers against AI. The opportunity is teachers who understand AI, learners who use it responsibly, and schools that bring out the strengths of both. Our [six-session programme for educator teams](/teams#educators) is built for exactly that, and [AI for schools in Kenya](/ai-for-schools-kenya) sets out how we work with learners too.",
         ],
       },
     ],
@@ -119,7 +119,7 @@ export const insights: InsightPost[] = [
         paragraphs: [
           "Just as digital literacy became essential in the internet era, AI literacy is becoming essential now. The builders are here. The energy is here. The will to solve African problems is here.",
           "The work now is making sure AI knowledge reaches beyond developers and tech communities, to young people entering the job market, to small business owners, and to the teams that keep organisations running. The future of AI in Africa will not be defined only by the tools we build, but by how many people we equip to use them.",
-          "That is why AkiliNest upskills young people with practical AI so they stay relevant in the job market and grow their enterprises. See [AI training for youth](/for-youth), or bring practical AI to your organisation through [corporate AI training](/teams/corporate).",
+          "That is why AkiliNest upskills young people with practical AI so they stay relevant in the job market and grow their enterprises. See [AI training for youth](/ai-classes#youth), or bring practical AI to your organisation through [corporate AI training](/teams#corporate).",
         ],
       },
     ],
@@ -674,7 +674,7 @@ export const insights: InsightPost[] = [
         heading: "How many children per facilitator, and what ages together?",
         paragraphs: [
           "Group size determines how much attention any child gets, and it is the most common place a low price is coming from.",
-          "Age banding matters as much. A nine-year-old and a fifteen-year-old need genuinely different work. A programme running one set of material for everyone aged 8 to 17 is designing for the middle.",
+          "Age banding matters as much. A nine-year-old and a fifteen-year-old need genuinely different work. A programme running one set of material for every age is designing for the middle.",
         ],
       },
       {
@@ -694,8 +694,8 @@ export const insights: InsightPost[] = [
       {
         heading: "How AkiliNest answers these",
         paragraphs: [
-          "Our creative AI bootcamps run during the school holidays at heARTspace, Kabarnet Road, Nairobi, for children aged 8 to 17, in four age stages: Sprouts, Explorers, Builders and Innovators. The next intake runs November to December 2026.",
-          "Every session follows the same cycle: the child forms an idea and writes it in their own words, then brings AI in to critique and expand it, then presents work they can defend without the tool in front of them. Each stage produces finished work, from illustrated stories at Sprouts to real prototypes at Builders and Innovators.",
+          "Our creative AI bootcamps run during the school holidays in Nairobi, for young people from age 10 to Form 4 leavers, in three age stages: Explorers, Builders and Innovators. The next bootcamps will be in 2027. Dates are not set yet. Ask us, or take [private classes online or at home](/private-ai-tutor-nairobi).",
+          "Every session follows the same cycle: the child forms an idea and writes it in their own words, then brings AI in to critique and expand it, then presents work they can defend without the tool in front of them. Each stage produces finished work, from illustrated stories at Explorers to real prototypes at Builders and Innovators.",
           "For fees, group sizes and what a particular stage covers, message us on WhatsApp at 0702 820 845 or use the contact page, and ask us the questions above. If our answers are not specific, that tells you something too.",
         ],
       },

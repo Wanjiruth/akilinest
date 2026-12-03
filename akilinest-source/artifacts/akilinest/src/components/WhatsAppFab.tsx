@@ -1,4 +1,4 @@
-import { WHATSAPP_URL } from "@/content/events";
+import { WHATSAPP_ASK_URL as WHATSAPP_URL } from "@/content/site";
 
 export default function WhatsAppFab() {
   return (

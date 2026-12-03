@@ -47,8 +47,7 @@ export const ailitDomains: AilitDomain[] = [
     name: "Create with AI",
     gloss: "Start from their own idea, use AI to push it further, and give honest credit for what made the work.",
     stages: [
-      { stage: "Sprouts", does: "Their own story first, then AI to explore it, and saying whose idea is whose", competences: [1, 4] },
-      { stage: "Explorers", does: "Prompting with intention, and refining what comes back", competences: [3] },
+      { stage: "Explorers", does: "Their own idea first, then prompting with intention, and saying whose idea is whose", competences: [1, 3, 4] },
       { stage: "Builders", does: "Prototype with several tools, improve through feedback, and handle copyright and credit", competences: [2, 3, 4] },
     ],
   },

@@ -17,17 +17,28 @@
  */
 export const PAGE_SEO = {
   "/": {
-    title: "AkiliNest | Best AI for Kids & AI Upskilling for Youth in Kenya",
+    title: "AkiliNest | AI Classes for Kids & Youth in Kenya",
     description:
-      "AI for kids in Kenya: the best AI training for ages 8 to 17, with holiday AI bootcamps in Nairobi and practical AI skills for youth.",
-    keywords: [
-      "AI for kids Kenya",
-      "AI for kids Nairobi",
-      "AI classes for kids Nairobi",
-      "AkiliNest",
-      "AI education Kenya",
-    ],
+      "AI classes for young people from age 10 to Form 4 leavers in Nairobi: online classes at KES 1,500 per hour per student, Saturday AI classes and holiday bootcamps in 2027. WhatsApp 0702 820 845.",
+    keywords: ["AI for kids Kenya", "AI classes for kids Nairobi", "AkiliNest", "online AI classes Kenya", "AI for youth Kenya"],
     h1: "Preparing young people for an AI-shaped world.",
+  },
+  "/ai-classes": {
+    title: "AI Classes for Kids & Youth in Nairobi: Online, Private, Bootcamps | AkiliNest",
+    description:
+      "AI classes in Nairobi from age 10 to Form 4 leavers: online classes at KES 1,500 per hour per student, Saturday AI classes, private and at-home classes, and three-week holiday bootcamps (KES 20,000, next in 2027). AI upskilling for youth too.",
+    keywords: [
+      "AI for kids Nairobi",
+      "AI for kids Kenya",
+      "AI classes for kids Nairobi",
+      "AI bootcamp for kids Nairobi",
+      "online AI classes Kenya",
+      "Saturday AI classes Nairobi",
+      "private AI tutor Nairobi",
+      "AI training for youth Kenya",
+      "AI skills for youth Kenya",
+    ],
+    h1: "AI classes for kids and young people in Nairobi.",
   },
   "/about": {
     title: "About AkiliNest | Education & Youth Development in Kenya",
@@ -41,30 +52,34 @@ export const PAGE_SEO = {
     ],
     h1: "Young people deserve more than access to technology.",
   },
-  "/ai-training-kenya": {
-    title: "AI Training in Kenya | Corporate, Teacher & Kids | AkiliNest",
+  "/teams": {
+    title: "AI Training & Youth Programmes for Schools and Organisations in Kenya | AkiliNest",
     description:
-      "AI training in Kenya from AkiliNest. Corporate AI training for workplace teams, AI training for teachers, and creative AI bootcamps for kids in Nairobi.",
+      "AI training in Kenya for schools and organisations: corporate AI training for workplace teams, AI training for teachers, youth AI cohorts, and programme partnerships for education and youth development.",
     keywords: [
-      "AI training Kenya",
-      "AI training Nairobi",
       "corporate AI training Kenya",
+      "AI training for teams Kenya",
+      "AI training Kenya",
       "AI training for teachers Kenya",
-      "AI bootcamp Kenya",
+      "AI for schools Kenya",
+      "youth programmes Kenya",
+      "AI upskilling Kenya",
     ],
-    h1: "AI training in Kenya.",
+    h1: "AI training and youth programmes for organisations in Kenya.",
   },
   "/blog": {
-    title: "AI for Kids: Parent Guides for Raising Kids in the AI Era | AkiliNest",
+    title: "Parent Guides: Raising Kids in the AI Era, for Kenyan Parents | AkiliNest",
     description:
-      "Research-backed guides for Kenyan parents: AI safety, CBC gaps, extracurriculars, future skills, and creative programmes for children aged 8-17.",
+      "Research-backed guides for Kenyan parents: AI safety, CBC gaps, extracurriculars, future skills, and creative programmes for young people from age 10 to Form 4 leavers.",
     keywords: [
       "parenting AI era Nairobi",
       "extracurricular activities kids Nairobi",
       "creative classes children Kenya",
       "CBC curriculum gaps",
       "ChatGPT safe for kids",
+      "parent guides AI Kenya",
     ],
+    h1: "Parent guides",
   },
   "/contact": {
     title: "Contact AkiliNest | AI for Kids, Youth & Teams in Nairobi",
@@ -73,22 +88,10 @@ export const PAGE_SEO = {
     keywords: ["contact AkiliNest", "AI training Kenya", "AI bootcamp Nairobi"],
     h1: "Tell us what you are trying to do.",
   },
-  "/events": {
-    title: "Holiday AI Camp for Kids in Nairobi, November–December 2026 | AkiliNest",
-    description:
-      "AkiliNest creative AI bootcamps and holiday camps for children aged 8-17 at heARTspace, Nairobi. The November to December 2026 intake is open for registration.",
-    keywords: [
-      "holiday camps kids Nairobi",
-      "creative classes children Nairobi",
-      "AkiliNest events",
-      "after school activities Kenya",
-    ],
-    h1: "Holiday AI camps for kids in Nairobi.",
-  },
   "/faq": {
     title: "AI Training FAQ for Parents & Teams in Kenya | AkiliNest",
     description:
-      "Answers to what Kenyan parents actually ask: Is AI safe? Will my child stop thinking? How is AkiliNest different from school? Ages 8 to 17.",
+      "Answers to what Kenyan parents actually ask: Is AI safe? Will my child stop thinking? How is AkiliNest different from school? Ages 10 to Form 4 leavers.",
     keywords: [
       "AkiliNest FAQ",
       "AI safe for kids",
@@ -115,26 +118,6 @@ export const PAGE_SEO = {
     keywords: ["H.E.R.O. 2026", "Harmonic Euro-African Ramp-up Orbit", "AkiliNest"],
     h1: "AkiliNest selected for H.E.R.O. 2026.",
   },
-  "/insights": {
-    title: "Insights on Practical AI for Kenyan Teams | AkiliNest",
-    description:
-      "Founder-led articles on using AI well at work and in the classroom: safe everyday use, practical workflows, and responsible AI habits for Kenyan teams.",
-    keywords: ["AI upskilling Kenya", "AI training Kenya", "responsible AI use Kenya"],
-    h1: "Practical notes on using AI well.",
-  },
-  "/kids-ai-bootcamps": {
-    title: "AI for Kids in Nairobi, Kenya | Best AI Bootcamps for Ages 8–17 | AkiliNest",
-    description:
-      "AI for kids in Nairobi, Kenya: the best AI bootcamps for ages 8 to 17, run in the school holidays. Children think first, then build stories, games and websites with AI.",
-    keywords: [
-      "AI for kids Nairobi",
-      "AI for kids Kenya",
-      "AI classes for kids Nairobi",
-      "AI bootcamp for kids Nairobi",
-      "creative classes children Nairobi",
-    ],
-    h1: "AI for kids in Nairobi, Kenya.",
-  },
   "/parents-guide": {
     title: "The Nairobi Parent's Guide to Raising Thinkers in the AI Era | AkiliNest",
     description:
@@ -158,102 +141,28 @@ export const PAGE_SEO = {
     description:
       "How AkiliNest collects, uses, and protects your personal information.",
   },
-  "/programme": {
-    title: "AI for Kids Programme Stages, Ages 8 to 17 | AkiliNest",
+  "/ai-classes-for-kids-10-12-nairobi": {
+    title: "AI Classes for Kids Aged 10 to 12 in Nairobi | AkiliNest",
     description:
-      "Four age-appropriate programmes for children 8–17 across Kenya: Sprouts, Explorers, Builders, and Innovators. Thinking-first creative intelligence.",
-    keywords: [
-      "creative programmes Nairobi",
-      "children AI education Kenya",
-      "extracurricular activities Nairobi",
-      "Sprouts Explorers Builders Innovators",
-    ],
-    h1: "Kids AI programme stages, ages 8 to 17.",
-  },
-  "/teams": {
-    title: "AI Training & Youth Programmes for Organisations in Kenya | AkiliNest",
-    description:
-      "Four pathways for organisations in Kenya: corporate AI training, educator AI training, youth AI capability cohorts, and programme partnerships for education and youth development.",
-    keywords: [
-      "corporate AI training Kenya",
-      "AI training for teams Kenya",
-      "youth programmes Kenya",
-      "AI upskilling Kenya",
-    ],
-    h1: "AI training and youth programmes for organisations in Kenya.",
-  },
-  "/teams/organisations": {
-    title: "Youth Programme Design & Implementation Partner in Kenya | AkiliNest",
-    description:
-      "AkiliNest partners with organisations working on education, employability, entrepreneurship and digital inclusion in Kenya: programme design, curriculum development, implementation and capacity building.",
-    keywords: [
-      "youth programme partner Kenya",
-      "education programme design Kenya",
-      "curriculum development Kenya",
-      "youth development organisation Kenya",
-    ],
-    h1: "Helping organisations prepare young people for what comes next.",
-  },
-  "/for-youth": {
-    title: "AI Training & Upskilling for Youth in Kenya | Jobs & Enterprise | AkiliNest",
-    description:
-      "AI upskilling for young people in Kenya: stay relevant in the job market and grow the skills to build better enterprises. Sign up yourself, or bring a group through your organisation.",
-    keywords: [
-      "AI training for youth Kenya",
-      "AI skills for youth Kenya",
-      "youth employability Kenya",
-      "AI training for young people Nairobi",
-      "AI for entrepreneurship Kenya",
-    ],
-    h1: "AI capabilities for work, opportunity and everyday life.",
-  },
-  "/teams/corporate": {
-    title: "Corporate AI Training in Kenya | Enterprise Solutions | AkiliNest",
-    description:
-      "Corporate AI training in Kenya for enterprise teams. Workflow readiness audits, custom AI playbooks, applied team cohorts and executive transformation labs from AkiliNest.",
-    keywords: [
-      "corporate AI training Kenya",
-      "AI upskilling Kenya",
-      "AI training for teams Kenya",
-      "AI workshop Nairobi",
-    ],
-    h1: "Corporate AI training in Kenya.",
-  },
-  "/teams/educators": {
-    title: "AI Training for Teachers in Kenya | Educator Solutions | AkiliNest",
-    description:
-      "Practical AI training for teachers and schools in Kenya. Educator readiness audits, integration playbooks, hands-on teacher cohorts and leadership labs from AkiliNest.",
-    keywords: [
-      "AI training for teachers Kenya",
-      "AI upskilling Kenya",
-      "AI workshop Nairobi",
-      "AI training Kenya",
-    ],
-    h1: "AI training for teachers in Kenya.",
-  },
-  "/ai-classes-for-kids-8-12-nairobi": {
-    title: "AI Classes for Kids Aged 8 to 12 in Nairobi | AkiliNest",
-    description:
-      "AI classes for kids aged 8 to 12 in Nairobi. Sprouts (8–10) builds creativity before AI; Explorers (11–12) learns to question it. Small-group holiday bootcamps off Ngong Road.",
+      "AI classes for kids aged 10 to 12 in Nairobi. The Explorers stage teaches children to question AI, not just use it. Small-group holiday bootcamps, next in 2027.",
     keywords: [
       "AI classes for kids Nairobi",
-      "AI for 8 year olds",
-      "AI classes for 10 year olds Nairobi",
+            "AI classes for 10 year olds Nairobi",
       "AI for primary school kids Kenya",
     ],
-    h1: "AI classes for kids aged 8 to 12 in Nairobi.",
+    h1: "AI classes for kids aged 10 to 12 in Nairobi.",
   },
   "/ai-for-teens-nairobi": {
-    title: "AI Classes for Teens in Nairobi, Ages 13 to 17 | AkiliNest",
+    title: "AI Classes for Teens in Nairobi, 13 to Form 4 Leavers | AkiliNest",
     description:
-      "AI classes for teenagers in Nairobi. Builders (13–14) make real digital products; Innovators (15–17) tackle real problems with research and ethics. Holiday bootcamps off Ngong Road.",
+      "AI classes for teenagers in Nairobi, age 13 to Form 4 leavers. Builders make real digital products; Innovators tackle real problems with research and ethics.",
     keywords: [
       "AI for teens Nairobi",
       "AI classes for teenagers Kenya",
       "AI bootcamp for teens Nairobi",
       "tech holiday programme teens Nairobi",
     ],
-    h1: "AI classes for teens in Nairobi, ages 13 to 17.",
+    h1: "AI classes for teens in Nairobi, age 13 to Form 4 leavers.",
   },
   "/ai-for-schools-kenya": {
     title: "AI for Schools in Kenya | Teacher Training & Learner Programmes | AkiliNest",
@@ -271,6 +180,13 @@ export const PAGE_SEO = {
     title: "Terms of Service | AkiliNest",
     description:
       "Terms and conditions for AkiliNest programmes, enrolment, and website use.",
+  },
+  "/private-ai-tutor-nairobi": {
+    title: "Private AI Tutor in Nairobi, Online or at Home | AkiliNest",
+    description:
+      "Private AI classes in Nairobi, online or at home. Online: KES 1,500 per hour per student. Home classes: ask us. WhatsApp 0702 820 845.",
+    keywords: ["private AI tutor Nairobi", "AI tutor for kids Kenya", "online AI classes Kenya"],
+    h1: "Private AI tutor in Nairobi, online or at home.",
   },
 };
 

@@ -24,13 +24,13 @@ const notIdealFor = [
 const steps = [
   {
     n: "01",
-    title: "Book a Holiday Bootcamp Spot",
-    desc: "The next intake runs November to December 2026 at heARTspace, Nairobi. See the Think-First cycle in action with your child.",
+    title: "Ask About a Class",
+    desc: "Take private classes online or at home, or ask us about the next bootcamps. The next bootcamps will be in 2027. Dates are not set yet.",
   },
   {
     n: "02",
     title: "Choose the Right Stage",
-    desc: "Sprouts (8–10), Explorers (11–12), Builders (13–14), or Innovators (15–17). Age-appropriate creative intelligence.",
+    desc: "Explorers (10–12), Builders (13–14) or Innovators (15 to Form 4 leavers). Age-appropriate creative intelligence.",
   },
   {
     n: "03",
@@ -50,8 +50,8 @@ const steps = [
 ];
 
 const requirements = [
-  { title: "Ages 8–17", desc: "Programmes designed for each developmental stage" },
-  { title: "Nairobi-based or able to travel", desc: "Sessions at heARTspace, Kabarnet Road" },
+  { title: "Ages 10 to Form 4 leavers", desc: "Programmes designed for each developmental stage" },
+  { title: "In Nairobi, or anywhere online", desc: "Or join our online classes" },
   { title: "Open-minded about AI", desc: "Not anti-technology, pro-thinking" },
   { title: "Willingness to engage", desc: "Parent Series and family conversations amplify results" },
 ];

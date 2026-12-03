@@ -19,20 +19,12 @@ import NotFound from "@/pages/not-found";
  * on mobile data.
  */
 const Teams = lazy(() => import("@/pages/Teams"));
-const AiTrainingKenya = lazy(() => import("@/pages/AiTrainingKenya"));
-const TeamsEducators = lazy(() => import("@/pages/TeamsEducators"));
-const TeamsCorporate = lazy(() => import("@/pages/TeamsCorporate"));
-const ForYouth = lazy(() => import("@/pages/ForYouth"));
-const TeamsOrganisations = lazy(() => import("@/pages/TeamsOrganisations"));
-const KidsBootcamps = lazy(() => import("@/pages/KidsBootcamps"));
 const Hero2026 = lazy(() => import("@/pages/Hero2026"));
-const Insights = lazy(() => import("@/pages/Insights"));
 const InsightPost = lazy(() => import("@/pages/InsightPost"));
-const Programme = lazy(() => import("@/pages/Programme"));
 const ParentSeries = lazy(() => import("@/pages/ParentSeries"));
-const Events = lazy(() => import("@/pages/Events"));
 const About = lazy(() => import("@/pages/About"));
 const Faq = lazy(() => import("@/pages/Faq"));
+const AiClasses = lazy(() => import("@/pages/AiClasses"));
 const Contact = lazy(() => import("@/pages/Contact"));
 const Blog = lazy(() => import("@/pages/Blog"));
 const BlogPost = lazy(() => import("@/pages/BlogPost"));
@@ -63,22 +55,15 @@ function AppRouter() {
         <Suspense fallback={<div className="min-h-screen bg-[#F9F5EE]" />}>
         <Switch>
           <Route path="/" component={Home} />
-          <Route path="/ai-training-kenya" component={AiTrainingKenya} />
-          <Route path="/teams/educators" component={TeamsEducators} />
-          <Route path="/teams/corporate" component={TeamsCorporate} />
-          <Route path="/teams/organisations" component={TeamsOrganisations} />
+          <Route path="/ai-classes" component={AiClasses} />
           <Route path="/teams" component={Teams} />
-          <Route path="/kids-ai-bootcamps" component={KidsBootcamps} />
-          <Route path="/for-youth" component={ForYouth} />
-          <Route path="/ai-classes-for-kids-8-12-nairobi" component={SearchLanding} />
+          <Route path="/ai-classes-for-kids-10-12-nairobi" component={SearchLanding} />
+          <Route path="/private-ai-tutor-nairobi" component={SearchLanding} />
           <Route path="/ai-for-teens-nairobi" component={SearchLanding} />
           <Route path="/ai-for-schools-kenya" component={SearchLanding} />
           <Route path="/hero-2026" component={Hero2026} />
-          <Route path="/insights" component={Insights} />
           <Route path="/insights/:slug" component={InsightPost} />
-          <Route path="/programme" component={Programme} />
           <Route path="/pis" component={ParentSeries} />
-          <Route path="/events" component={Events} />
           <Route path="/about" component={About} />
           <Route path="/faq" component={Faq} />
           <Route path="/contact" component={Contact} />

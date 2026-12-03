@@ -5,32 +5,31 @@ import { CALL_NUMBER_INTL, CALL_TEL_URL, SOCIAL_LINKS, WHATSAPP_NUMBER_DISPLAY }
 
 const footerLinks = {
   teams: [
-    { label: "AI for youth", href: "/for-youth" },
-    { label: "All four pathways", href: "/teams" },
-    { label: "Partner organisations", href: "/teams/organisations" },
-    { label: "Corporate teams", href: "/teams/corporate" },
-    { label: "Educator teams", href: "/teams/educators" },
+    { label: "Schools & organisations", href: "/teams" },
+    { label: "AI for schools in Kenya", href: "/ai-for-schools-kenya" },
+    { label: "Corporate teams", href: "/teams#corporate" },
+    { label: "Partner organisations", href: "/teams#organisations" },
     { label: "Book a discovery call", href: "/contact" },
   ],
   kids: [
-    { label: "AI for kids bootcamps", href: "/kids-ai-bootcamps" },
-    { label: "AI classes, ages 8 to 12", href: "/ai-classes-for-kids-8-12-nairobi" },
+    { label: "All AI classes & prices", href: "/ai-classes" },
+    { label: "AI classes, ages 10 to 12", href: "/ai-classes-for-kids-10-12-nairobi" },
     { label: "AI classes for teens", href: "/ai-for-teens-nairobi" },
-    { label: "AI for schools", href: "/ai-for-schools-kenya" },
-    { label: "Programme stages", href: "/programme" },
-    { label: "Parent Intelligence Series", href: "/pis" },
-    { label: "Camps & events", href: "/events" },
-    { label: "Parents' guide", href: "/parents-guide" },
+    { label: "Private AI tutor", href: "/private-ai-tutor-nairobi" },
+    { label: "Holiday bootcamps", href: "/ai-classes#bootcamps" },
+    { label: "AI for youth", href: "/ai-classes#youth" },
   ],
   company: [
     { label: "About AkiliNest", href: "/about" },
-    { label: "Insights", href: "/insights" },
+    { label: "Parent guides", href: "/blog" },
+    { label: "Parents' guide", href: "/parents-guide" },
+    { label: "Parent Intelligence Series", href: "/pis" },
     { label: "H.E.R.O. 2026", href: "/hero-2026" },
-    { label: "Parent guides (blog)", href: "/blog" },
     { label: "FAQ", href: "/faq" },
     { label: "Contact", href: "/contact" },
   ],
 };
+
 
 export default function Footer() {
   return (
@@ -54,7 +53,7 @@ export default function Footer() {
             </p>
             <p className="text-sm text-white/35 leading-relaxed font-sans">
               An education and youth-development organisation in Nairobi: foundations for children
-              aged 8 to 17, practical AI capability for youth, and programmes designed and
+              from age 10 to Form 4 leavers, practical AI capability for youth, and programmes designed and
               delivered with partner organisations.
             </p>
           </div>
@@ -71,7 +70,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-10 mb-14">
           <div>
             <h5 className="text-[10px] font-bold tracking-[1.5px] uppercase text-white/30 mb-5 font-sans">
-              Youth &amp; Organisations
+              Organisations
             </h5>
             <div className="flex flex-col gap-1">
               {footerLinks.teams.map((link) => (
@@ -88,7 +87,7 @@ export default function Footer() {
 
           <div>
             <h5 className="text-[10px] font-bold tracking-[1.5px] uppercase text-white/30 mb-5 font-sans">
-              AI for Kids
+              AI classes
             </h5>
             <div className="flex flex-col gap-1">
               {footerLinks.kids.map((link) => (

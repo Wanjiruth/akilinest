@@ -166,7 +166,7 @@ export default function TeamsCorporate() {
             </h2>
             <p className="text-base text-[#4A4860] leading-relaxed mb-6 font-sans">
               We run AI workshops in Nairobi and work with teams across Kenya, on site at your
-              offices or at our space. Engagements are scoped on the discovery call, based on your
+              offices. Engagements are scoped on the discovery call, based on your
               team&rsquo;s size and the work you want to improve.
             </p>
             <Link

@@ -5,13 +5,11 @@ export function asset(path: string): string {
 }
 
 export const IMAGES = {
-  parentLearning1: "images/parent-learning-1.jpg",
-  parentLearning2: "images/parent-learning-2.jpg",
   parentLearning3: "images/parent-learning-3.jpg",
-  kidsCrafts: "images/kids-crafts.jpg",
-  flyerJune27: "images/flyer-june27.png",
-  flyerHolidayCamps: "images/flyer-holiday-camps.jpg",
-  eventSpace: "event-space.jpg",
+  /** Parent at work at home, cropped so no child is in the frame. */
+  parentHands: "images/parent-learning-1-hands.jpg",
+  /** Hands, laptop and robotics kit from a class, cropped so no face shows. */
+  sessionHands: "images/session-hands.jpg",
   pitchStage: "images/pitch-stage.jpg",
   pitchGroup: "images/pitch-group.jpg",
   sessionLaptop: "images/session-laptop.jpg",
@@ -19,7 +17,10 @@ export const IMAGES = {
   heroCohort: "images/hero-cohort.jpg",
   pitchStage2: "images/pitch-stage-2.jpg",
   sessionScreen: "images/session-screen.jpg",
-  workSprouts: "work-sprouts.webp",
+  learnerComic: "images/learner-comic.webp",
+  learnersSearch: "images/learners-search.webp",
+  learnerBack: "images/learner-back.webp",
+  learnerTyping: "images/learner-typing.webp",
   workExplorers: "work-explorers.webp",
   workBuilders: "work-builders.webp",
 } as const;

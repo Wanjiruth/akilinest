@@ -35,7 +35,7 @@ export default function BlogPost() {
         <div className="bg-gradient-to-br from-[#0B4D5F] to-[#0D0C18] px-6 md:px-14 pt-32 pb-16">
           <div className="max-w-3xl mx-auto">
             <Link href="/blog" className="text-sm text-white/80 hover:text-white mb-6 inline-block">
-              ← All parent guides
+              ← All articles
             </Link>
             <span className="text-[10px] font-bold tracking-[1.5px] uppercase text-[#7BCFE8] block mb-3">
               {CATEGORY_LABELS[post.category]}

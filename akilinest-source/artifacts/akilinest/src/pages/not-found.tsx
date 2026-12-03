@@ -40,10 +40,9 @@ export default function NotFound() {
             <div className="flex flex-wrap justify-center gap-2">
               {[
                 { label: "Home", href: "/" },
-                { label: "Programmes", href: "/programme" },
-                { label: "Events", href: "/events" },
+                { label: "What we offer", href: "/ai-classes" },
                 { label: "Blog", href: "/blog" },
-                { label: "FAQ", href: "/faq" },
+                { label: "Contact", href: "/contact" },
               ].map((link) => (
                 <Link
                   key={link.label}

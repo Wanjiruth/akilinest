@@ -75,8 +75,8 @@ export default function ParentSeries() {
         </Reveal>
         <Reveal delay={100}>
           <img
-            src={asset(IMAGES.parentLearning3)}
-            alt="A mother and child using laptops and tablets together for learning at home"
+            src={asset(IMAGES.parentHands)}
+            alt="A parent working through notes and a laptop at home"
             loading="lazy"
             className="rounded-2xl object-cover w-full aspect-[4/3] shadow-xl mb-6 lg:mb-0"
           />

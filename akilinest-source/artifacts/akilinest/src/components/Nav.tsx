@@ -1,29 +1,23 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
-import { TEAM_CTA_LABEL, TEAM_CTA_LABEL_SHORT } from "@/content/teams";
+import { WHATSAPP_ASK_URL } from "@/content/site";
 
 /**
- * Three audiences, then the umbrella. Kids and Youth are the people we serve;
- * Teams is where the organisations that commission the work go, so it carries
- * the corporate, educator and partnership pathways beneath it.
- *
- * "For Kids" points at /kids-ai-bootcamps rather than a tidier /for-kids. The
- * label changed, the URL did not: it is the page that ranks hardest, and there
- * is no reason to hand that back for symmetry with its neighbours.
+ * Every main page one tap away (Ruth, 3 Dec 2026: keep the information, make it
+ * easy to navigate). The WhatsApp button stays beside the menu.
  */
 const navLinks = [
   { name: "Home", href: "/" },
-  { name: "For Kids", href: "/kids-ai-bootcamps" },
-  { name: "For Youth", href: "/for-youth" },
-  { name: "Teams", href: "/teams" },
-  { name: "Insights", href: "/insights" },
-  { name: "Blog", href: "/blog" },
+  { name: "AI classes", href: "/ai-classes" },
+  { name: "Organisations", href: "/teams" },
+  { name: "Parent guides", href: "/blog" },
   { name: "About", href: "/about" },
   { name: "Contact", href: "/contact" },
 ];
 
 /** A nav link is active on its own route and on any route nested beneath it. */
 function isActive(location: string, href: string): boolean {
+  if (href === "/") return location === "/";
   return location === href || location.startsWith(`${href}/`);
 }
 
@@ -67,7 +61,6 @@ export default function Nav() {
               width="215"
               height="160"
               loading="eager"
-              decoding="async"
               className={`w-auto object-contain transition-all duration-300 ${
                 isScrolled ? "h-11 md:h-12" : "h-12 md:h-16"
               }`}
@@ -79,7 +72,7 @@ export default function Nav() {
               <Link
                 key={link.name}
                 href={link.href}
-                className={`relative text-[13px] px-3.5 py-2 rounded-lg transition-all whitespace-nowrap font-sans ${
+                className={`relative text-[14px] px-3 py-2 rounded-lg transition-all whitespace-nowrap font-sans ${
                   isActive(location, link.href)
                     ? "text-[#0B4D5F] font-bold"
                     : "text-[#0D0C18]/75 hover:text-[#0D0C18] font-semibold"
@@ -92,23 +85,27 @@ export default function Nav() {
                 )}
               </Link>
             ))}
-            <Link
-              href="/contact"
+            <a
+              href={WHATSAPP_ASK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-[#E8693A] hover:bg-[#C4561A] text-white px-5 py-2.5 rounded-full text-[12px] font-bold transition-all ml-3 whitespace-nowrap shadow-sm hover:shadow-md font-sans"
               data-testid="button-nav-cta"
             >
-              {TEAM_CTA_LABEL}
-            </Link>
+              WhatsApp us
+            </a>
           </nav>
 
           <div className="flex lg:hidden items-center gap-2 shrink-0">
-            <Link
-              href="/contact"
+            <a
+              href={WHATSAPP_ASK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-[#E8693A] hover:bg-[#C4561A] text-white px-4 py-2 rounded-full text-[11px] font-bold transition-all whitespace-nowrap font-sans"
               data-testid="button-nav-cta-mobile"
             >
-              {TEAM_CTA_LABEL_SHORT}
-            </Link>
+              WhatsApp us
+            </a>
             <button
               onClick={() => setMenuOpen((o) => !o)}
               aria-label="Toggle menu"
@@ -188,13 +185,15 @@ export default function Nav() {
           </nav>
 
           <div className="px-6 pb-8">
-            <Link
-              href="/contact"
+            <a
+              href={WHATSAPP_ASK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="block w-full text-center bg-[#E8693A] hover:bg-[#C4561A] text-white px-5 py-3.5 rounded-full text-sm font-bold transition-all font-sans"
               data-testid="button-mobile-cta"
             >
-              {TEAM_CTA_LABEL}
-            </Link>
+              WhatsApp us
+            </a>
           </div>
         </div>
       </div>

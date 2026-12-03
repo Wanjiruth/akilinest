@@ -31,11 +31,11 @@ const QUESTIONS = [
   },
   {
     q: "Do you deliver AI training in person or online?",
-    a: "In person, on site at your offices in Nairobi or at our space, and we work with teams across Kenya. Educator teams often use a staff development day. Sessions are built on your own documents and tasks, which is the part that does not work as well remotely.",
+    a: "In person, on site at your offices in Nairobi, and we work with teams across Kenya. Educator teams often use a staff development day. Sessions are built on your own documents and tasks, which is the part that does not work as well remotely.",
   },
   {
     q: "Do you offer AI training for children?",
-    a: "Yes, separately, and it is the work we are best known for in Kenya. Our creative AI bootcamps run during the school holidays at heARTspace, Nairobi, for young people aged 8 to 17, across four age stages. They are a different programme from our team training, with a different approach.",
+    a: "Yes, separately, and it is the work we are best known for in Kenya. Our creative AI bootcamps run during the school holidays in Nairobi, for young people from age 10 to Form 4 leavers, across three age stages. They are a different programme from our team training, with a different approach.",
   },
 ];
 
@@ -54,7 +54,7 @@ const PATHWAYS = [
   },
   {
     name: "AI bootcamps for kids",
-    desc: "Creative AI bootcamps in Nairobi for young people aged 8 to 17, across four age stages, during the school holidays.",
+    desc: "Creative AI bootcamps in Nairobi for young people from age 10 to Form 4 leavers, across three age stages, during the school holidays.",
     href: "/kids-ai-bootcamps",
     cta: "See kids AI bootcamps",
   },
@@ -93,7 +93,7 @@ export default function AiTrainingKenya() {
             <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-5 font-sans">
               AkiliNest is an AI training company based in Nairobi, Kenya. We run practical AI
               training for workplace teams, AI training for teachers and school leadership, and
-              creative AI bootcamps for young people aged 8 to 17.
+              creative AI bootcamps for young people from age 10 to Form 4 leavers.
             </p>
             <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-9 font-sans">
               Kenya has the highest rate of ChatGPT use of any country in the world, at 42.1% of
@@ -188,9 +188,7 @@ export default function AiTrainingKenya() {
               Where is AkiliNest based?
             </h2>
             <p className="text-base text-[#4A4860] leading-relaxed mb-5 font-sans">
-              We are based in Nairobi, Kenya. Team sessions run on site at your offices in Nairobi
-              or at our space, and we work with organisations across Kenya. Our kids AI bootcamps
-              run at heARTspace on Kabarnet Road, off Ngong Road, Nairobi.
+              We are based in Nairobi, Kenya. Team sessions run on site at your offices in Nairobi, and we work with organisations across Kenya. Our kids AI bootcamps run in Nairobi.
             </p>
             <p className="text-base text-[#4A4860] leading-relaxed font-sans">
               AkiliNest was selected for H.E.R.O. 2026, one of 20 startups chosen from 324

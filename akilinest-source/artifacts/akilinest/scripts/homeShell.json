@@ -1,11 +1,87 @@
 [
  {
   "tag": "h2",
-  "text": "Different ages. Different needs. One changing world."
+  "text": "Where would you like to go?"
+ },
+ {
+  "tag": "h3",
+  "text": "AI for Kids"
  },
  {
   "tag": "p",
-  "text": "What a nine-year-old needs from AI and what a twenty-two-year-old needs from it are not the same thing, and neither is served well by a single programme."
+  "text": "Holiday bootcamps and classes."
+ },
+ {
+  "tag": "h3",
+  "text": "Classes & prices"
+ },
+ {
+  "tag": "p",
+  "text": "Online, Saturday and bootcamps."
+ },
+ {
+  "tag": "h3",
+  "text": "Private AI tutor"
+ },
+ {
+  "tag": "p",
+  "text": "Online or at home."
+ },
+ {
+  "tag": "h3",
+  "text": "AI for Youth"
+ },
+ {
+  "tag": "p",
+  "text": "Practical AI for work and business."
+ },
+ {
+  "tag": "h3",
+  "text": "Schools & organisations"
+ },
+ {
+  "tag": "p",
+  "text": "Programmes and teacher training."
+ },
+ {
+  "tag": "h3",
+  "text": "Guides for parents"
+ },
+ {
+  "tag": "p",
+  "text": "Short reads on kids and AI."
+ },
+ {
+  "tag": "h2",
+  "text": "What we offer"
+ },
+ {
+  "tag": "h3",
+  "text": "Online classes"
+ },
+ {
+  "tag": "p",
+  "text": "AI classes online, from home. KES 1,500 per hour per student."
+ },
+ {
+  "tag": "h3",
+  "text": "Saturday AI classes"
+ },
+ {
+  "tag": "p",
+  "text": "AI classes on Saturdays. Ask us for the start date."
+ },
+ {
+  "tag": "h3",
+  "text": "Bootcamps"
+ },
+ {
+  "tag": "p",
+  "text": "Holiday AI bootcamps. Next bootcamps: 2027."
+ },
+ {
+  "tag": "h2",
+  "text": "Different ages. Different needs."
  },
  {
   "tag": "h3",
@@ -16,10 +92,6 @@
   "text": "Build the foundations."
  },
  {
-  "tag": "p",
-  "text": "We build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology."
- },
- {
   "tag": "h3",
   "text": "AI for Youth"
  },
@@ -28,20 +100,12 @@
   "text": "Build practical capability."
  },
  {
-  "tag": "p",
-  "text": "We upskill young people with practical AI, so they stay relevant in the job market and grow the skills to build better enterprises."
- },
- {
   "tag": "h3",
   "text": "For Organisations"
  },
  {
   "tag": "p",
   "text": "Build programmes that reach further."
- },
- {
-  "tag": "p",
-  "text": "We design and implement education and youth programmes that respond to changing skills, employment and technology needs."
  },
  {
   "tag": "h2",
@@ -53,11 +117,11 @@
  },
  {
   "tag": "p",
-  "text": "Creative AI bootcamps for children aged 8 to 17 in the school holidays, and AI upskilling that keeps young people relevant in the job market and growing their enterprises."
+  "text": "Bootcamps for ages 10 to Form 4 leavers, and AI skills for youth."
  },
  {
   "tag": "h3",
-  "text": "More than 1,000 children taught"
+  "text": "1,000+ children taught"
  },
  {
   "tag": "p",
@@ -65,11 +129,11 @@
  },
  {
   "tag": "h3",
-  "text": "Measured against an international standard"
+  "text": "An international standard"
  },
  {
   "tag": "p",
-  "text": "The kids programme is mapped to the AI Literacy Framework from the OECD and the European Commission."
+  "text": "Mapped to the OECD and European Commission AI Literacy Framework."
  },
  {
   "tag": "h3",
@@ -77,7 +141,7 @@
  },
  {
   "tag": "p",
-  "text": "One of 20 startups chosen from 324 applications across 23 countries."
+  "text": "One of 20 startups chosen from 324 applications in 23 countries."
  },
  {
   "tag": "h2",
@@ -85,47 +149,7 @@
  },
  {
   "tag": "p",
-  "text": "AI is already changing how people learn, create and work. The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of workers' existing skill sets may be transformed or become outdated by 2030. At the same time, demand is growing for both technology skills and human capabilities such as creative thinking and analytical thinking."
- },
- {
-  "tag": "p",
-  "text": "But access to AI tools is only one part of the equation."
- },
- {
-  "tag": "p",
-  "text": "Young people also need to know:"
- },
- {
-  "tag": "h3",
-  "text": "How to use AI well"
- },
- {
-  "tag": "p",
-  "text": "Not just what tool to open, but how to use it to learn, research, communicate, create and solve problems."
- },
- {
-  "tag": "h3",
-  "text": "How to think alongside AI"
- },
- {
-  "tag": "p",
-  "text": "AI can generate answers quickly. Young people still need judgement, critical thinking and the ability to question what they receive."
- },
- {
-  "tag": "h3",
-  "text": "How to prepare for changing opportunities"
- },
- {
-  "tag": "p",
-  "text": "Career pathways are evolving. Young people need exposure to emerging fields and the capabilities that will remain valuable."
- },
- {
-  "tag": "h3",
-  "text": "How to turn knowledge into capability"
- },
- {
-  "tag": "p",
-  "text": "Knowing about AI is different from being able to use it effectively in real situations."
+  "text": "39% of workers' skills may change by 2030 (World Economic Forum, Future of Jobs Report 2025)."
  },
  {
   "tag": "p",
@@ -137,10 +161,6 @@
  },
  {
   "tag": "p",
-  "text": "Schools, youth programmes, employers and community organisations are already in front of the young people we exist to serve. We work through them: designing and implementing programmes, and building the capability of the teachers, facilitators and staff who deliver them."
- },
- {
-  "tag": "p",
-  "text": "That work also stands on its own. Workplace and educator teams come to us for practical AI training whether or not a youth programme is attached."
+  "text": "We design and run programmes with schools, youth groups and employers, and train the people who teach."
  }
 ]

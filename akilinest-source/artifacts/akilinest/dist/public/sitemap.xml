@@ -6,57 +6,12 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://akilinest.co.ke/ai-training-kenya</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://akilinest.co.ke/teams</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://akilinest.co.ke/for-youth</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/teams/organisations</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/teams/corporate</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/teams/educators</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/kids-ai-bootcamps</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
     <loc>https://akilinest.co.ke/hero-2026</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/insights</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/programme</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/events</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -86,6 +41,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://akilinest.co.ke/ai-classes</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://akilinest.co.ke/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -101,7 +61,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://akilinest.co.ke/ai-classes-for-kids-8-12-nairobi</loc>
+    <loc>https://akilinest.co.ke/ai-classes-for-kids-10-12-nairobi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/private-ai-tutor-nairobi</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -170,12 +135,6 @@
   </url>
   <url>
     <loc>https://akilinest.co.ke/insights/ai-for-teachers-kenya</loc>
-    <lastmod>2026-08-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://akilinest.co.ke/insights/how-to-choose-ai-bootcamp-for-kids-nairobi</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -273,6 +232,12 @@
   <url>
     <loc>https://akilinest.co.ke/blog/parenting-digital-age-africa</loc>
     <lastmod>2026-02-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akilinest.co.ke/blog/how-to-choose-ai-bootcamp-for-kids-nairobi</loc>
+    <lastmod>2026-08-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

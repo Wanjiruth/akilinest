@@ -1,4 +1,4 @@
-import { Link } from "wouter";
+import { useEffect } from "react";
 import { Reveal } from "@/components/Reveal";
 import PageMeta from "@/components/PageMeta";
 import { pageSeo } from "@/lib/pageSeo.mjs";
@@ -9,6 +9,15 @@ import { teamPathways } from "@/content/pathways";
 import { TEAM_CTA_LABEL } from "@/content/teams";
 
 export default function Teams() {
+  // Old pathway pages 301 to /teams#corporate and so on: jump after the router
+  // has scrolled to the top.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (!id) return;
+    const t = window.setTimeout(() => document.getElementById(id)?.scrollIntoView(), 80);
+    return () => window.clearTimeout(t);
+  }, []);
+
   return (
     <>
       <PageMeta
@@ -24,26 +33,15 @@ export default function Teams() {
         <div className="relative z-10 max-w-6xl mx-auto px-6 md:px-14 pt-32 md:pt-40 pb-16 md:pb-20">
           <Reveal>
             <span className="text-[11px] font-bold tracking-[2px] uppercase text-[#0B4D5F] mb-6 block font-sans">
-              AkiliNest Teams
+              Schools &amp; organisations
             </span>
             <h1 className="font-serif text-[clamp(2.2rem,5vw,4rem)] font-bold leading-[1.05] tracking-tight text-[#0D0C18] mb-6 max-w-3xl">
               AI training and youth programmes for organisations in Kenya.
             </h1>
 
-            <h2 className="font-serif text-[clamp(1.3rem,2.4vw,1.9rem)] font-bold text-[#0B4D5F] leading-snug mb-6 max-w-2xl">
-              Empowering people for the AI era.
-            </h2>
-            <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-5 font-sans">
-              Technology moves fast, but the human capability to use it effectively is often left
-              behind. Whether in a high-performing corporate office or a modern classroom, the
-              biggest bottleneck is not the software itself. It is the gap between having tools and
-              actually knowing how to execute with them.
-            </p>
-            <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-9 font-sans">
-              At AkiliNest we bridge that gap. We do not teach abstract theory or sell one-off
-              software subscriptions. We build practical, structured operating systems and hands-on
-              training tracks, and we design and implement youth programmes with the organisations
-              already working alongside young people.
+            <p className="text-lg md:text-xl text-[#4A4860] max-w-2xl leading-relaxed mb-9 font-sans">
+              Schools, employers and youth organisations: we design and run AI programmes, and train
+              the people who teach and lead them.
             </p>
             <a
               href="#pathways"
@@ -101,7 +99,7 @@ export default function Teams() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
             {teamPathways.map((p, i) => (
               <Reveal key={p.key} delay={i * 80}>
-                <div className="bg-white border border-black/8 rounded-3xl p-8 md:p-10 h-full flex flex-col">
+                <div id={p.key} className="bg-white border border-black/8 rounded-3xl p-8 md:p-10 h-full flex flex-col scroll-mt-24">
                   <span className="font-serif text-sm font-bold text-[#0B4D5F]/50 tabular-nums mb-3 block">
                     0{p.number}
                   </span>
@@ -132,13 +130,13 @@ export default function Teams() {
                     </div>
                   </div>
 
-                  <Link
+                  <a
                     href={p.href}
                     data-testid={`pathway-${p.key}`}
                     className="inline-flex items-center justify-center w-full bg-[#0B4D5F] hover:bg-[#0D0C18] text-white font-bold text-sm px-6 py-4 rounded-full transition-all font-sans"
                   >
                     {p.cta}
-                  </Link>
+                  </a>
                 </div>
               </Reveal>
             ))}

@@ -27,13 +27,12 @@ export const ORG = {
   /** The calls line. WhatsApp is a separate number, 0702 820 845. */
   telephone: "+254742238684",
   description:
-    "AkiliNest teaches AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for children aged 8 to 17. It also builds practical AI capability for youth, and designs and implements education and youth programmes with partner organisations.",
+    "AkiliNest teaches AI to young people from age 10 to Form 4 leavers in Nairobi, Kenya: online classes, Saturday AI classes and holiday bootcamps. It also trains educators.",
   knowsAbout: [
     "AI for kids",
     "AI education for children",
     "Creative AI bootcamps",
     "AI literacy",
-    "AI skills for youth",
     "AI training for teachers",
   ],
   sameAs: [
@@ -43,21 +42,19 @@ export const ORG = {
   ],
 };
 
-/** The room the kids bootcamps and camps actually run in. */
-export const VENUE_NAME = "heARTspace";
-export const VENUE_STREET = "Kabarnet Road, off Ngong Road";
+/** No fixed venue: learners are told where when they register. */
+export const VENUE_NAME = "Nairobi";
 
 /** The venue's address. Only used for places we actually teach in. */
 const venueAddress = () => ({
   "@type": "PostalAddress",
-  streetAddress: VENUE_STREET,
   addressLocality: "Nairobi",
   addressCountry: "KE",
 });
 
 /**
- * The organisation's own address stays at city level. heARTspace is where the
- * kids camps run, not a registered business address, and claiming a street we
+ * The organisation's own address stays at city level. There is no fixed
+ * venue as of December 2026, and claiming a street we
  * have not confirmed is exactly the kind of detail Google penalises.
  */
 const orgAddress = () => ({
@@ -197,8 +194,8 @@ export function courseSchema({
 }
 
 /**
- * The four kids stages as a Course list. One page carrying several courses is
- * an ItemList of Course in Google's model, not four loose Course blocks.
+ * The three kids stages as a Course list. One page carrying several courses is
+ * an ItemList of Course in Google's model, not loose Course blocks.
  */
 export function kidsCoursesSchema(stages) {
   return {
@@ -211,8 +208,8 @@ export function kidsCoursesSchema(stages) {
       item: courseSchema({
         name: `AkiliNest ${stage.name} — Creative AI Bootcamp`,
         description: `${stage.about} ${stage.age}.`,
-        path: "/kids-ai-bootcamps",
-        audience: `Children, ${stage.age.toLowerCase()}`,
+        path: "/ai-classes",
+        audience: `Learners, ${stage.age.toLowerCase()}`,
       }),
     })),
   };

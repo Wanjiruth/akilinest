@@ -147,7 +147,7 @@ export default function Hero2026() {
             <p className="text-base text-[#4A4860] leading-relaxed mb-6 font-sans">
               AkiliNest helps workplace and educator teams in Kenya turn AI into practical
               workflows and responsible everyday use. We also run creative AI bootcamps for young
-              people aged 8 to 17.
+              people from age 10 to Form 4 leavers.
             </p>
             <div className="flex flex-wrap gap-x-8 gap-y-3">
               <Link
@@ -158,7 +158,7 @@ export default function Hero2026() {
                 <span className="w-6 h-px bg-current transition-all group-hover:w-10" />
               </Link>
               <Link
-                href="/kids-ai-bootcamps"
+                href="/ai-classes"
                 className="inline-flex items-center gap-2 text-sm font-bold text-[#0D0C18] hover:text-[#E8693A] transition-colors font-sans group"
               >
                 Kids bootcamps

@@ -37,8 +37,8 @@ export default function EventCTA() {
               Be first to hear about the next intake
             </h2>
             <p className="text-base text-white/70 leading-relaxed mb-6 font-sans">
-              Dates for the next bootcamp are being confirmed. Join the waiting list and we will
-              contact you as soon as they are set.
+              The next bootcamps will be in 2027. Dates are not set yet. Ask us, or take{" "}
+              <Link href="/private-ai-tutor-nairobi" className="underline underline-offset-4 text-white">private classes online or at home</Link>.
             </p>
           </>
         )}

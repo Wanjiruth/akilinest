@@ -2,7 +2,7 @@ import { Link } from "wouter";
 
 /**
  * Renders a paragraph that may carry inline links written markdown-style:
- * "compare the stages on [the programme page](/programme)".
+ * "compare the stages on [the programme page](/ai-classes#stages)".
  *
  * Article copy used to be printed verbatim, so a sentence ending "on
  * /programme." showed the reader a raw path and gave Google nothing to follow.

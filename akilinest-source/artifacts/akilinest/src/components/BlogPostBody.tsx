@@ -1,7 +1,7 @@
 import type { BlogPost } from "@/content/blog";
 import { Link } from "wouter";
 import RichText from "@/components/RichText";
-import { SIGNUP_LABEL, WHATSAPP_URL } from "@/content/events";
+import { AGES, WHATSAPP_ASK_URL } from "@/content/site";
 
 export default function BlogPostBody({ post }: { post: BlogPost }) {
   return (
@@ -18,56 +18,24 @@ export default function BlogPostBody({ post }: { post: BlogPost }) {
       ))}
 
       <div className="mt-12 p-8 bg-[#0B4D5F] rounded-2xl">
-        <p className="text-[11px] font-bold tracking-[1.5px] uppercase text-white/40 mb-3 font-sans">
-          AkiliNest
+        <h3 className="font-serif text-2xl font-bold text-white mb-3">AI classes for kids</h3>
+        <p className="text-lg text-white/90 mb-7 font-sans">
+          {AGES}. Online classes, Saturday AI classes and bootcamps.
         </p>
-        <h3 className="font-serif text-2xl font-bold text-white mb-3">
-          See the AkiliNest approach in action
-        </h3>
-        <p className="text-white/90 mb-7 max-w-lg font-sans">
-          We run creative AI bootcamps for children aged 8 to 17 during the school holidays, and
-          practical AI upskilling for workplace and educator teams.
-        </p>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+        <div className="flex flex-col sm:flex-row gap-3">
           <Link
-            href="/kids-ai-bootcamps"
-            className="block bg-white/8 border border-white/15 rounded-2xl p-5 hover:bg-white/12 transition-colors"
+            href="/ai-classes"
+            className="inline-flex items-center justify-center bg-[#E8693A] text-white font-bold text-base px-8 py-4 rounded-full hover:bg-[#C4561A] transition-colors font-sans"
           >
-            <span className="block font-serif text-lg font-bold text-white mb-1">
-              For your child
-            </span>
-            <span className="block text-sm text-white/85 font-sans">
-              Creative AI bootcamps, ages 8 to 17
-            </span>
-          </Link>
-          <Link
-            href="/teams/educators"
-            className="block bg-white/8 border border-white/15 rounded-2xl p-5 hover:bg-white/12 transition-colors"
-          >
-            <span className="block font-serif text-lg font-bold text-white mb-1">
-              For your school
-            </span>
-            <span className="block text-sm text-white/85 font-sans">
-              AI upskilling for teaching teams
-            </span>
-          </Link>
-        </div>
-
-        <div className="flex flex-wrap gap-4">
-          <Link
-            href="/contact"
-            className="inline-flex bg-[#E8693A] text-white font-bold text-sm px-8 py-4 rounded-full hover:-translate-y-0.5 transition-all font-sans"
-          >
-            {SIGNUP_LABEL}
+            What we offer
           </Link>
           <a
-            href={WHATSAPP_URL}
+            href={WHATSAPP_ASK_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex bg-white/10 border border-white/20 text-white font-semibold text-sm px-8 py-4 rounded-full hover:bg-white/15 transition-all font-sans"
+            className="inline-flex items-center justify-center bg-white/10 border border-white/25 text-white font-bold text-base px-8 py-4 rounded-full hover:bg-white/15 transition-colors font-sans"
           >
-            WhatsApp AkiliNest
+            WhatsApp us
           </a>
         </div>
       </div>

@@ -20,7 +20,7 @@ export type AkiliEvent = {
   featured?: boolean;
 };
 
-export const VENUE = "heARTspace, Kabarnet Road, off Ngong Road, Nairobi";
+export const VENUE = "Nairobi, Kenya";
 export const EVENT_REGISTRATION_URL = "https://forms.gle/soVzS7zP3UECs56M9";
 export const SIGNUP_LABEL = "Register your child";
 export const SIGNUP_LABEL_SHORT = "Register";
@@ -32,24 +32,9 @@ export const WHATSAPP_URL =
  * CAMPS_ANNOUNCED stays false and every surface shows a waiting-list state
  * instead of dates. Never list an intake here until the dates are confirmed.
  */
-export const CAMPS_ANNOUNCED = true;
+export const CAMPS_ANNOUNCED: boolean = false;
 
-export const events: AkiliEvent[] = [
-  {
-    id: "camp-nov-dec",
-    title: "Creative AI Bootcamp: November - December Intake",
-    dates: "November - December 2026",
-    startDate: "2026-11",
-    endDate: "2026-12",
-    time: "Session times confirmed on registration",
-    badge: "Next intake",
-    description:
-      "The next AkiliNest creative AI bootcamp for children aged 8 to 17, across all four programme stages.",
-    highlights: ["Ages 8-17", "Small groups", "Hands-on projects", "heARTspace, Nairobi"],
-    image: "images/flyer-holiday-camps.jpg",
-    featured: true,
-  },
-];
+export const events: AkiliEvent[] = [];
 
 export const featuredEvent: AkiliEvent | undefined = events.find((e) => e.featured) ?? events[0];
 
@@ -57,11 +42,10 @@ export const holidayCamps = events.filter((e) => !e.featured);
 
 export const holidayCampsFlyer = {
   tagline: "Creative AI Bootcamps for Kids",
-  subtitle: "November - December 2026 intake",
-  ages: "For children aged 8-17",
-  time: "Session times confirmed on registration",
+  subtitle: "The next bootcamps will be in 2027. Dates are not set yet.",
+  ages: "For young people from age 10 to Form 4 leavers",
+  time: "Dates not set yet",
   duration: "Small groups, hands-on projects",
-  image: "images/flyer-holiday-camps.jpg",
   pillars: ["Think First", "Create Boldly", "Use AI Wisely"],
-  highlights: ["Ages 8-17", "Small class sizes", "Hands-on projects"],
+  highlights: ["Ages 10 to Form 4 leavers", "Small class sizes", "Hands-on projects"],
 };

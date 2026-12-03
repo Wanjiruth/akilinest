@@ -65,7 +65,7 @@ export const blogPosts: BlogPost[] = [
           "Catch it being wrong together. Ask a chatbot something your child knows well, a favourite animal or football team, and look for the mistakes.",
           "Keep thinking first. Before any tool opens for homework or a project, your child says what they think in one sentence.",
           "Ask them to explain. If your child used AI for something, ask them to talk you through it without looking at the screen.",
-          "For children who want to go further, AkiliNest runs holiday AI bootcamps in Nairobi for [kids aged 8 to 12](/ai-classes-for-kids-8-12-nairobi) and [teens aged 13 to 17](/ai-for-teens-nairobi). See the full [AI for kids programme](/kids-ai-bootcamps), or [get in touch](/contact).",
+          "For children who want to go further, AkiliNest teaches [AI classes for children from age 10 to Form 4 leavers](/ai-classes). Or [get in touch](/contact).",
         ],
       },
     ],
@@ -74,12 +74,12 @@ export const blogPosts: BlogPost[] = [
     slug: "ai-literacy-framework-explained-for-parents",
     title: "What Is AI Literacy for Kids? The New International Framework, Explained for Kenyan Parents",
     description:
-      "The OECD and European Commission have set out what children should be able to do with AI. The four areas in plain language, what they look like at 8 and at 16, and what to ask any AI class for kids.",
+      "The OECD and European Commission have set out what children should be able to do with AI. The four areas in plain language, what they look like at 10 and at 16, and what to ask any AI class for kids.",
     searchQuery: "AI literacy for kids Kenya",
     category: "future-skills",
     date: "2026-09-13",
     readTime: "7 min",
-    heroImage: "images/session-classroom.jpg",
+    heroImage: "images/learner-comic.webp",
     sections: [
       {
         paragraphs: [
@@ -104,7 +104,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "What it looks like at 8, and at 16",
+        heading: "What it looks like at 10, and at 16",
         paragraphs: [
           "The framework describes each competence at a basic, an intermediate and an advanced level, so the same idea grows with the child.",
           "For a younger child, managing AI might mean sorting everyday school tasks into three groups: ones a person should do, ones AI could help with, and ones AI could do alone. For a teenager, it becomes breaking a research project into steps and deciding, deliberately, which steps need their own voice.",
@@ -120,14 +120,14 @@ export const blogPosts: BlogPost[] = [
           "Will my child catch AI being wrong? Checking and rejecting AI output is a skill, and it has to be practised on purpose.",
           "Does the programme talk about bias, data and credit? These sound advanced, but the framework starts them early, at a level a child can manage.",
           "Can my child explain what they made? A finished project a child cannot explain is the tool's work, not theirs.",
-          "For more on choosing a programme, see [how to choose an AI bootcamp for kids in Nairobi](/insights/how-to-choose-ai-bootcamp-for-kids-nairobi).",
+          "For more on choosing a programme, see [how to choose an AI bootcamp for kids in Nairobi](/blog/how-to-choose-ai-bootcamp-for-kids-nairobi).",
         ],
       },
       {
         heading: "How AkiliNest uses the framework",
         paragraphs: [
-          "We have mapped our four stages, from Sprouts at 8 to Innovators at 17, against the framework's four areas, and added topics where the mapping showed a gap: giving credit for ideas, where AI's data comes from and what it costs the planet, and copyright and bias for older learners. The mapping is our own and has not been reviewed by the OECD or the European Commission, and we show it in full so you can judge it yourself.",
-          "See the mapping on the [AI for kids programme page](/kids-ai-bootcamps), read the framework itself at [ailiteracyframework.org](https://ailiteracyframework.org/), or [get in touch](/contact) to ask us how it plays out for your child's age.",
+          "We have mapped our classes against the framework's four areas, and added topics where the mapping showed a gap: giving credit for ideas, where AI's data comes from and what it costs the planet, and copyright and bias for older learners. The mapping is our own and has not been reviewed by the OECD or the European Commission, and we show it in full so you can judge it yourself.",
+          "See [what we offer](/ai-classes), read the framework itself at [ailiteracyframework.org](https://ailiteracyframework.org/), or [get in touch](/contact) to ask us how it plays out for your child's age.",
         ],
       },
     ],
@@ -141,7 +141,7 @@ export const blogPosts: BlogPost[] = [
     category: "ai-safety",
     date: "2026-07-14",
     readTime: "6 min",
-    heroImage: "images/parent-learning-3.jpg",
+    heroImage: "images/learner-typing.webp",
     sections: [
       {
         paragraphs: [
@@ -182,7 +182,7 @@ export const blogPosts: BlogPost[] = [
         heading: "What parents can do this week",
         paragraphs: [
           "Ask your child to show you how they use AI, and watch without judging. Agree that anything strange or upsetting a tool says gets mentioned, and that nobody gets in trouble for it. And keep one habit at home: before any tool opens, your child says what they think first.",
-          "That habit sits at the centre of how we teach [AI for kids at AkiliNest](/kids-ai-bootcamps). For a fuller checklist, read [Is AI safe for my child?](/blog/is-chatgpt-safe-for-my-child)",
+          "That habit sits at the centre of how we teach [AI for kids at AkiliNest](/ai-classes). For a fuller checklist, read [Is AI safe for my child?](/blog/is-chatgpt-safe-for-my-child)",
         ],
       },
     ],
@@ -196,7 +196,7 @@ export const blogPosts: BlogPost[] = [
     category: "future-skills",
     date: "2026-07-08",
     readTime: "5 min",
-    heroImage: "images/session-laptop.jpg",
+    heroImage: "images/learner-back.webp",
     sections: [
       {
         paragraphs: [
@@ -236,7 +236,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How we build thinkers",
         paragraphs: [
           "AkiliNest was built around one idea: children should learn to direct AI, not depend on it. Every session starts with the child’s own thinking, uses AI to challenge it, and ends with the child explaining what they made.",
-          "See how that works at each age in [AI classes for kids aged 8 to 12](/ai-classes-for-kids-8-12-nairobi) and [AI classes for teens](/ai-for-teens-nairobi).",
+          "See how that works in [our classes](/ai-classes).",
         ],
       },
     ],
@@ -250,7 +250,7 @@ export const blogPosts: BlogPost[] = [
     category: "future-skills",
     date: "2026-07-01",
     readTime: "6 min",
-    heroImage: "images/session-classroom.jpg",
+    heroImage: "images/learners-search.webp",
     sections: [
       {
         paragraphs: [
@@ -287,7 +287,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Kenya does not have to wait",
         paragraphs: [
           "Kenya has one of the highest rates of ChatGPT use in the world, so our children are not behind on access. What they need is the understanding Singapore is building deliberately: when AI helps, when it is wrong, how to check it, and how to create with it rather than simply consume.",
-          "That is the work we do at AkiliNest. Our [AI for kids programme](/kids-ai-bootcamps) is mapped to the international AI Literacy Framework from the OECD and the European Commission, and [this guide explains what AI literacy for kids means](/blog/ai-literacy-framework-explained-for-parents).",
+          "That is the work we do at AkiliNest. Our [AI for kids programme](/ai-classes) is mapped to the international AI Literacy Framework from the OECD and the European Commission, and [this guide explains what AI literacy for kids means](/blog/ai-literacy-framework-explained-for-parents).",
         ],
       },
     ],
@@ -301,7 +301,7 @@ export const blogPosts: BlogPost[] = [
     category: "nairobi-parenting",
     date: "2026-07-28",
     readTime: "5 min",
-    heroImage: "images/kids-crafts.jpg",
+    heroImage: "images/learner-comic-wide.webp",
     sections: [
       {
         paragraphs: [
@@ -336,7 +336,7 @@ export const blogPosts: BlogPost[] = [
         heading: "What to do when your child says it",
         paragraphs: [
           "Take it seriously, and get curious. Ask what they would make, who it would be for, and why someone would watch. Then help them make one small thing: a storyboard, a two-minute video with a beginning and an end, a poster for their channel.",
-          "At AkiliNest we teach in a simple order: think first, create second, use AI third. Before a child picks up any tool, a camera, a computer or AI, they need an idea of their own and the confidence to explore it. See what that looks like for [kids aged 8 to 12](/ai-classes-for-kids-8-12-nairobi) and [teenagers](/ai-for-teens-nairobi).",
+          "At AkiliNest we teach in a simple order: think first, create second, use AI third. Before a child picks up any tool, a camera, a computer or AI, they need an idea of their own and the confidence to explore it. See [what we offer](/ai-classes).",
           "Behind every child who says I want to be a YouTuber, there may be a storyteller, a designer or an entrepreneur waiting. Our job is not to choose the path for them. It is to make sure they have the skills to build it.",
         ],
       },
@@ -352,7 +352,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-03-01",
     readTime: "12 min",
     featured: true,
-    heroImage: "images/parent-learning-1.jpg",
+    heroImage: "images/parent-learning-1-hands.jpg",
     sections: [
       {
         paragraphs: [
@@ -412,7 +412,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How we handle it",
         paragraphs: [
           "At AkiliNest we do not hand children a chatbot and leave them to it. In every session the child forms an idea and writes it in their own words first, then brings AI in to challenge or extend it, then presents work they can defend without the tool in front of them.",
-          "Our creative AI bootcamps run during the school holidays at heARTspace, Nairobi, for ages 8 to 17, in four age stages. The next intake runs November to December 2026.",
+          "AkiliNest teaches AI to children from age 10 to Form 4 leavers. The next bootcamps will be in 2027. Dates are not set yet. Until then, see our [online classes](/ai-classes).",
         ],
       },
       {
@@ -455,8 +455,8 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Where structured AI learning happens in Nairobi",
         paragraphs: [
-          "If you want the supervised version of all of this, the [AkiliNest creative AI bootcamps](/kids-ai-bootcamps) run for children aged 8 to 17 across four stages, and the [programme stages page](/programme) shows what each age group actually does.",
-          "The [Parent Intelligence Series](/pis) covers the same ground for adults, and you can [ask us anything directly](/contact) before enrolling.",
+          "If you want the supervised version of all of this, AkiliNest teaches [AI classes for children from age 10 to Form 4 leavers](/ai-classes).",
+          "You can [ask us anything directly](/contact) before enrolling.",
         ],
       },
     ],
@@ -552,7 +552,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Where children practise this",
         paragraphs: [
-          "The [AkiliNest bootcamps](/kids-ai-bootcamps) are built around the think-first cycle described here, and the [programme stages](/programme) show how it changes between ages 8 and 17.",
+          "[AkiliNest classes](/ai-classes) are built around the think-first cycle described here.",
           "If AI and schoolwork is the specific worry, [talk to us](/contact) about which stage fits your child.",
         ],
       },
@@ -562,12 +562,12 @@ export const blogPosts: BlogPost[] = [
     slug: "what-age-should-kids-start-learning-ai-akilnest",
     title: "What Age Should Kids Start Learning AI?",
     description:
-      "There is no single right age, but there is a right order. What to teach at 8, at 11, at 14 and at 16, and why the sequence matters more than the starting point.",
+      "There is no single right age, but there is a right order. What to teach up to 10, at 11, at 14 and at 16, and why the sequence matters more than the starting point.",
     searchQuery: "what age should kids start learning AI Nairobi",
     category: "ai-safety",
     date: "2026-06-12",
     readTime: "8 min",
-    heroImage: "images/parent-learning-2.jpg",
+    heroImage: "images/class-wide.webp",
     sections: [
       {
         paragraphs: [
@@ -584,7 +584,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Ages 8 to 10: creativity first, AI last",
+        heading: "Up to age 10: creativity first, AI last",
         paragraphs: [
           "At this age children are building the confidence to have ideas at all and to express them where others can see. That is fragile, and a tool that produces a polished result instantly can quietly teach a child that their own version was not good enough.",
           "So the work is storytelling, character, colour, world-building. Children write and draw their own thing first. AI enters at the end, to illustrate or narrate something the child has already decided, and the child stays clearly the author.",
@@ -625,17 +625,10 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "How our stages map to this",
+        heading: "Where to start",
         paragraphs: [
-          "Sprouts, ages 8 to 10, is creativity first. Explorers, ages 11 to 12, is critical AI literacy. Builders, ages 13 to 14, is building real projects. Innovators, ages 15 to 17, is strategy, ethics and defensible reasoning.",
-          "The stages exist because a nine-year-old and a sixteen-year-old need genuinely different work, and a programme that runs one set of material for everyone is designing for the middle. Message us on WhatsApp and tell us about your child, and we will say which stage fits.",
-        ],
-      },
-      {
-        heading: "Finding the right stage for your child",
-        paragraphs: [
-          "AkiliNest groups children into four stages by age and readiness rather than by school year: Sprouts, Explorers, Builders and Innovators. The [programme stages page](/programme) sets out what each one covers.",
-          "If you are weighing whether now is the right time, [the bootcamps page](/kids-ai-bootcamps) shows what a cohort actually does, and you can [ask us directly](/contact).",
+          "AkiliNest teaches children from age 10 to Form 4 leavers. A ten-year-old and a sixteen-year-old need different work, so tell us about your child on WhatsApp and we will say what fits.",
+          "See [what we offer](/ai-classes), or [ask us directly](/contact).",
         ],
       },
     ],
@@ -691,9 +684,8 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Where this sits in what we do",
         paragraphs: [
-          "Our Explorers stage, for ages 11 to 12, was built for exactly this gap. Children learn what AI is doing when it answers, how to test it, and how to hold their own position against a confident machine.",
-          "It sits between Sprouts, where children build creative confidence before AI appears at all, and Builders, where they use it to make real things. The sequence is deliberate: question it before you build with it.",
-          "We also work directly with schools on this, through educator readiness audits and teacher cohorts, because a parent solving it at home is a patch and a department solving it is a fix.",
+          "Our classes for younger learners were built for exactly this gap. Children learn what AI is doing when it answers, how to test it, and how to hold their own position against a confident machine.",
+          "Only then do they use AI to make real things. The sequence is deliberate: question it before you build with it.",
         ],
       },
       {
@@ -716,8 +708,8 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "For schools that want to move first",
         paragraphs: [
-          "If you are the teacher or school leader reading this rather than the parent, AkiliNest runs [AI training for educator teams](/teams/educators), including the policy and governance sessions that answer exactly the question those ten principals could not.",
-          "For families, the [kids bootcamps](/kids-ai-bootcamps) cover the same thinking from the child's side.",
+          "If you are the teacher or school leader reading this rather than the parent, AkiliNest also trains educators. [Ask us](/contact).",
+          "For families, [our classes](/ai-classes) cover the same thinking from the child's side.",
         ],
       },
     ],
@@ -770,10 +762,9 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "How AkiliNest answers these questions",
         paragraphs: [
-          "Our creative AI bootcamps run during the school holidays at heARTspace on Kabarnet Road, Nairobi, for children aged 8 to 17, in four age stages: Sprouts, Explorers, Builders and Innovators.",
-          "Children work through the Think-First cycle in every session. They form an idea and put it in their own words, then bring AI in to challenge and extend it, then present work they can defend without the tool in front of them. Every stage produces something finished, from illustrated stories at Sprouts to real prototypes at Builders and Innovators.",
-          "Groups are deliberately small, and the stages exist so that a nine-year-old and a sixteen-year-old are not doing the same work.",
-          "The next intake runs November to December 2026. Fees depend on the intake, so ask us directly on WhatsApp at 0702 820 845 or through the contact page, and we will tell you the current figure along with exactly what your child will be doing.",
+          "AkiliNest teaches AI to children from age 10 to Form 4 leavers: online classes, Saturday AI classes and holiday bootcamps.",
+          "Children work through the Think-First cycle in every session. They form an idea and put it in their own words, then bring AI in to challenge and extend it, then present work they can defend without the tool in front of them. Every class ends with something the child has made.",
+          "The next bootcamps will be in 2027. Dates are not set yet. Ask us directly on WhatsApp at 0702 820 845 or through the contact page, and we will tell you exactly what your child will be doing.",
         ],
       },
       {
@@ -804,7 +795,7 @@ export const blogPosts: BlogPost[] = [
           "Nairobi's creative class market is booming: art studios, coding camps, animation workshops. But many creative programmes produce identical outputs, the same template, the same generated paragraph, the same tutorial game.",
           "Creative classes should mean your child surprises you. Their story. Their argument. Their design choices. Not a polished copy of what the facilitator demonstrated.",
           "Three questions separate the two. What does my child create that is uniquely theirs? When is AI introduced, before or after their own thinking? Can they present and explain their work to me?",
-          "At AkiliNest, AI enters only after the child has expressed their own idea. That is non-negotiable across all four [programme stages](/programme), and you can see it running in the [holiday AI camps](/events).",
+          "At AkiliNest, AI enters only after the child has expressed their own idea. That is non-negotiable in [every class we teach](/ai-classes).",
         ],
       },
     ],
@@ -813,7 +804,7 @@ export const blogPosts: BlogPost[] = [
     slug: "best-ai-tools-kids-learning",
     title: "The Best AI Tools for Kids' Learning, by Age (and the Ones to Avoid)",
     description:
-      "Which AI tools actually help children aged 8 to 17 learn? A Nairobi parent's guide by age group, what makes a tool worth using, and the three categories to avoid.",
+      "Which AI tools actually help children and teenagers learn? A Nairobi parent's guide by age group, what makes a tool worth using, and the three categories to avoid.",
     searchQuery: "What are the best AI tools for my kid's learning?",
     category: "ai-safety",
     date: "2026-03-06",
@@ -836,7 +827,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Ages 8 to 10: creative helpers",
+        heading: "Up to age 10: creative helpers",
         paragraphs: [
           "At this age the goal is expression, not productivity. AI should illustrate what a child already imagined rather than imagine it for them.",
           "Canva AI and Bing Image Creator work well for illustrating stories the child wrote first. The order matters: story, then picture.",
@@ -850,7 +841,7 @@ export const blogPosts: BlogPost[] = [
           "Now the useful move is teaching a child to argue with a machine rather than accept it.",
           "Perplexity is good for challenging their own arguments with sourced answers, because it shows where a claim came from and invites the follow-up question.",
           "Google Slides and CapCut are for presenting what they learned, which is where understanding gets tested. A child who cannot structure a five-slide explanation has not finished learning the thing.",
-          "Lovable and Figma, at the Builders stage, turn ideas into real digital products, moving a child from consumer to maker.",
+          "Lovable and Figma, for older children, turn ideas into real digital products, moving a child from consumer to maker.",
         ],
       },
       {
@@ -874,7 +865,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Pick one tool from your child's age band. Ask them to make something specific with it, and set the rule that they have to tell you which parts were theirs.",
           "Then ask them to explain one decision the AI made that they disagreed with. That single question does more for AI literacy than a term of tool training.",
-          "This is the sequence the [AkiliNest bootcamps](/kids-ai-bootcamps) are built on, and the [programme stages](/programme) show which tools appear at which age.",
+          "This is the sequence the [AkiliNest bootcamps](/ai-classes) are built on, and the [programme stages](/ai-classes) show which tools appear at which age.",
         ],
       },
     ],
@@ -889,7 +880,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-06-11",
     readTime: "8 min",
     featured: true,
-    heroImage: "images/kids-crafts.jpg",
+    heroImage: "images/class-wide.webp",
     sections: [
       {
         paragraphs: [
@@ -927,8 +918,8 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "The AkiliNest holiday camps",
         paragraphs: [
-          "AkiliNest holiday camps run across four stages for children aged 8 to 17, in small groups, at heARTspace on Kabarnet Road.",
-          "For the next intake and where it runs, see [the holiday AI camps](/events). To compare [programme stages by age](/programme), start with Sprouts and work up.",
+          "AkiliNest holiday bootcamps are for children from age 10 to Form 4 leavers.",
+          "The next bootcamps will be in 2027. Dates are not set yet. Until then, see our [online classes](/ai-classes).",
           "To reserve a place, [contact us](/contact) or message the team on WhatsApp.",
         ],
       },
@@ -957,7 +948,7 @@ export const blogPosts: BlogPost[] = [
           "AI writes code. AI debugs code. The certificate your child earns today may be obsolete before they graduate university.",
           "What employers and founders will always need is someone who can define the right problem, challenge assumptions, and communicate the solution.",
           "Every mall has a coding camp. Certificates are printed. Parents feel they have future-proofed their child. But AI coding assistants have already changed what knowing syntax is worth.",
-          "The question worth asking instead: can your child identify a real problem, design a solution, build a prototype, and persuade someone it works? That is Builders and Innovators territory, not a drag-and-drop certificate mill.",
+          "The question worth asking instead: can your child identify a real problem, design a solution, build a prototype, and persuade someone it works? That is real problem-solving, not a drag-and-drop certificate mill.",
         ],
       },
       {
@@ -981,8 +972,8 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Where to start",
         paragraphs: [
-          "AkiliNest was built from those conversations, and the [Parent Intelligence Series](/pis) exists because parents asked for it.",
-          "For children, the [creative AI bootcamps](/kids-ai-bootcamps) run the reasoning-first cycle described here across [four programme stages](/programme). The [Future Skills Report](/future-skills-report) sets out the underlying research.",
+          "AkiliNest was built from those conversations.",
+          "Our [AI classes for children from age 10 to Form 4 leavers](/ai-classes) follow the reasoning-first cycle described here.",
         ],
       },
     ],
@@ -997,7 +988,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-06-01",
     readTime: "7 min",
     featured: true,
-    heroImage: "images/parent-learning-2.jpg",
+    heroImage: "images/learner-laptop.webp",
     sections: [
       {
         paragraphs: [
@@ -1025,21 +1016,21 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What AkiliNest does differently",
         paragraphs: [
-          "AkiliNest is a thinking-first creative studio. Children aged 8-17 across Kenya move through four stages, Sprouts to Innovators, with hands-on projects before any AI tool appears. Sessions happen at heARTspace on Kabarnet Road, Nairobi, with small groups and facilitators who ask harder questions instead of giving faster answers. See the full age-based programme on our Programme page.",
+          "AkiliNest teaches AI to children from age 10 to Form 4 leavers, with hands-on projects and their own ideas before any AI tool appears. Our facilitators ask harder questions instead of giving faster answers. See [what we offer](/ai-classes).",
         ],
       },
       {
         heading: "Upcoming dates",
         paragraphs: [
-          "Book a July or August holiday camp (10 days, 2 hours per day, limited spots). Registration takes two minutes online or via WhatsApp.",
+          "Ask about the next holiday camp, or a private class online or at home. You can reach us on WhatsApp.",
         ],
       },
       {
         heading: "Quick FAQ",
         paragraphs: [
           "Is this only for tech-loving kids? No. AkiliNest is for curious children who like making things, asking why, and presenting ideas, with or without prior coding experience.",
-          "What ages do you serve? Programmes are designed for children 8-17, grouped by developmental stage so projects feel challenging but achievable.",
-          "How do I register? Visit our Events page for dates, or message AkiliNest on WhatsApp with your child's age and preferred session.",
+          "What ages do you serve? From age 10 to Form 4 leavers.",
+          "How do I register? Message AkiliNest on WhatsApp with your child's age.",
         ],
       },
       {
@@ -1058,7 +1049,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "You do not need a programme to use the cycle. Pick something your child already wants to make this week and hold the order: idea first, tool second, explanation third.",
           "The only rule that really matters is the last step. If they cannot explain why they kept what they kept, go back a stage.",
-          "See [programme options by age](/programme) if you want the structured version, or [ask us a question](/contact).",
+          "See [programme options by age](/ai-classes) if you want the structured version, or [ask us a question](/contact).",
         ],
       },
     ],
@@ -1119,8 +1110,70 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Where to get support",
         paragraphs: [
-          "The [Parent Intelligence Series](/pis) covers five topics for parents, from screens to future skills, designed for modern Nairobi families.",
-          "For children, see the [creative AI bootcamps](/kids-ai-bootcamps) and the [holiday camp dates](/events), or [get in touch](/contact).",
+          "Questions about your own child? [Ask us](/contact).",
+          "For children, see [what we offer](/ai-classes).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-choose-ai-bootcamp-for-kids-nairobi",
+    title: "How parents can choose an AI bootcamp for their child",
+    description:
+      "The questions worth asking any programme before you enrol, including ours.",
+    searchQuery: "how to choose an AI bootcamp for kids Nairobi",
+    category: "nairobi-parenting",
+    date: "2026-08-31",
+    readTime: "6 min",
+    sections: [
+      {
+        paragraphs: [
+          "Holiday programmes advertising AI for children have multiplied quickly in Nairobi, and the marketing has converged. Creativity. Future skills. Coding. It is genuinely difficult to tell from a flyer whether a programme is any good.",
+          "These are the questions we would ask, and we have tried to write them so they are useful whichever programme you choose.",
+        ],
+      },
+      {
+        heading: "What will my child have made by the last day?",
+        paragraphs: [
+          "A programme that knows what it is doing answers this specifically: a finished story, a working prototype, a research poster. A weaker one answers with feelings, saying your child will be inspired or exposed to technology.",
+          "Finished work matters because a child who has completed something can explain it, and explaining it is where the learning consolidates. Exposure without production leaves nothing behind by the new term.",
+        ],
+      },
+      {
+        heading: "Does the child think first, or prompt first?",
+        paragraphs: [
+          "This is the question we care most about, and we will declare our bias plainly: it is the whole basis of how we teach.",
+          "There is a real difference between a session where children type a request and collect whatever comes back, and one where they form their own idea, put it in their own words, and then use AI to challenge or extend it. The first produces children who are fast at getting output. The second produces children who can tell you why they made the choices they made.",
+          "Ask for a concrete example of a session. The answer will tell you which one you are buying.",
+        ],
+      },
+      {
+        heading: "How many children per facilitator, and what ages together?",
+        paragraphs: [
+          "Group size determines how much attention any child gets, and it is the most common place a low price is coming from.",
+          "Age banding matters as much. A nine-year-old and a fifteen-year-old need genuinely different work. A programme running one set of material for every age is designing for the middle.",
+        ],
+      },
+      {
+        heading: "What accounts will my child use, and what happens to their work?",
+        paragraphs: [
+          "Most AI tools have minimum age requirements and most were not built with children in mind. It is reasonable to ask which tools will be used, whether your child needs an account, whether anything they create or upload is retained, and what supervision looks like while they are using them.",
+          "A programme that has thought about this will answer straightforwardly. One that has not will be vague, and vagueness is the answer.",
+        ],
+      },
+      {
+        heading: "What comes home to me?",
+        paragraphs: [
+          "You will want to continue the conversation after it ends, and you cannot do that if you do not know what happened.",
+          "The good programmes send something to the parent as well as the child: the work itself, a note on what was covered, or suggestions for what to ask about. Not a certificate. Something you can actually use at the dinner table.",
+        ],
+      },
+      {
+        heading: "How AkiliNest answers these",
+        paragraphs: [
+          "AkiliNest teaches AI to children from age 10 to Form 4 leavers. The next bootcamps will be in 2027. Dates are not set yet. Until then, see our [online classes](/ai-classes).",
+          "Every class follows the same cycle: the child forms an idea and writes it in their own words, then brings AI in to critique and expand it, then presents work they can defend without the tool in front of them. Every class ends with something the child has made.",
+          "Message us on WhatsApp at 0702 820 845 or use the [contact page](/contact), and ask us the questions above. If our answers are not specific, that tells you something too.",
         ],
       },
     ],

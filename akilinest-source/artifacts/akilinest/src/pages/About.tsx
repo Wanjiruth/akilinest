@@ -34,6 +34,15 @@ const beliefs = [
   },
 ];
 
+/** The founder's credentials, confirmed by her. Listed without her name. */
+const founderCredentials = [
+  "Member of the Kenya AI Society (KAISA)",
+  "Member of the Internet Society (ISOC) Kenya Chapter",
+  "Completed the Child Safety & AI Fellowship, Cohort 1",
+  "UNICEF: Introduction to AI for Teachers and Students (2026)",
+  "Anthropic: AI Fluency for Educators (2026)",
+];
+
 export default function About() {
   return (
     <>
@@ -141,8 +150,8 @@ export default function About() {
 
           <Reveal delay={120}>
             <img
-              src={asset(IMAGES.kidsCrafts)}
-              alt="A hands-on creative workshop session in progress"
+              src={asset(IMAGES.learnersSearch)}
+              alt="Two learners working together on a laptop"
               width="1200"
               height="900"
               loading="lazy"
@@ -150,6 +159,27 @@ export default function About() {
               className="rounded-3xl object-cover w-full aspect-[4/3] shadow-lg"
             />
           </Reveal>
+        </div>
+      </section>
+
+      {/* OUR FOUNDER: credentials only. No name, photo, link, byline or
+          Person schema (the founder stays anonymous on the site). */}
+      <section id="founder" className="bg-white px-6 md:px-14 py-16 md:py-20 scroll-mt-24">
+        <div className="max-w-6xl mx-auto">
+          <span className="text-[12px] font-bold tracking-[2px] uppercase text-[#0B4D5F] mb-3 block font-sans">
+            Our founder
+          </span>
+          <h2 className="font-serif text-[clamp(1.9rem,3.8vw,2.8rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-8 max-w-3xl">
+            Trained in AI and child safety, and building AkiliNest from Nairobi.
+          </h2>
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {founderCredentials.map((c) => (
+              <li key={c} className="flex gap-3 bg-[#F9F5EE] border border-black/8 rounded-2xl px-5 py-4 font-sans">
+                <span aria-hidden className="mt-2 w-2 h-2 shrink-0 rounded-full bg-[#E8693A]" />
+                <span className="text-base text-[#0D0C18]">{c}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -201,7 +231,7 @@ export default function About() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { label: "Learners", value: "More than 1,000 children taught technology skills" },
-              { label: "Team sessions", value: "On site at your offices, or at our Nairobi space" },
+              { label: "Team sessions", value: "On site at your offices," },
               { label: "Kids bootcamps", value: VENUE },
               { label: "Get in touch", value: "akilinest@gmail.com · Call 0742 238 684 · WhatsApp 0702 820 845" },
             ].map((item, i) => (

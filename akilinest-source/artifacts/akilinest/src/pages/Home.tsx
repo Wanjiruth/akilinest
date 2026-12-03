@@ -1,315 +1,216 @@
 import { Link } from "wouter";
-import { Reveal } from "@/components/Reveal";
 import PageMeta from "@/components/PageMeta";
+import RichText from "@/components/RichText";
+import ContactStrip from "@/components/ContactStrip";
 import { pageSeo } from "@/lib/pageSeo.mjs";
 import { organizationSchema, websiteSchema } from "@/lib/schema.mjs";
-import CredibilityStrip from "@/components/CredibilityStrip";
-import RichText from "@/components/RichText";
 import homeFaqs from "@/content/homeFaqs.json";
-import TeamCTA from "@/components/TeamCTA";
-import { asset, IMAGES } from "@/lib/images";
-import {
-  ANCHOR,
-  BEST_HEADING,
-  LEARNERS_PROOF,
-  whyAkiliNest,
-  MISSION,
-  OUR_RESPONSE,
-  PROBLEM_HEADING,
-  audiences,
-  problemLead,
-  youngPeopleNeed,
-} from "@/content/positioning";
+import { AGES, PROOF } from "@/content/site";
+import { asset } from "@/lib/images";
+import { BEST_HEADING, OUR_RESPONSE, PROBLEM_HEADING } from "@/content/positioning";
 
 /**
- * The homepage used to open on "Practical AI training in Kenya, for teams and
- * for kids", which described a company selling two courses. AkiliNest is an
- * education and youth-development organisation, and the page now says so
- * before it says anything about what can be bought.
+ * Homepage, 3 Dec 2026 (second pass: Ruth cut the offers, audiences and
+ * organisations sections, and asked for a formal hero without buttons).
+ * Homepage, 3 Dec 2026. Ruth: keep the information the old homepage carried,
+ * but make it easy to look at and easy to get around. So every section is a
+ * heading, a line or two, and cards or buttons that lead to the page with the
+ * detail. No long paragraphs here: the detail lives on its own page.
  *
- * The image for each audience card lives here rather than in positioning.ts:
- * the copy is shared across pages, the art direction is this page's own.
+ * No scroll-triggered reveals: content that waits for an observer stays blank
+ * when a phone flings past it.
  */
-const audienceArt = {
-  kids: {
-    img: IMAGES.sessionLaptop,
-    alt: "Children working together around a laptop with a facilitator during an AkiliNest session",
-  },
-  youth: {
-    img: IMAGES.sessionScreen,
-    alt: "A young person working through a task on screen during an AkiliNest session in Nairobi",
-  },
-  organisations: {
-    img: IMAGES.pitchStage,
-    alt: "AkiliNest founders presenting at the H.E.R.O. Kenya programme in Nairobi",
-  },
-} as const;
+
+/** "Where do you want to go?": every main page, one tap away. */
+const quickLinks = [
+  { title: "AI classes", line: "Every class, side by side, with prices.", href: "/ai-classes" },
+  { title: "Schools & organisations", line: "Programmes and teacher training.", href: "/teams" },
+  { title: "Parent guides", line: "Short reads on kids and AI.", href: "/blog" },
+];
+
+
+/** The four reasons, cut to one line each. Same facts as positioning.ts. */
+const reasons = [
+  { title: "Kids and youth, under one roof", line: "Bootcamps for ages 10 to Form 4 leavers, and AI skills for youth." },
+  { title: "1,000+ children taught", line: "Our team has taught more than 1,000 children technology skills." },
+  { title: "An international standard", line: "Mapped to the OECD and European Commission AI Literacy Framework." },
+  { title: "Selected for H.E.R.O. 2026", line: "One of 20 startups chosen from 324 applications in 23 countries." },
+];
+
+/** What young people need beyond the tools: four short points. */
+const needs = [
+  { title: "Use AI well", line: "To learn, create and solve problems." },
+  { title: "Think alongside AI", line: "Question the answers they get." },
+  { title: "Get ready for new jobs", line: "Know the fields that are growing." },
+  { title: "Turn knowing into doing", line: "Use AI in real situations." },
+];
+
+
+const eyebrow = "text-[12px] font-bold tracking-[2px] uppercase text-[#0B4D5F] mb-3 block font-sans";
+const h2 = "font-serif text-[clamp(1.9rem,3.8vw,2.8rem)] font-bold text-[#0D0C18] tracking-tight leading-tight";
+const arrow = (
+  <span aria-hidden className="transition-transform group-hover:translate-x-1">
+    &rarr;
+  </span>
+);
 
 export default function Home() {
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: homeFaqs.items.map((i) => ({
+      "@type": "Question",
+      name: i.q,
+      acceptedAnswer: { "@type": "Answer", text: i.a.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") },
+    })),
+  };
+
   return (
     <>
-      <PageMeta {...pageSeo("/")} jsonLd={[organizationSchema(), websiteSchema()]} />
+      <PageMeta {...pageSeo("/")} jsonLd={[organizationSchema(), websiteSchema(), faqLd]} />
 
-      {/* HERO */}
+      {/* HERO: the live site's text-only hero, formal; WhatsApp sits in the menu. */}
       <section className="relative bg-[#F9F5EE] overflow-hidden">
-        <div
-          aria-hidden
-          className="absolute -top-40 -right-32 w-[520px] h-[520px] rounded-full bg-[#0B4D5F]/5"
-        />
-        <div className="relative z-10 max-w-6xl mx-auto px-6 md:px-14 pt-32 md:pt-40 pb-16 md:pb-24">
-          <Reveal>
-            <span className="text-[11px] font-bold tracking-[2px] uppercase text-[#0B4D5F] mb-6 block font-sans">
-              AkiliNest &middot; The best AI training for kids &amp; youth in Kenya
-            </span>
-            <h1 className="font-serif text-[clamp(2.2rem,5vw,3.9rem)] font-bold leading-[1.05] tracking-tight text-[#0D0C18] mb-6 max-w-3xl">
+        <div aria-hidden className="absolute -top-40 -right-32 w-[520px] h-[520px] rounded-full bg-[#0B4D5F]/5" />
+        <div className="relative max-w-6xl mx-auto px-6 md:px-14 pt-32 md:pt-40 pb-16 md:pb-24">
+          <div className="max-w-3xl">
+            <span className={eyebrow}>AkiliNest &middot; {AGES} &middot; Nairobi, Kenya</span>
+            <h1 className="font-serif text-[clamp(2.4rem,5vw,4rem)] font-bold leading-[1.05] tracking-tight text-[#0D0C18] mb-6">
               Preparing young people for an AI-shaped world.
             </h1>
-
-            <p className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-9 font-sans">
-              {MISSION}
+            <p className="text-lg md:text-xl text-[#4A4860] leading-relaxed font-sans max-w-xl">
+              AI classes where young people learn to use AI well, and to think for themselves first.
             </p>
-
-            <div className="flex flex-col sm:flex-row flex-wrap gap-3">
-              <Link
-                href="/kids-ai-bootcamps"
-                data-testid="button-hero-kids"
-                className="inline-flex items-center justify-center w-full sm:w-auto bg-[#E8693A] text-white font-bold text-base px-9 py-4 rounded-full hover:bg-[#C4561A] hover:-translate-y-0.5 hover:shadow-xl transition-all font-sans"
-              >
-                AI for Kids
-              </Link>
-              <Link
-                href="/for-youth"
-                data-testid="button-hero-youth"
-                className="inline-flex items-center justify-center w-full sm:w-auto text-sm font-bold text-[#0D0C18] px-8 py-4 rounded-full border-2 border-[#0D0C18]/12 hover:border-[#0B4D5F]/50 hover:text-[#0B4D5F] transition-all font-sans"
-              >
-                For Youth
-              </Link>
-              <Link
-                href="/teams/organisations"
-                data-testid="button-hero-partner"
-                className="inline-flex items-center justify-center w-full sm:w-auto text-sm font-bold text-[#0D0C18] px-8 py-4 rounded-full border-2 border-[#0D0C18]/12 hover:border-[#0B4D5F]/50 hover:text-[#0B4D5F] transition-all font-sans"
-              >
-                Partner With Us
-              </Link>
-            </div>
-            <p className="mt-6 text-sm font-semibold text-[#0B4D5F] font-sans">{LEARNERS_PROOF}</p>
-          </Reveal>
+            <p className="mt-8 pt-6 border-t border-black/10 max-w-xl text-sm font-semibold text-[#0B4D5F] font-sans">{PROOF}</p>
+          </div>
         </div>
       </section>
 
-      <CredibilityStrip />
-
-      {/* THREE AUDIENCES */}
-      <section className="bg-white px-6 md:px-14 py-20 md:py-24">
+      {/* QUICK LINKS */}
+      <section className="bg-white px-6 md:px-14 py-14 md:py-16 border-t border-black/5">
         <div className="max-w-6xl mx-auto">
-          <Reveal>
-            <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-[#0B4D5F] mb-4 block font-sans">
-              Who we work with
-            </span>
-            <h2 className="font-serif text-[clamp(1.9rem,3.8vw,3.2rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-4 max-w-2xl">
-              Different ages. Different needs. One changing world.
-            </h2>
-            <p className="text-base text-[#4A4860] max-w-xl mb-12 font-sans leading-relaxed">
-              What a nine-year-old needs from AI and what a twenty-two-year-old needs from it are
-              not the same thing, and neither is served well by a single programme.
-            </p>
-          </Reveal>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {audiences.map((audience, i) => {
-              const art = audienceArt[audience.key];
-              return (
-                <Reveal key={audience.key} delay={i * 80}>
-                  <Link href={audience.href} data-testid={`card-audience-${audience.key}`}>
-                    <div className="group bg-[#F9F5EE] border border-black/8 rounded-3xl overflow-hidden h-full flex flex-col hover:-translate-y-1 hover:shadow-lg transition-all cursor-pointer">
-                      <img
-                        src={asset(art.img)}
-                        alt={art.alt}
-                        width="1400"
-                        height="933"
-                        loading="lazy"
-                        decoding="async"
-                        className="w-full aspect-[16/10] object-cover"
-                      />
-                      <div className="p-7 md:p-8 flex flex-col flex-1">
-                        <h3 className="font-serif text-2xl font-bold text-[#0D0C18] mb-2">
-                          {audience.name}
-                        </h3>
-                        <p className="text-sm font-semibold text-[#0B4D5F] leading-relaxed mb-3 font-sans">
-                          {audience.lead}
-                        </p>
-                        <p className="text-sm text-[#4A4860] leading-relaxed mb-8 flex-1 font-sans">
-                          {audience.desc}
-                        </p>
-                        <span className="inline-flex items-center gap-2 text-sm font-bold text-[#0D0C18] group-hover:text-[#E8693A] transition-colors font-sans">
-                          {audience.cta}
-                          <span
-                            aria-hidden
-                            className="transition-transform group-hover:translate-x-1"
-                          >
-                            &rarr;
-                          </span>
-                        </span>
-                      </div>
-                    </div>
-                  </Link>
-                </Reveal>
-              );
-            })}
+          <h2 className={`${h2} mb-7`}>Where would you like to go?</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {quickLinks.map((q) => (
+              <Link
+                key={q.href}
+                href={q.href}
+                data-testid={`link-quick-${q.href.replace(/\W+/g, "-")}`}
+                className="group flex items-center justify-between gap-4 bg-[#F9F5EE] border border-black/8 rounded-2xl px-6 py-5 hover:border-[#0B4D5F] hover:shadow-md transition-all"
+              >
+                <span>
+                  <span className="block font-serif text-xl font-bold text-[#0D0C18]">{q.title}</span>
+                  <span className="block text-sm text-[#4A4860] font-sans mt-0.5">{q.line}</span>
+                </span>
+                <span className="text-2xl text-[#E8693A]">{arrow}</span>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
 
       {/* WHY AKILINEST */}
-      <section className="bg-[#0B4D5F] px-6 md:px-14 py-20 md:py-24">
+      <section className="bg-[#0B4D5F] px-6 md:px-14 py-16 md:py-20">
         <div className="max-w-6xl mx-auto">
-          <Reveal>
-            <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-white/60 mb-4 block font-sans">
-              Why AkiliNest
-            </span>
-            <h2 className="font-serif text-[clamp(1.9rem,3.8vw,3.2rem)] font-bold text-white tracking-tight leading-tight mb-12 max-w-3xl">
-              {BEST_HEADING}
-            </h2>
-          </Reveal>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {whyAkiliNest.map((reason, i) => (
-              <Reveal key={reason.title} delay={i * 70}>
-                <div className="bg-white/5 border border-white/10 rounded-2xl p-7 h-full">
-                  <h3 className="font-serif text-xl font-bold text-white mb-2">{reason.title}</h3>
-                  <p className="text-sm text-white/70 leading-relaxed font-sans">{reason.desc}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* THE PROBLEM */}
-      <section className="bg-[#F9F5EE] px-6 md:px-14 py-20 md:py-24 border-t border-black/5">
-        <div className="max-w-6xl mx-auto">
-          <Reveal>
-            <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-[#0B4D5F] mb-4 block font-sans">
-              The problem
-            </span>
-            <h2 className="font-serif text-[clamp(1.9rem,3.8vw,3.2rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-6 max-w-3xl">
-              {PROBLEM_HEADING}
-            </h2>
-            {problemLead.map((para) => (
-              <p
-                key={para}
-                className="text-base md:text-lg text-[#4A4860] max-w-2xl leading-relaxed mb-5 font-sans"
-              >
-                {para}
-              </p>
-            ))}
-            <p className="text-base font-semibold text-[#0D0C18] max-w-2xl leading-relaxed mb-12 font-sans">
-              Young people also need to know:
-            </p>
-          </Reveal>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-16">
-            {youngPeopleNeed.map((need, i) => (
-              <Reveal key={need.title} delay={i * 70}>
-                <div className="bg-white border border-black/8 rounded-2xl p-7 h-full">
-                  <span className="font-serif text-sm font-bold text-[#0B4D5F]/50 tabular-nums block mb-3">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <h3 className="font-serif text-lg md:text-xl font-bold text-[#0D0C18] mb-2">
-                    {need.title}
-                  </h3>
-                  <p className="text-sm text-[#4A4860] leading-relaxed font-sans">{need.desc}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-
-          <Reveal>
-            <div className="bg-[#0B4D5F] rounded-3xl px-8 py-12 md:px-14 md:py-16">
-              <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-white/50 mb-5 block font-sans">
-                Our response
+          <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-8 lg:gap-14 items-center mb-10">
+            <div>
+              <span className="text-[12px] font-bold tracking-[2px] uppercase text-white/60 mb-3 block font-sans">
+                Why AkiliNest
               </span>
-              <p className="font-serif text-[clamp(1.5rem,3vw,2.4rem)] font-bold text-white tracking-tight leading-snug max-w-3xl">
-                {OUR_RESPONSE}
-              </p>
+              <h2 className="font-serif text-[clamp(1.9rem,3.8vw,2.8rem)] font-bold text-white tracking-tight leading-tight">
+                {BEST_HEADING}
+              </h2>
             </div>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* WORKING THROUGH ORGANISATIONS */}
-      <section className="bg-white px-6 md:px-14 py-20 md:py-24 border-t border-black/5">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          <Reveal>
+            {/* A class photo cropped to hands, laptop and kit: no child's face. */}
             <img
-              src={asset(IMAGES.pitchStage2)}
-              alt="An AkiliNest founder speaking to an audience of institutions and partners in Nairobi"
-              width="1319"
-              height="880"
+              src={asset("images/session-hands.jpg")}
+              alt="Hands on a laptop and a robotics kit during an AkiliNest class"
+              width="620"
+              height="640"
               loading="lazy"
-              decoding="async"
-              className="rounded-3xl object-cover w-full aspect-[4/3] shadow-lg"
+              className="w-full aspect-[4/3] object-cover rounded-3xl"
             />
-          </Reveal>
-          <Reveal delay={100}>
-            <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-[#0B4D5F] mb-4 block font-sans">
-              Working with organisations
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {reasons.map((r) => (
+              <div key={r.title} className="bg-white/5 border border-white/10 rounded-2xl p-6">
+                <h3 className="font-serif text-xl font-bold text-white mb-1">{r.title}</h3>
+                <p className="text-sm text-white/75 leading-relaxed font-sans">{r.line}</p>
+              </div>
+            ))}
+          </div>
+          <Link
+            href="/about"
+            className="group inline-flex items-center gap-2 mt-8 text-base font-bold text-white hover:text-[#F7B48F] transition-colors font-sans"
+          >
+            About AkiliNest {arrow}
+          </Link>
+        </div>
+      </section>
+
+      {/* WHY IT MATTERS */}
+      <section className="bg-[#F9F5EE] px-6 md:px-14 py-16 md:py-20">
+        <div className="max-w-6xl mx-auto">
+          <span className={eyebrow}>Why it matters</span>
+          <h2 className={`${h2} mb-3 max-w-3xl`}>{PROBLEM_HEADING}</h2>
+          <p className="text-base md:text-lg text-[#4A4860] max-w-2xl mb-8 font-sans">
+            39% of workers&rsquo; skills may change by 2030 (World Economic Forum, Future of Jobs Report 2025). Young people need more than the tools:
+          </p>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+            {needs.map((n, i) => (
+              <div key={n.title} className="bg-white border border-black/8 rounded-2xl p-5">
+                <span className="font-serif text-sm font-bold text-[#E8693A] block mb-2">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <h3 className="font-serif text-lg font-bold text-[#0D0C18] mb-1">{n.title}</h3>
+                <p className="text-sm text-[#4A4860] font-sans">{n.line}</p>
+              </div>
+            ))}
+          </div>
+          <div className="bg-[#0B4D5F] rounded-3xl px-7 py-9 md:px-12 md:py-12">
+            <span className="text-[12px] font-bold tracking-[2px] uppercase text-white/55 mb-3 block font-sans">
+              Our response
             </span>
-            <h2 className="font-serif text-[clamp(1.8rem,3.4vw,2.6rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-5">
-              Most young people are reached through someone else.
-            </h2>
-            <p className="text-base text-[#4A4860] leading-relaxed mb-5 font-sans">
-              Schools, youth programmes, employers and community organisations are already in front
-              of the young people we exist to serve. We work through them: designing and
-              implementing programmes, and building the capability of the teachers, facilitators and
-              staff who deliver them.
+            <p className="font-serif text-[clamp(1.4rem,2.8vw,2.1rem)] font-bold text-white leading-snug max-w-3xl">
+              {OUR_RESPONSE}
             </p>
-            <p className="text-base text-[#4A4860] leading-relaxed mb-8 font-sans">
-              That work also stands on its own. Workplace and educator teams come to us for
-              practical AI training whether or not a youth programme is attached.
-            </p>
-            <Link
-              href="/teams"
-              data-testid="link-home-teams"
-              className="inline-flex items-center gap-2 text-sm font-bold text-[#0D0C18] hover:text-[#E8693A] transition-colors font-sans group py-1.5"
-            >
-              Explore the four pathways
-              <span className="w-6 h-px bg-current transition-all group-hover:w-10" />
-            </Link>
-          </Reveal>
+          </div>
         </div>
       </section>
 
-      {/* ANCHOR */}
-      <section className="bg-[#F9F5EE] px-6 md:px-14 py-20 md:py-24 border-t border-black/5">
-        <div className="max-w-4xl mx-auto text-center">
-          <Reveal>
-            <blockquote className="font-serif text-[clamp(1.5rem,3.4vw,2.6rem)] font-bold text-[#0D0C18] tracking-tight leading-snug">
-              {ANCHOR}
-            </blockquote>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* WHAT PARENTS ASK */}
-      <section className="bg-white px-6 md:px-14 py-20 md:py-24 border-t border-black/5">
+      {/* FAQ */}
+      <section id="faq" className="bg-[#F9F5EE] px-6 md:px-14 py-16 md:py-20 border-t border-black/5">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-serif text-[clamp(1.8rem,3.4vw,2.6rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-10">
-            {homeFaqs.heading}
-          </h2>
-          {homeFaqs.items.map((item) => (
-            <div key={item.q} className="mb-9">
-              <h3 className="font-serif text-xl font-bold text-[#0D0C18] mb-2">{item.q}</h3>
-              <RichText text={item.a} className="text-lg text-[#24222F] leading-[1.7] font-sans" />
-            </div>
-          ))}
+          <h2 className={`${h2} mb-8`}>{homeFaqs.heading}</h2>
+          <div className="flex flex-col gap-3">
+            {homeFaqs.items.map((item) => (
+              <details key={item.q} className="group bg-white border border-black/8 rounded-2xl">
+                <summary className="flex items-start justify-between gap-4 cursor-pointer list-none px-6 py-5 font-sans text-base md:text-lg font-semibold text-[#0D0C18]">
+                  {item.q}
+                  <span
+                    aria-hidden
+                    className="mt-0.5 shrink-0 text-[#0B4D5F] transition-transform duration-200 group-open:rotate-45 text-2xl leading-none"
+                  >
+                    +
+                  </span>
+                </summary>
+                <RichText
+                  text={item.a}
+                  className="px-6 pb-6 -mt-1 text-base text-[#4A4860] leading-relaxed font-sans"
+                />
+              </details>
+            ))}
+          </div>
+          <Link
+            href="/faq"
+            className="group inline-flex items-center gap-2 mt-7 text-base font-bold text-[#0D0C18] hover:text-[#E8693A] transition-colors font-sans"
+          >
+            More questions {arrow}
+          </Link>
         </div>
       </section>
 
-      <TeamCTA
-        eyebrow="Start a conversation"
-        heading="Tell us who you are trying to reach."
-        body="Whether that is your own child, a cohort of young people, or a team that needs to work well with AI, a short call is the fastest way to find the right starting point."
-      />
+      <ContactStrip />
     </>
   );
 }

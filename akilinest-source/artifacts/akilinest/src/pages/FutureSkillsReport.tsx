@@ -135,10 +135,10 @@ export default function FutureSkillsReport() {
             <div className="bg-[#0B4D5F] rounded-2xl p-8 text-white">
               <h3 className="font-serif text-2xl font-bold mb-4">How AkiliNest builds these skills</h3>
               <p className="text-sm text-white/70 leading-relaxed mb-6">
-                Four programme stages (ages 8–17) built around one cycle: Think First, Write Creatively, Use AI, Present. Not a coding camp. Cognitive resilience training for the AI era.
+                Three programme stages (ages 10 to Form 4 leavers) built around one cycle: Think First, Write Creatively, Use AI, Present. Not a coding camp. Cognitive resilience training for the AI era.
               </p>
               <Link
-                href="/programme"
+                href="/ai-classes#stages"
                 className="inline-flex bg-white text-[#0D0C18] font-bold text-sm px-6 py-3 rounded-full hover:-translate-y-0.5 transition-all"
               >
                 Explore Programmes

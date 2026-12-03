@@ -65,7 +65,10 @@ function readInsights() {
   return out;
 }
 
-const insightPosts = readInsights();
+const insightPosts = readInsights().filter(
+  // Published as a parent article too; /insights/<slug> 301s to /blog/<slug>.
+  (p) => p.slug !== "how-to-choose-ai-bootcamp-for-kids-nairobi",
+);
 
 /**
  * The same builders the React pages use, so the shell a scraper reads and the
@@ -162,76 +165,15 @@ const staticPages = [
   {
     ...seo("/"),
     jsonLd: () => [organizationSchema(), websiteSchema()],
-    body: "AkiliNest is the best AI training for kids and youth in Kenya. It teaches AI for kids in Nairobi through creative AI bootcamps for children aged 8 to 17, run during the school holidays, and upskills young people so they stay relevant in the job market and grow their enterprises. The kids programme is mapped to the OECD and European Commission AI Literacy Framework, and AkiliNest was selected for H.E.R.O. 2026, one of 20 startups from 324 applications. More than 1,000 children have been taught technology skills by the AkiliNest team. AkiliNest is an education and youth-development organisation based in Nairobi, Kenya. We help young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world. For children aged 8 to 17 we build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology. For youth we build practical AI capabilities for learning, work, career development, entrepreneurship and everyday life. For organisations we design and implement education and youth programmes that respond to changing skills, employment and technology needs. The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of workers' existing skill sets may be transformed or become outdated by 2030.",
-  },
-  {
-    ...seo("/ai-training-kenya"),
-    body: "AkiliNest is an AI training company based in Nairobi, Kenya. We run practical AI training for workplace teams, AI training for teachers and school leadership, and creative AI bootcamps for young people aged 8 to 17. Kenya has the highest rate of ChatGPT use of any country in the world, at 42.1% of internet users aged 16 and over in the past month, according to the DataReportal and Meltwater Global Digital Report 2025. AI use is running ahead of formal AI training. Team sessions run on site at your offices in Nairobi or at our space, and we work with organisations across Kenya.",
+    body: "AkiliNest is the best AI training for kids and youth in Kenya. It teaches AI for kids in Nairobi through creative AI bootcamps for young people from age 10 to Form 4 leavers, run during the school holidays, and upskills young people so they stay relevant in the job market and grow their enterprises. The kids programme is mapped to the OECD and European Commission AI Literacy Framework, and AkiliNest was selected for H.E.R.O. 2026, one of 20 startups from 324 applications. More than 1,000 children have been taught technology skills by the AkiliNest team. AkiliNest is an education and youth-development organisation based in Nairobi, Kenya. We help young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world. For young people from age 10 to Form 4 leavers we build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology. For youth we build practical AI capabilities for learning, work, career development, entrepreneurship and everyday life. For organisations we design and implement education and youth programmes that respond to changing skills, employment and technology needs. The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of workers' existing skill sets may be transformed or become outdated by 2030.",
   },
   {
     ...seo("/teams"),
     body: "Technology moves fast, but the human capability to use it effectively is often left behind. AkiliNest works with organisations in Kenya across four pathways: Corporate Teams, Educator and Institutional Teams, Youth Programmes, and Partner Organisations. AI use is running ahead of formal AI training. AkiliNest for Teams: AI Opportunity Session, AI Workflow Bootcamp, Team AI Playbook and AI Adoption Support for workplace and educator teams, youth capability cohorts, and programme design and implementation for organisations working on education, employability and youth development in Kenya.",
   },
   {
-    ...seo("/for-youth"),
-    body: "Young people are moving into a labour market where AI is becoming part of how organisations research, communicate, create and get work done. The question is no longer whether you know about AI, it is whether you can use it to become more capable. AkiliNest offers AI training and upskilling for young people in Kenya, so they stay relevant in the job market and grow the skills to build better enterprises. Young people can sign up individually, or organisations can bring a group. The training covers five areas: AI for Work, using AI to research, write, organise information and improve everyday workflows; AI for Employability, building capabilities that complement what employers increasingly expect; AI for Learning, using AI to understand difficult topics and support independent study; AI and Career Exploration, researching careers, industries and the skills they require; and AI for Entrepreneurship, exploring opportunities, researching markets and developing early-stage business ideas. AI should amplify your capability, not replace your thinking.",
-  },
-  {
-    ...seo("/teams/organisations"),
-    jsonLd: () => faqPage(faqs.partnerFaqs),
-    body: "Many organisations are already working to improve education, employability, entrepreneurship and youth opportunity. AkiliNest helps translate those goals into practical programmes, working with organisations across education, youth development, employability, entrepreneurship, digital inclusion and career development. We offer Programme Design, developing practical learning experiences around the needs of a specific community or target group; Curriculum Development, creating accessible, age-appropriate content around AI, work, careers and practical capability; Programme Implementation, delivering directly or working with partner teams and facilitators; Capacity Building, equipping educators, facilitators and youth-serving organisations with practical AI knowledge; Community Engagement, designing programmes around the realities of the communities they serve; and Learning and Impact, documenting what works and using implementation insights to improve programmes.",
-  },
-  {
-    ...seo("/teams/corporate"),
-    jsonLd: () => [
-      faqPage(faqs.teamFaqs),
-      standaloneCourse({
-        ...readProgramme("CORPORATE_PROGRAMME"),
-        description: readProgramme("CORPORATE_PROGRAMME").format,
-        path: "/teams/corporate",
-        courseMode: "Blended",
-        audience: "Workplace and leadership teams",
-        onsite: false,
-      }),
-    ],
-    body: "AkiliNest delivers practical, hands-on corporate AI training for teams across Kenya and East Africa. The AkiliNest 6-Session Corporate AI Program runs as six live sessions plus asynchronous support between them: Session 1 Foundations, Policy and Baseline; Session 2 Prompt Engineering and Core Workflows; Session 3 Department-Specific Use-Case Labs; Session 4 Tools, Integration and Safe Usage; Session 5 Reinforcement and Problem-Solving Clinic; Session 6 Metrics, Governance and Scale Plan, closing with a 90-day scale roadmap. We also offer the Operational Workflow and Readiness Audit, the AkiliNest Custom Playbook, Applied Team Cohorts and Training Academies, and Executive Alignment and Transformation Labs, for organisations in Nairobi and across Kenya.",
-  },
-  {
-    ...seo("/teams/educators"),
-    jsonLd: () => [
-      faqPage(faqs.educatorFaqs),
-      standaloneCourse({
-        ...readProgramme("EDUCATOR_PROGRAMME"),
-        description: readProgramme("EDUCATOR_PROGRAMME").format,
-        path: "/teams/educators",
-        courseMode: "Blended",
-        audience: "Teachers, school leaders and education teams",
-        onsite: false,
-      }),
-    ],
-    body: "AkiliNest delivers practical AI training for teachers and schools in Kenya. The AkiliNest 6-Session Educator AI Program runs for a whole teaching team, often across staff development days: Session 1 Foundations, Learner Data and Baseline; Session 2 Prompting on Real Teaching Work; Session 3 Department Use-Case Labs; Session 4 Tools, Classroom Practice and Safe Usage; Session 5 Reinforcement and Problem-Solving Clinic; Session 6 Standards, Governance and Rollout, closing with a 90-day rollout plan. We also offer the Educator AI Readiness Audit, the Educator AI Integration Playbook, Applied Educator Cohorts and Training Academies, and Educational Leadership and Transformation Labs, building on frameworks like the TSC AI Educator Pathways powered by Microsoft Elevate.",
-  },
-  {
-    ...seo("/kids-ai-bootcamps"),
-    jsonLd: () => kidsCoursesSchema(kidsStages),
-    body: "AI for kids in Nairobi, Kenya. Your child already uses AI; AkiliNest teaches them to think with it. More than 1,000 children have been taught technology skills by the AkiliNest team. The kids programme is mapped to the AI Literacy Framework published by the OECD and the European Commission in 2026, across its four domains: Engage with AI, Create with AI, Manage AI and Shape AI. AkiliNest runs creative AI classes and holiday bootcamps for children aged 8 to 17 in Nairobi and across Kenya. Four programme stages: Sprouts, Explorers, Builders and Innovators. Children do not need to be prepared for a specific job yet, they need the underlying capabilities that will help them navigate a world where technology and AI are increasingly present: to think critically, questioning and investigating and making sense of information; to create, turning ideas into stories, games, websites and animations; to solve problems, moving from ideas to practical solutions; to communicate, developing and expressing ideas clearly; and to use AI responsibly, understanding it as a tool that extends their capabilities without replacing their own thinking.",
-  },
-  {
     ...seo("/hero-2026"),
     body: "AkiliNest was selected for H.E.R.O., the Harmonic Euro-African Ramp-up Orbit, supported by Harmonic Innovation Group, BeEntrepreneurs and Startup Africa Roadtrip. One of 20 startups selected from 324 applications across 23 countries.",
-  },
-  {
-    ...seo("/insights"),
-    body: "Practical notes on using AI well at work and in the classroom, written from real workshops with Kenyan teams.",
-  },
-  {
-    ...seo("/programme"),
-    body: "Four stages of creative intelligence: Sprouts ages 8-10, Explorers 11-12, Builders 13-14, Innovators 15-17.",
-  },
-  {
-    ...seo("/events"),
-    jsonLd: () => [...(featuredCamp ? [campEventSchema(featuredCamp)] : []), faqPage(campFaqs)],
-    body: "AkiliNest creative AI bootcamps and holiday camps for children aged 8 to 17 at heARTspace, Kabarnet Road, off Ngong Road, Nairobi. The next intake runs November to December 2026, across all four programme stages, with session times confirmed on registration.",
   },
   {
     ...seo("/faq"),
@@ -252,6 +194,10 @@ const staticPages = [
   {
     ...seo("/about"),
     body: "AkiliNest is an education and youth-development organisation based in Nairobi. We believe young people deserve more than access to technology: the knowledge to understand it, the judgement to use it well, the confidence to create with it, and the opportunity to benefit from it. AkiliNest works across education, AI literacy, career development and youth empowerment, through practical, project-based learning, and helps young people build the capabilities to use AI well, navigate changing opportunities and create meaningful futures.",
+  },
+  {
+    ...seo("/ai-classes"),
+    body: "AI classes for kids and young people in Nairobi, from age 10 to Form 4 leavers. Online classes: KES 1,500 per hour per student, live online from home. Saturday AI classes: ask us for the start date. Private classes online with an AkiliNest tutor: KES 1,500 per hour per student. At-home classes: the price depends on where you live, so ask us. Holiday bootcamps: three weeks in the school holidays in Nairobi, KES 20,000; next intake 2027, dates not set yet. Classes by age: Explorers (10 to 12), Builders (13 to 14), Innovators (15 to Form 4 leavers). Mapped to the OECD and European Commission AI Literacy Framework. AI for youth: AI for work, employability, learning, career exploration and entrepreneurship.",
   },
   {
     ...seo("/contact"),
@@ -391,17 +337,12 @@ ${(() => { const d = jsonLd?.(); return d ? `  <script type="application/ld+json
       ${bodyHtml ?? `<p>${esc(body)}</p>`}
       <nav>
         <a href="${SITE}/">Home</a> |
-        <a href="${SITE}/ai-training-kenya">AI Training Kenya</a> |
-        <a href="${SITE}/kids-ai-bootcamps">AI for Kids</a> |
-        <a href="${SITE}/ai-classes-for-kids-8-12-nairobi">AI Classes for Kids 8-12</a> |
+        <a href="${SITE}/ai-classes">AI Classes</a> |
+        <a href="${SITE}/ai-classes-for-kids-10-12-nairobi">AI Classes for Kids 10-12</a> |
         <a href="${SITE}/ai-for-teens-nairobi">AI for Teens</a> |
+        <a href="${SITE}/private-ai-tutor-nairobi">Private AI Tutor</a> |
         <a href="${SITE}/ai-for-schools-kenya">AI for Schools</a> |
-        <a href="${SITE}/for-youth">AI for Youth</a> |
-        <a href="${SITE}/teams">Teams</a> |
-        <a href="${SITE}/teams/corporate">Corporate Teams</a> |
-        <a href="${SITE}/teams/educators">Educator Teams</a> |
-        <a href="${SITE}/teams/organisations">Partner Organisations</a> |
-        <a href="${SITE}/insights">Insights</a> |
+        <a href="${SITE}/teams">Organisations</a> |
         <a href="${SITE}/hero-2026">H.E.R.O. 2026</a> |
         <a href="${SITE}/blog">Parent Guides</a> |
         <a href="${SITE}/about">About</a> |
@@ -517,7 +458,7 @@ function generateSitemap() {
     ...blogSlugs.map((b) => `/blog/${b.slug}`),
   ];
   const priority = (u) =>
-    u === "/" ? "1.0" : u === "/kids-ai-bootcamps" ? "0.95" : u === "/blog" ? "0.9" : "0.8";
+    u === "/" ? "1.0" : u === "/ai-classes" ? "0.95" : u === "/blog" ? "0.9" : "0.8";
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -558,8 +499,7 @@ function main() {
       home.map((b) => `<${b.tag}>${esc(b.text)}</${b.tag}>`).join("\n      ") +
       `<h2>${esc(homeFaqs.heading)}</h2>` +
       homeFaqs.items.map((i) => `<h3>${esc(i.q)}</h3>\n      <p>${richTextToHtml(i.a)}</p>`).join("\n      "),
-    "/blog": list("/blog", blogSlugs),
-    "/insights": list("/insights", insightPosts),
+    "/blog": list("/blog", blogSlugs) + list("/insights", insightPosts).replace("<h2>Articles</h2>", "<h2>For teachers and teams</h2>"),
   };
 
   for (const page of staticPages) {
@@ -632,13 +572,13 @@ Sitemap: ${SITE}/sitemap.xml
   // is regenerated with every build and cannot drift from the real routes.
   const llms = `# AkiliNest
 
-> AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for children aged 8 to 17. AkiliNest is an education and youth-development organisation in Nairobi, Kenya, helping young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world.
+> AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for young people from age 10 to Form 4 leavers. AkiliNest is an education and youth-development organisation in Nairobi, Kenya, helping young people build the knowledge, capabilities and confidence to learn, create, work and make informed decisions in an AI-driven world.
 
 More than 1,000 children have been taught technology skills by the AkiliNest team.
 
-AkiliNest serves three audiences, because what a nine-year-old needs from AI and what a twenty-two-year-old needs from it are not the same thing.
+AkiliNest serves three audiences, because what a ten-year-old needs from AI and what a twenty-two-year-old needs from it are not the same thing.
 
-For children aged 8 to 17, we build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology. This runs as creative AI bootcamps across four stages: Sprouts (8-10), Explorers (11-12), Builders (13-14) and Innovators (15-17).
+For young people from age 10 to Form 4 leavers, we build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology. This runs as creative AI bootcamps across three stages: Explorers (10-12), Builders (13-14) and Innovators (15 to Form 4 leavers).
 
 For youth, we build practical AI capabilities for learning, work, career development, entrepreneurship and everyday life. AI should amplify a young person's capability, not replace their thinking.
 
@@ -649,31 +589,25 @@ The World Economic Forum's Future of Jobs Report 2025 estimates that 39% of work
 AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbit, one of 20 startups selected from 324 applications across 23 countries.
 
 ## For Kids
-- AI for kids: creative AI bootcamps for children aged 8-17, mapped to the OECD and European Commission AI Literacy Framework: ${SITE}/kids-ai-bootcamps
+- AI classes, all options and prices (online KES 1,500 per hour per student; Saturday classes; private and at-home classes; three-week holiday bootcamps at KES 20,000, next in 2027), mapped to the OECD and European Commission AI Literacy Framework: ${SITE}/ai-classes
 - What AI literacy for kids means, explained for parents: ${SITE}/blog/ai-literacy-framework-explained-for-parents
-- AI classes for kids aged 8 to 12: ${SITE}/ai-classes-for-kids-8-12-nairobi
-- AI classes for teens aged 13 to 17: ${SITE}/ai-for-teens-nairobi
-- Programme stages: ${SITE}/programme
-- Camps and events: ${SITE}/events
+- AI classes for kids aged 10 to 12: ${SITE}/ai-classes-for-kids-10-12-nairobi
+- Private AI tutor, online (KES 1,500 per hour per student) or at home (ask us): ${SITE}/private-ai-tutor-nairobi
+- AI classes for teens, 13 to Form 4 leavers: ${SITE}/ai-for-teens-nairobi
 - Parent Intelligence Series: ${SITE}/pis
 - Parents' guide: ${SITE}/parents-guide
 - Parent guides and articles: ${SITE}/blog
 
 ## For Youth
-- AI training for young people aged 18 to 34, individually or as a group: ${SITE}/for-youth
+- AI for youth: AI for work, employability, learning, careers and entrepreneurship: ${SITE}/ai-classes#youth
 
 ## For Organisations
-- All four pathways: ${SITE}/teams
-- Programme design and implementation partnerships: ${SITE}/teams/organisations
-- Corporate and enterprise AI training: ${SITE}/teams/corporate
-- AI training for educator teams and teachers: ${SITE}/teams/educators
+- Schools and organisations (corporate teams, educator teams, youth programmes, programme partnerships): ${SITE}/teams
 - AI for schools, teachers and learners: ${SITE}/ai-for-schools-kenya
-- AI training in Kenya: ${SITE}/ai-training-kenya
 - Book a discovery call: ${SITE}/contact
 
 ## Company
 - About AkiliNest: ${SITE}/about
-- Insights: ${SITE}/insights
 - H.E.R.O. 2026 selection: ${SITE}/hero-2026
 - FAQ: ${SITE}/faq
 - Contact: ${SITE}/contact
@@ -685,7 +619,7 @@ AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbi
 - TikTok: https://www.tiktok.com/@akilinest
 - WhatsApp: +254 702 820 845
 - Location: Nairobi, Kenya
-- Kids bootcamp venue: heARTspace, Kabarnet Road, off Ngong Road, Nairobi
+- Kids bootcamps: Nairobi, next in 2027 (dates not set); venue confirmed on registration
 `;
   fs.writeFileSync(path.join(DIST, "llms.txt"), llms);
   console.log("Generated llms.txt");

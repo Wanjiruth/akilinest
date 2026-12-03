@@ -14,7 +14,6 @@ export declare const ORG: {
   knowsAbout: string[];
 };
 export declare const VENUE_NAME: string;
-export declare const VENUE_STREET: string;
 
 export declare function organizationSchema(): Json;
 export declare function websiteSchema(): Json;

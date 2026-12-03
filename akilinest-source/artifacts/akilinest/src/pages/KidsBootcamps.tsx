@@ -4,9 +4,8 @@ import PageMeta from "@/components/PageMeta";
 import { pageSeo } from "@/lib/pageSeo.mjs";
 import { kidsCoursesSchema } from "@/lib/schema.mjs";
 import EventCTA from "@/components/EventCTA";
-import VideoEmbed from "@/components/VideoEmbed";
 import { asset, IMAGES } from "@/lib/images";
-import { CAMPS_ANNOUNCED, EVENT_REGISTRATION_URL, VENUE } from "@/content/events";
+import { CAMPS_ANNOUNCED, EVENT_REGISTRATION_URL } from "@/content/events";
 import { KIDS_QUOTE, kidsDomains, kidsStages, teachingPrinciples } from "@/content/kids";
 import { AILIT_NAME, AILIT_PUBLISHERS, AILIT_URL, ailitDomains, competenceLabel } from "@/content/aiLiteracy";
 import { kidsCapabilities, LEARNERS_PROOF } from "@/content/positioning";
@@ -14,17 +13,9 @@ import { canonicalUrl } from "@/lib/seo";
 
 const stages = [
   {
-    letter: "S",
-    name: "Sprouts",
-    age: "Ages 8 to 10",
-    tagline: "I can imagine and express myself creatively.",
-    desc: "Foundational creativity without AI dependency.",
-    grad: "from-[#0B4D5F] to-[#1AB5DC]",
-  },
-  {
     letter: "E",
     name: "Explorers",
-    age: "Ages 11 to 12",
+    age: "Ages 10 to 12",
     tagline: "I can understand technology and think critically about it.",
     desc: "Digital literacy and independent reasoning.",
     grad: "from-[#6B3900] to-[#E8980A]",
@@ -40,7 +31,7 @@ const stages = [
   {
     letter: "I",
     name: "Innovators",
-    age: "Ages 15 to 17",
+    age: "15 to Form 4 leavers",
     tagline: "I can solve real-world problems with technology.",
     desc: "Strategy, ethics, and AI in action.",
     grad: "from-[#1A0B6B] to-[#7F5AF0]",
@@ -65,17 +56,7 @@ export default function KidsBootcamps() {
       {/* HERO */}
       <section className="relative w-full min-h-[min(78vh,760px)] flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <video
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="metadata"
-            className="w-full h-full object-cover"
-            poster={`${import.meta.env.BASE_URL}hero-bg.jpg`}
-          >
-            <source src={`${import.meta.env.BASE_URL}hero-main.mp4`} type="video/mp4" />
-          </video>
+          <img src={asset("images/class-wide.webp")} alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-[#0D0C18]/80 lg:bg-gradient-to-r lg:from-[#0D0C18]/94 lg:via-[#0D0C18]/82 lg:to-[#0D0C18]/55" />
         </div>
 
@@ -92,8 +73,7 @@ export default function KidsBootcamps() {
               Your child already uses AI. We teach them to think with it.
             </h2>
             <p className="text-base md:text-lg text-white/70 max-w-2xl leading-relaxed mb-8 font-sans">
-              AkiliNest runs creative AI bootcamps in Nairobi during the school holidays for children
-              aged 8 to 17, across four age stages. Over each intake, learners write, design
+              AkiliNest runs creative AI bootcamps in Nairobi during the school holidays for young people from age 10 to Form 4 leavers, across three age stages. Over each intake, learners write, design
               and build original projects with AI and digital tools, then present work they can
               explain in their own words. It is the part of AkiliNest we have been doing longest,
               and it is what we are best known for in Kenya. {LEARNERS_PROOF}
@@ -134,17 +114,19 @@ export default function KidsBootcamps() {
         <section className="bg-[#0B4D5F] px-6 md:px-14 py-8">
           <div className="max-w-6xl mx-auto flex flex-col sm:flex-row sm:items-center gap-x-6 gap-y-2">
             <span className="shrink-0 text-[10px] font-bold tracking-[1.5px] uppercase text-white/45 font-sans">
-              Next intake
+              Next bootcamp
             </span>
             <p className="flex-1 text-sm text-white/85 font-sans leading-relaxed">
-              The next school-holiday bootcamp runs November to December 2026 at heARTspace,
-              Nairobi. Ages 8 to 17, small groups.
+              The next bootcamps will be in 2027. Dates are not set yet. Ask us, or take private classes online or at home.{" "}
+              We are introducing Saturday AI classes for ages 10 to Form 4 leavers.{" "}
+              <a href="https://wa.me/254702820845" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 text-white hover:no-underline">Ask us for the start date and details</a>{" "}
+              on WhatsApp 0702 820 845.
             </p>
             <Link
-              href="/contact"
+              href="/private-ai-tutor-nairobi"
               className="shrink-0 text-sm font-bold text-white underline underline-offset-4 hover:no-underline font-sans"
             >
-              Join the waiting list
+              See private classes
             </Link>
           </div>
         </section>
@@ -198,13 +180,14 @@ export default function KidsBootcamps() {
               What do children do at an AI bootcamp?
             </h2>
             <p className="text-base text-white/55 max-w-xl mb-6 font-sans leading-relaxed">
-              Four stages by age. Each one starts with the child&rsquo;s own idea, and only then
+              Three stages by age. Each one starts with the child&rsquo;s own idea, and only then
               brings in a tool.
             </p>
             <div className="flex flex-wrap gap-x-6 gap-y-2 mb-12">
               {[
-                { label: "Ages 8 to 12 in detail", href: "/ai-classes-for-kids-8-12-nairobi" },
-                { label: "Teens, 13 to 17, in detail", href: "/ai-for-teens-nairobi" },
+                { label: "Private AI tutor, online or at home", href: "/private-ai-tutor-nairobi" },
+                { label: "Ages 10 to 12 in detail", href: "/ai-classes-for-kids-10-12-nairobi" },
+                { label: "Teens, 13 to Form 4 leavers, in detail", href: "/ai-for-teens-nairobi" },
                 { label: "For schools", href: "/ai-for-schools-kenya" },
               ].map((l) => (
                 <Link
@@ -218,7 +201,7 @@ export default function KidsBootcamps() {
             </div>
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {kidsStages.map((stage, i) => (
               <Reveal key={stage.id} delay={i * 70}>
                 <div className="bg-white/5 border border-white/10 rounded-3xl p-7 md:p-8 h-full flex flex-col">
@@ -441,16 +424,16 @@ export default function KidsBootcamps() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {[
               {
-                img: IMAGES.sessionClassroom,
-                alt: "A class gathered around a laptop with their teacher during an AkiliNest session",
+                img: IMAGES.learnerBack,
+                alt: "A learner and classmates working on laptops during a class",
               },
               {
                 img: IMAGES.sessionScreen,
                 alt: "Learners presenting their work at the front of a session",
               },
               {
-                img: IMAGES.kidsCrafts,
-                alt: "Children working on a hands-on creative activity at an AkiliNest session",
+                img: IMAGES.learnerComic,
+                alt: "A learner showing a digital comic on a laptop",
               },
             ].map((shot, i) => (
               <Reveal key={shot.img} delay={i * 70}>
@@ -465,41 +448,6 @@ export default function KidsBootcamps() {
                 />
               </Reveal>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* IN ACTION */}
-      <section className="bg-[#F9F5EE] px-6 md:px-14 py-20 md:py-24 border-t border-black/5">
-        <div className="max-w-6xl mx-auto">
-          <Reveal>
-            <span className="text-[11px] font-bold tracking-[1.5px] uppercase text-[#1A7A97] mb-4 block font-sans">
-              AkiliNest in action
-            </span>
-            <h2 className="font-serif text-[clamp(2rem,4vw,3.2rem)] font-bold text-[#0D0C18] tracking-tight leading-tight mb-4">
-              What does an AI bootcamp in Nairobi look like?
-            </h2>
-            <p className="text-base text-[#4A4860] max-w-xl mb-12 font-sans">
-              Creative sessions for children and thoughtful sessions for parents, at {VENUE}.
-            </p>
-          </Reveal>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            <Reveal>
-              <VideoEmbed
-                src="programs-painting.mp4"
-                poster="poster-painting.jpg"
-                title="AkiliNest children in a creative bootcamp session"
-                caption="Hands-on creative intelligence for children"
-              />
-            </Reveal>
-            <Reveal delay={80}>
-              <VideoEmbed
-                src="parents-mom-child.mp4"
-                poster="poster-parents.jpg"
-                title="AkiliNest parent and child learning together"
-                caption="AkiliNest Parent Series: raising thinkers in the AI era"
-              />
-            </Reveal>
           </div>
         </div>
       </section>
@@ -538,8 +486,8 @@ export default function KidsBootcamps() {
           <Reveal delay={150}>
             <figure className="m-0">
               <img
-                src={asset(IMAGES.sessionLaptop)}
-                alt="Children working together around a laptop with a facilitator during an AkiliNest session"
+                src={asset(IMAGES.learnersSearch)}
+                alt="Two learners working together on a laptop"
                 width="1200"
                 height="1600"
                 loading="lazy"
@@ -547,7 +495,7 @@ export default function KidsBootcamps() {
                 className="rounded-[2.5rem] object-cover w-full aspect-[4/5] shadow-xl"
               />
               <figcaption className="mt-3 text-xs text-[#5C5A70] font-sans">
-                An AkiliNest session in progress. Shared with parental permission.
+                Learners working together in class.
               </figcaption>
             </figure>
           </Reveal>

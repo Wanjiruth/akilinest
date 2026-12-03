@@ -164,8 +164,8 @@ export const teamPathways = [
     focus: "Operational efficiency, brand consistency and revenue acceleration.",
     who: "Businesses, startups and enterprises looking to eliminate siloed AI usage, fix workflow bottlenecks, and build a unified way of working across marketing, design and development.",
     offer: "Readiness audits, custom AI skills playbooks, applied team cohorts, and executive transformation labs.",
-    cta: "Explore Corporate Solutions",
-    href: "/teams/corporate",
+    cta: "Enquire for your team",
+    href: "/teams#enquire",
   },
   {
     key: "educators",
@@ -174,8 +174,8 @@ export const teamPathways = [
     focus: "Pedagogical excellence, safe digital integration and institutional capacity building.",
     who: "Schools, learning networks and educators seeking to adopt modern teaching tools aligned with standards like the TSC AI Educator Pathways, powered by Microsoft Elevate.",
     offer: "Educator readiness audits, institutional integration playbooks, hands-on teacher training cohorts, and leadership labs.",
-    cta: "Explore Educator Solutions",
-    href: "/teams/educators",
+    cta: "See AI for schools",
+    href: "/ai-for-schools-kenya",
   },
   {
     key: "youth",
@@ -184,8 +184,8 @@ export const teamPathways = [
     focus: "Practical AI capability for learning, work, career development and enterprise.",
     who: "Young people entering a labour market where AI is part of how organisations research, communicate, create and get work done, and the institutions that reach them.",
     offer: "AI for work, employability, learning, career exploration and entrepreneurship, delivered as cohorts with partner organisations.",
-    cta: "Explore Youth Programmes",
-    href: "/for-youth",
+    cta: "See youth classes",
+    href: "/ai-classes#youth",
   },
   {
     key: "organisations",
@@ -194,8 +194,8 @@ export const teamPathways = [
     focus: "Programmes designed and implemented around a specific community and its needs.",
     who: "Organisations working on education, youth development, employability, entrepreneurship, digital inclusion and career development, who need a delivery partner rather than a supplier.",
     offer: "Programme design, curriculum development, implementation, capacity building, community engagement, and learning and impact.",
-    cta: "Explore Partnerships",
-    href: "/teams/organisations",
+    cta: "Enquire about a partnership",
+    href: "/teams#enquire",
   },
 ] as const;
 

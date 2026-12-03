@@ -55,7 +55,7 @@ export const teamAudiences = [
     short:
       "Practical AI upskilling for teachers, trainers, learning teams and education organisations.",
     cta: "Explore educator teams",
-    href: "/teams/educators",
+    href: "/teams#educators",
   },
 ] as const;
 

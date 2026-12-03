@@ -1,6 +1,28 @@
 {
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.akilinest.co.ke"
+        }
+      ],
+      "destination": "https://akilinest.co.ke/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "akilinest.vercel.app"
+        }
+      ],
+      "destination": "https://akilinest.co.ke/:path*",
+      "permanent": true
+    },
+    {
       "source": "/blogs",
       "destination": "/blog",
       "permanent": true
@@ -27,12 +49,7 @@
     },
     {
       "source": "/insights/choosing-an-ai-bootcamp-for-your-child",
-      "destination": "/insights/how-to-choose-ai-bootcamp-for-kids-nairobi",
-      "permanent": true
-    },
-    {
-      "source": "/schools",
-      "destination": "/teams/educators",
+      "destination": "/blog/how-to-choose-ai-bootcamp-for-kids-nairobi",
       "permanent": true
     },
     {
@@ -97,59 +114,112 @@
     },
     {
       "source": "/blog/a-day-at-akilnest-what-children-learn",
-      "destination": "/kids-ai-bootcamps",
+      "destination": "/ai-classes",
       "permanent": true
     },
     {
       "source": "/blog/after-school-nairobi-child-mind",
-      "destination": "/kids-ai-bootcamps",
+      "destination": "/ai-classes",
       "permanent": true
     },
     {
       "source": "/blog/creative-classes-nairobi-think",
-      "destination": "/kids-ai-bootcamps",
+      "destination": "/ai-classes",
       "permanent": true
     },
     {
       "source": "/blog/extracurriculars-nairobi-confidence",
-      "destination": "/kids-ai-bootcamps",
+      "destination": "/ai-classes",
       "permanent": true
     },
     {
       "source": "/blog/shy-child-find-voice-nairobi",
-      "destination": "/kids-ai-bootcamps",
+      "destination": "/ai-classes",
       "permanent": true
     },
     {
       "source": "/blog/school-principals-ai-question",
-      "destination": "/teams/educators",
+      "destination": "/teams#educators",
       "permanent": true
     },
     {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.akilinest.co.ke"
-        }
-      ],
-      "destination": "https://akilinest.co.ke/:path*",
+      "source": "/kids-ai-bootcamps",
+      "destination": "/ai-classes",
       "permanent": true
     },
     {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "akilinest.vercel.app"
-        }
-      ],
-      "destination": "https://akilinest.co.ke/:path*",
+      "source": "/for-youth",
+      "destination": "/ai-classes#youth",
+      "permanent": true
+    },
+    {
+      "source": "/teams/corporate",
+      "destination": "/teams#corporate",
+      "permanent": true
+    },
+    {
+      "source": "/teams/educators",
+      "destination": "/teams#educators",
+      "permanent": true
+    },
+    {
+      "source": "/teams/organisations",
+      "destination": "/teams#organisations",
+      "permanent": true
+    },
+    {
+      "source": "/programme",
+      "destination": "/ai-classes#stages",
+      "permanent": true
+    },
+    {
+      "source": "/events",
+      "destination": "/ai-classes#bootcamps",
+      "permanent": true
+    },
+    {
+      "source": "/ai-training-kenya",
+      "destination": "/teams",
+      "permanent": true
+    },
+    {
+      "source": "/what-we-offer",
+      "destination": "/ai-classes",
+      "permanent": true
+    },
+    {
+      "source": "/insights",
+      "destination": "/blog",
       "permanent": true
     },
     {
       "source": "/ai-for-kids",
-      "destination": "/kids-ai-bootcamps",
+      "destination": "/ai-classes",
+      "permanent": true
+    },
+    {
+      "source": "/ai-classes-for-kids-8-12-nairobi",
+      "destination": "/ai-classes-for-kids-10-12-nairobi",
+      "permanent": true
+    },
+    {
+      "source": "/teams/:path*",
+      "destination": "/teams",
+      "permanent": true
+    },
+    {
+      "source": "/insights/how-to-choose-ai-bootcamp-for-kids-nairobi",
+      "destination": "/blog/how-to-choose-ai-bootcamp-for-kids-nairobi",
+      "permanent": true
+    },
+    {
+      "source": "/schools",
+      "destination": "/ai-for-schools-kenya",
+      "permanent": true
+    },
+    {
+      "source": "/parent-guides",
+      "destination": "/blog",
       "permanent": true
     }
   ],

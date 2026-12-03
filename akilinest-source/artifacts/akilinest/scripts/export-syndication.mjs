@@ -40,7 +40,7 @@ function htmlParagraph(text, platform, slug) {
 }
 
 const ABOUT =
-  "AkiliNest teaches AI for kids in Nairobi, Kenya: creative AI classes and holiday bootcamps for children aged 8 to 17, where children think first and then create with AI.";
+  "AkiliNest teaches AI to young people from age 10 to Form 4 leavers in Nairobi, Kenya: online classes, Saturday AI classes and holiday bootcamps, where children think first and then create with AI.";
 
 function markdown(post, platform, { excerpt = false } = {}) {
   const original = `${SITE}/blog/${post.slug}`;
@@ -57,7 +57,7 @@ function markdown(post, platform, { excerpt = false } = {}) {
   lines.push(
     "---",
     "",
-    `${ABOUT} Learn more at [akilinest.co.ke](${tracked("/kids-ai-bootcamps", platform, post.slug)}), call 0742 238 684 or WhatsApp 0702 820 845.`,
+    `${ABOUT} Learn more at [akilinest.co.ke](${tracked("/what-we-offer", platform, post.slug)}), call 0742 238 684 or WhatsApp 0702 820 845.`,
     "",
   );
   return lines.join("\n");
@@ -76,7 +76,7 @@ function html(post, platform) {
   }
   parts.push(
     "<hr />",
-    `<p>${esc(ABOUT)} Learn more at <a href="${tracked("/kids-ai-bootcamps", platform, post.slug)}">akilinest.co.ke</a>, call 0742 238 684 or WhatsApp 0702 820 845.</p>`,
+    `<p>${esc(ABOUT)} Learn more at <a href="${tracked("/what-we-offer", platform, post.slug)}">akilinest.co.ke</a>, call 0742 238 684 or WhatsApp 0702 820 845.</p>`,
   );
   return `${parts.join("\n")}\n`;
 }

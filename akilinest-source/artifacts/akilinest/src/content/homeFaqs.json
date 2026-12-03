@@ -1,10 +1,45 @@
 {
   "heading": "AI for kids in Kenya: what parents ask us",
   "items": [
-    {"q": "What do children learn in AI classes for kids?", "a": "They learn how AI learns from examples, why it can sound certain and still be wrong, and what should never be shared with a chatbot. Then they make something of their own with it, such as a story, a game or a website, and explain how they made it. Our programme follows the [AI Literacy Framework](https://ailiteracyframework.org/) from the OECD and the European Commission. [See AI for kids](/kids-ai-bootcamps)."},
-    {"q": "What age can a child start learning AI?", "a": "Our programmes are for children and young people aged 8 to 17. A younger child explores ideas through stories and pictures, while a teenager can build a website or a game and question how the tool behaved. Read [what age kids should start learning AI](/blog/what-age-should-kids-start-learning-ai-akilnest), or go straight to [AI classes for ages 8 to 12](/ai-classes-for-kids-8-12-nairobi) and [AI for teens](/ai-for-teens-nairobi)."},
-    {"q": "Is ChatGPT safe for my child?", "a": "It was not built for children, so an adult needs to be close by. Agree on what stays private, sit together for the first conversations and check the answers. Our guide, [Is ChatGPT safe for my child?](/blog/is-chatgpt-safe-for-my-child), takes you through it."},
-    {"q": "Will AI make my child stop thinking?", "a": "It can, if the tool answers first. That is why our learners bring their own idea before any tool opens, use AI to develop it, and finish by presenting it in their own words. Here is [how to help a child think creatively with AI](/blog/how-to-help-child-think-creatively-with-ai)."},
-    {"q": "Do you teach AI in schools?", "a": "Yes. We work with schools in Kenya on AI awareness sessions and practical learning for students. See [AI for schools in Kenya](/ai-for-schools-kenya), or read more [guides for parents](/blog)."}
+    {
+      "q": "What do children learn?",
+      "a": "How AI works, why it can be wrong, and what never to share with a chatbot. Then they make a story, game or website of their own. [See AI classes](/ai-classes)"
+    },
+    {
+      "q": "What age can a child start?",
+      "a": "From age 10 to Form 4 leavers. See [ages 10 to 12](/ai-classes-for-kids-10-12-nairobi) or [AI for teens](/ai-for-teens-nairobi)."
+    },
+    {
+      "q": "Does my child need to know coding?",
+      "a": "No. Curious children are welcome."
+    },
+    {
+      "q": "How much are online classes?",
+      "a": "KES 1,500 per hour per student. Home classes: ask us. [All classes and prices](/ai-classes)"
+    },
+    {
+      "q": "When do Saturday AI classes start?",
+      "a": "Ask us for the start date on [WhatsApp 0702 820 845](https://wa.me/254702820845)."
+    },
+    {
+      "q": "When is the next bootcamp?",
+      "a": "In 2027. Dates are not set yet. A bootcamp runs for three weeks and costs KES 20,000. [See AI classes](/ai-classes#bootcamps)"
+    },
+    {
+      "q": "Is ChatGPT safe for my child?",
+      "a": "It was not built for children, so an adult should be close by. [Read our guide](/blog/is-chatgpt-safe-for-my-child)"
+    },
+    {
+      "q": "Will AI make my child stop thinking?",
+      "a": "Not if the child's own idea comes first. Ours bring an idea before any tool opens. [How we do it](/blog/how-to-help-child-think-creatively-with-ai)"
+    },
+    {
+      "q": "Do you teach AI in schools?",
+      "a": "Yes: AI awareness sessions and practical learning for students. [AI for schools](/ai-for-schools-kenya)"
+    },
+    {
+      "q": "How do I book?",
+      "a": "WhatsApp 0702 820 845, call 0742 238 684, or email akilinest@gmail.com."
+    }
   ]
 }

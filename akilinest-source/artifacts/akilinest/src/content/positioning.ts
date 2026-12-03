@@ -40,7 +40,7 @@ export const BEST_HEADING = "The best AI training for kids and youth in Kenya, a
 export const whyAkiliNest = [
   {
     title: "Kids and youth, under one roof",
-    desc: "Creative AI bootcamps for children aged 8 to 17 in the school holidays, and AI upskilling that keeps young people relevant in the job market and growing their enterprises.",
+    desc: "Creative AI bootcamps for young people from age 10 to Form 4 leavers in the school holidays, and AI upskilling that keeps young people relevant in the job market and growing their enterprises.",
   },
   {
     title: "More than 1,000 children taught",
@@ -75,7 +75,7 @@ export const audiences = [
     lead: "Build the foundations.",
     desc: "We build the foundations: creativity, critical thinking, communication, problem-solving and responsible use of technology.",
     cta: "Explore the kids programme",
-    href: "/kids-ai-bootcamps",
+    href: "/ai-classes",
   },
   {
     key: "youth",
@@ -83,7 +83,7 @@ export const audiences = [
     lead: "Build practical capability.",
     desc: "We upskill young people with practical AI, so they stay relevant in the job market and grow the skills to build better enterprises.",
     cta: "Explore AI for youth",
-    href: "/for-youth",
+    href: "/ai-classes#youth",
   },
   {
     key: "organisations",
@@ -91,7 +91,7 @@ export const audiences = [
     lead: "Build programmes that reach further.",
     desc: "We design and implement education and youth programmes that respond to changing skills, employment and technology needs.",
     cta: "Explore partnerships",
-    href: "/teams/organisations",
+    href: "/teams#organisations",
   },
 ] as const;
 

@@ -8,9 +8,9 @@ import { canonicalUrl } from "@/lib/seo";
 
 /** Where each audience should be sent next, rather than one generic CTA. */
 const NEXT_STEP = {
-  workplace: { href: "/teams/corporate", label: "See how we work with workplace teams" },
-  educators: { href: "/teams/educators", label: "See how we work with educator teams" },
-  parents: { href: "/kids-ai-bootcamps", label: "See the kids bootcamps" },
+  workplace: { href: "/teams#corporate", label: "See how we work with workplace teams" },
+  educators: { href: "/teams#educators", label: "See how we work with educator teams" },
+  parents: { href: "/ai-classes", label: "See the kids bootcamps" },
 } as const;
 
 export default function InsightPost() {
@@ -52,7 +52,7 @@ export default function InsightPost() {
           <Reveal>
             <nav aria-label="Breadcrumb" className="mb-6">
               <Link
-                href="/insights"
+                href="/blog"
                 className="text-[11px] font-bold tracking-[1.5px] uppercase text-[#0B4D5F]/70 hover:text-[#0B4D5F] transition-colors font-sans"
               >
                 &larr; Insights
