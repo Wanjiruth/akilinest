@@ -25,202 +25,202 @@
     {
       "source": "/blogs",
       "destination": "/blog",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/insights/what-teams-should-never-put-into-public-ai",
       "destination": "/insights/ai-data-safety-rules-for-teams-kenya",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/insights/how-kenyan-teams-use-ai-safely",
       "destination": "/insights/how-to-use-ai-safely-at-work-kenya",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/insights/repetitive-work-into-ai-workflows",
       "destination": "/insights/how-to-build-ai-workflows-for-teams",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/insights/ai-for-teachers-beyond-lesson-planning",
       "destination": "/insights/ai-for-teachers-kenya",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/insights/choosing-an-ai-bootcamp-for-your-child",
       "destination": "/blog/how-to-choose-ai-bootcamp-for-kids-nairobi",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/is-ai-safe-for-my-child-nairobi",
       "destination": "/blog/is-chatgpt-safe-for-my-child",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/what-is-my-child-doing-on-ai",
       "destination": "/blog/is-chatgpt-safe-for-my-child",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/ai-chatbots-inappropriate-kids",
       "destination": "/blog/is-chatgpt-safe-for-my-child",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/will-ai-harm-critical-thinking",
       "destination": "/blog/how-to-help-child-think-creatively-with-ai",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/kids-not-interested-school-nairobi",
       "destination": "/blog/how-to-help-child-think-creatively-with-ai",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/raise-confident-kids-kenya",
       "destination": "/blog/how-to-help-child-think-creatively-with-ai",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/cbc-promises-vs-reality",
       "destination": "/blog/cbc-digital-literacy-question-algorithm",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/50-nairobi-parents-ai-era",
       "destination": "/blog/parenting-digital-age-africa",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/mom-google-says-to-mom-i-disagree",
       "destination": "/blog/parenting-digital-age-africa",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/african-stack-for-kids",
       "destination": "/blog/future-skills-2030-one-skill",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/coding-certificate-wont-matter-2030",
       "destination": "/blog/future-skills-2030-one-skill",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/weekend-activities-nairobi-smarter",
       "destination": "/blog/top-5-holiday-camps-nairobi-2026-future-skills",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/a-day-at-akilnest-what-children-learn",
       "destination": "/ai-classes",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/after-school-nairobi-child-mind",
       "destination": "/ai-classes",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/creative-classes-nairobi-think",
       "destination": "/ai-classes",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/extracurriculars-nairobi-confidence",
       "destination": "/ai-classes",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/shy-child-find-voice-nairobi",
       "destination": "/ai-classes",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/school-principals-ai-question",
       "destination": "/teams#educators",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/kids-ai-bootcamps",
       "destination": "/ai-classes",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/for-youth",
       "destination": "/ai-classes#youth",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/teams/corporate",
       "destination": "/teams#corporate",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/teams/educators",
       "destination": "/teams#educators",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/teams/organisations",
       "destination": "/teams#organisations",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/programme",
       "destination": "/ai-classes#stages",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/events",
       "destination": "/ai-classes#bootcamps",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ai-training-kenya",
       "destination": "/teams",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/what-we-offer",
       "destination": "/ai-classes",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/insights",
       "destination": "/blog",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ai-for-kids",
       "destination": "/ai-classes",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ai-classes-for-kids-8-12-nairobi",
       "destination": "/ai-classes-for-kids-10-12-nairobi",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/teams/:path*",
+      "source": "/teams/:path+",
       "destination": "/teams",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/insights/how-to-choose-ai-bootcamp-for-kids-nairobi",
       "destination": "/blog/how-to-choose-ai-bootcamp-for-kids-nairobi",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/schools",
       "destination": "/ai-for-schools-kenya",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/parent-guides",
       "destination": "/blog",
-      "permanent": true
+      "statusCode": 301
     }
   ],
   "rewrites": [
