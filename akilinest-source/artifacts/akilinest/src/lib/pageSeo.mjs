@@ -19,14 +19,14 @@ export const PAGE_SEO = {
   "/": {
     title: "AkiliNest | AI Classes for Kids & Youth in Kenya",
     description:
-      "AI classes for young people from age 10 to Form 4 leavers in Nairobi: online classes at KES 1,500 per hour per student, Saturday AI classes and holiday bootcamps in 2027. WhatsApp 0702 820 845.",
+      "AI classes in Nairobi from age 10 to Form 4 leavers: online classes at KES 1,500 per hour per student, Saturday classes and holiday bootcamps. WhatsApp us.",
     keywords: ["AI for kids Kenya", "AI classes for kids Nairobi", "AkiliNest", "online AI classes Kenya", "AI for youth Kenya"],
     h1: "Preparing young people for an AI-shaped world.",
   },
   "/ai-classes": {
-    title: "AI Classes for Kids & Youth in Nairobi: Online, Private, Bootcamps | AkiliNest",
+    title: "AI Classes for Kids & Youth in Nairobi | AkiliNest",
     description:
-      "AI classes in Nairobi from age 10 to Form 4 leavers: online classes at KES 1,500 per hour per student, Saturday AI classes, private and at-home classes, and three-week holiday bootcamps (KES 20,000, next in 2027). AI upskilling for youth too.",
+      "AI classes in Nairobi, age 10 to Form 4 leavers: online at KES 1,500 per hour per student, Saturday, private and at-home classes, and holiday bootcamps.",
     keywords: [
       "AI for kids Nairobi",
       "AI for kids Kenya",
@@ -43,7 +43,7 @@ export const PAGE_SEO = {
   "/about": {
     title: "About AkiliNest | Education & Youth Development in Kenya",
     description:
-      "AkiliNest is an education and youth-development organisation based in Nairobi, working across AI literacy, career development and youth empowerment through practical, project-based learning.",
+      "AkiliNest is a Nairobi education and youth-development organisation teaching AI literacy, career skills and youth empowerment through hands-on projects.",
     keywords: [
       "AkiliNest",
       "youth development organisation Kenya",
@@ -53,9 +53,9 @@ export const PAGE_SEO = {
     h1: "Young people deserve more than access to technology.",
   },
   "/teams": {
-    title: "AI Training & Youth Programmes for Schools and Organisations in Kenya | AkiliNest",
+    title: "AI Training for Schools & Organisations in Kenya | AkiliNest",
     description:
-      "AI training in Kenya for schools and organisations: corporate AI training for workplace teams, AI training for teachers, youth AI cohorts, and programme partnerships for education and youth development.",
+      "AI training in Kenya for organisations: workplace teams, teachers, youth AI cohorts and programme partnerships in education and youth development.",
     keywords: [
       "corporate AI training Kenya",
       "AI training for teams Kenya",
@@ -68,9 +68,9 @@ export const PAGE_SEO = {
     h1: "AI training and youth programmes for organisations in Kenya.",
   },
   "/blog": {
-    title: "Parent Guides: Raising Kids in the AI Era, for Kenyan Parents | AkiliNest",
+    title: "Parent Guides: Kids and AI in Kenya | AkiliNest",
     description:
-      "Research-backed guides for Kenyan parents: AI safety, CBC gaps, extracurriculars, future skills, and creative programmes for young people from age 10 to Form 4 leavers.",
+      "Guides for Kenyan parents on AI safety, CBC gaps, future skills and creative programmes for young people from age 10 to Form 4 leavers.",
     keywords: [
       "parenting AI era Nairobi",
       "extracurricular activities kids Nairobi",
@@ -101,7 +101,7 @@ export const PAGE_SEO = {
     h1: "AI training questions parents actually ask.",
   },
   "/future-skills-report": {
-    title: "The Future Skills Report 2026: What Kenyan Kids Need | AkiliNest",
+    title: "Future Skills Report 2026 for Kenyan Kids | AkiliNest",
     description:
       "Research-backed report for Kenyan parents: the six skills children need before 2030, what schools are missing, and what the data says about AI and young minds.",
     keywords: [
@@ -112,14 +112,14 @@ export const PAGE_SEO = {
     ],
   },
   "/hero-2026": {
-    title: "AkiliNest Selected for H.E.R.O. 2026 | Harmonic Innovation Group",
+    title: "AkiliNest Selected for H.E.R.O. 2026",
     description:
-      "AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbit acceleration and internationalisation programme. One of 20 startups selected from 324 applications across 23 countries.",
+      "AkiliNest was selected for H.E.R.O. 2026, the Harmonic Euro-African Ramp-up Orbit programme: one of 20 startups chosen from 324 applications in 23 countries.",
     keywords: ["H.E.R.O. 2026", "Harmonic Euro-African Ramp-up Orbit", "AkiliNest"],
     h1: "AkiliNest selected for H.E.R.O. 2026.",
   },
   "/parents-guide": {
-    title: "The Nairobi Parent's Guide to Raising Thinkers in the AI Era | AkiliNest",
+    title: "Parent's Guide to Raising Thinkers in the AI Era | AkiliNest",
     description:
       "Is AkiliNest right for your family? A complete guide for Kenyan parents: who it's for, what to expect, how to start, and what children actually learn.",
     keywords: [
@@ -153,7 +153,7 @@ export const PAGE_SEO = {
     h1: "AI classes for kids aged 10 to 12 in Nairobi.",
   },
   "/ai-for-teens-nairobi": {
-    title: "AI Classes for Teens in Nairobi, 13 to Form 4 Leavers | AkiliNest",
+    title: "AI Classes for Teens in Nairobi | AkiliNest",
     description:
       "AI classes for teenagers in Nairobi, age 13 to Form 4 leavers. Builders make real digital products; Innovators tackle real problems with research and ethics.",
     keywords: [
@@ -165,9 +165,9 @@ export const PAGE_SEO = {
     h1: "AI classes for teens in Nairobi, age 13 to Form 4 leavers.",
   },
   "/ai-for-schools-kenya": {
-    title: "AI for Schools in Kenya | Teacher Training & Learner Programmes | AkiliNest",
+    title: "AI for Schools in Kenya: Teacher Training | AkiliNest",
     description:
-      "AI for schools in Kenya: a six-session AI programme for teaching teams, and AI learning for learners designed with your school. On site, aligned to Kenya's Data Protection Act.",
+      "AI for schools in Kenya: a six-session AI programme for teachers and AI learning for learners, on site and aligned to Kenya's Data Protection Act.",
     keywords: [
       "AI for schools Kenya",
       "AI programme for schools Kenya",

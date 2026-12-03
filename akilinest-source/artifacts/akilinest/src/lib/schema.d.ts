@@ -33,6 +33,7 @@ export declare function courseSchema(args: {
   audience?: string;
   onsite?: boolean;
   price?: string;
+  workload?: string;
 }): Json;
 
 export declare function standaloneCourse(args: Parameters<typeof courseSchema>[0]): Json;

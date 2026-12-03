@@ -10,6 +10,8 @@ export const blogPosts: BlogPost[] = [
     category: "future-skills",
     date: "2026-09-15",
     readTime: "7 min",
+    seoTitle: "UAE Teaches AI From Kindergarten: Kenya's Lesson",
+    seoDescription: "Every UAE government school now teaches AI from kindergarten to Grade 12. What it covers, why prompting is not on the list, and what Kenyan parents can do.",
     heroImage: "images/hero-cohort.jpg",
     sections: [
       {
@@ -79,6 +81,8 @@ export const blogPosts: BlogPost[] = [
     category: "future-skills",
     date: "2026-09-13",
     readTime: "7 min",
+    seoTitle: "AI Literacy for Kids, Explained for Parents",
+    seoDescription: "The OECD and European Commission set out what children should be able to do with AI. The four areas in plain language, and what to ask any AI class.",
     heroImage: "images/learner-comic.webp",
     sections: [
       {
@@ -141,6 +145,8 @@ export const blogPosts: BlogPost[] = [
     category: "ai-safety",
     date: "2026-07-14",
     readTime: "6 min",
+    seoTitle: "UNICEF: Children Adopt AI Faster Than Adults",
+    seoDescription: "UNICEF estimates at least 20 million children have used AI, adopting it three times faster than adults. What it means at home and the skills that matter.",
     heroImage: "images/learner-typing.webp",
     sections: [
       {
@@ -196,6 +202,8 @@ export const blogPosts: BlogPost[] = [
     category: "future-skills",
     date: "2026-07-08",
     readTime: "5 min",
+    seoTitle: "Thinkers vs Prompters: The New AI Divide",
+    seoDescription: "Every child will have AI. Not every child will have judgement. Why the next divide is between children who think with AI and those who only prompt it.",
     heroImage: "images/learner-back.webp",
     sections: [
       {
@@ -250,6 +258,8 @@ export const blogPosts: BlogPost[] = [
     category: "future-skills",
     date: "2026-07-01",
     readTime: "6 min",
+    seoTitle: "What Singapore Teaches Children About AI",
+    seoDescription: "Singapore builds AI literacy into school through its Four Learns: about AI, to use it, with it and beyond it. What it gets right for Kenyan families.",
     heroImage: "images/learners-search.webp",
     sections: [
       {
@@ -301,6 +311,8 @@ export const blogPosts: BlogPost[] = [
     category: "nairobi-parenting",
     date: "2026-07-28",
     readTime: "5 min",
+    seoTitle: "“I Want to Be a YouTuber”: The Skills Behind It",
+    seoDescription: "Children's role models are now creators. Look at what draws them: storytelling, communication, design and turning ideas into something people value.",
     heroImage: "images/learner-comic-wide.webp",
     sections: [
       {
@@ -351,6 +363,8 @@ export const blogPosts: BlogPost[] = [
     category: "ai-safety",
     date: "2026-03-01",
     readTime: "12 min",
+    seoTitle: "Is ChatGPT Safe for My Child? A Parent's Guide",
+    seoDescription: "Is ChatGPT safe for your child? A Nairobi parent's guide to AI safety: a four-rule checklist, apps to remove, and how to see what your child is doing.",
     featured: true,
     heroImage: "images/parent-learning-1-hands.jpg",
     sections: [
@@ -470,6 +484,7 @@ export const blogPosts: BlogPost[] = [
     category: "ai-safety",
     date: "2026-03-02",
     readTime: "9 min",
+    seoTitle: "Is My Kid Cheating with AI? A Parent's Guide",
     featured: true,
     sections: [
       {
@@ -567,6 +582,8 @@ export const blogPosts: BlogPost[] = [
     category: "ai-safety",
     date: "2026-06-12",
     readTime: "8 min",
+    seoDescription: "There is no single right age, but there is a right order. What to teach up to 10, at 11, at 14 and at 16, and why the order matters more than the start.",
+    seoDescription: "There is no single right age, but there is a right order. What to teach up to 10, at 11, at 14 and at 16, and why the order matters more than the start.",
     heroImage: "images/class-wide.webp",
     sections: [
       {
@@ -642,6 +659,8 @@ export const blogPosts: BlogPost[] = [
     category: "cbc-education",
     date: "2026-02-11",
     readTime: "9 min",
+    seoTitle: "CBC Digital Literacy and the Algorithm Gap",
+    seoDescription: "Kenyan children are learning to use digital tools. Far fewer are taught to judge whether a tool is telling the truth. What parents can do about the gap.",
     sections: [
       {
         paragraphs: [
@@ -723,6 +742,7 @@ export const blogPosts: BlogPost[] = [
     category: "future-skills",
     date: "2026-02-06",
     readTime: "9 min",
+    seoTitle: "What Should a Nairobi Holiday Programme Give?",
     sections: [
       {
         paragraphs: [
@@ -809,6 +829,8 @@ export const blogPosts: BlogPost[] = [
     category: "ai-safety",
     date: "2026-03-06",
     readTime: "8 min",
+    seoTitle: "The Best AI Tools for Kids' Learning, by Age",
+    seoDescription: "Which AI tools help children and teenagers learn? A Nairobi parent's guide by age, what makes a tool worth using, and the three kinds to avoid.",
     featured: true,
     sections: [
       {
@@ -879,6 +901,8 @@ export const blogPosts: BlogPost[] = [
     category: "future-skills",
     date: "2026-06-11",
     readTime: "8 min",
+    seoTitle: "Holiday Camps in Nairobi 2026: How to Choose",
+    seoDescription: "Holiday camps in Nairobi for 2026: five camp types worth your money, the questions to ask before booking, and what to do on the weekends in between.",
     featured: true,
     heroImage: "images/class-wide.webp",
     sections: [
@@ -934,6 +958,8 @@ export const blogPosts: BlogPost[] = [
     category: "future-skills",
     date: "2026-02-01",
     readTime: "8 min",
+    seoTitle: "The One Skill Your Child Needs Before 2030",
+    seoDescription: "Why independent reasoning outlasts coding certificates, what 50 Nairobi parents told us they feared, and what to build in your child instead.",
     featured: true,
     sections: [
       {
@@ -987,6 +1013,8 @@ export const blogPosts: BlogPost[] = [
     category: "future-skills",
     date: "2026-06-01",
     readTime: "7 min",
+    seoTitle: "Help Your Child Think Creatively with AI",
+    seoDescription: "Practical steps for Nairobi parents: the think-first cycle, what a structured AI session looks like hour by hour, and how to run one at home.",
     featured: true,
     heroImage: "images/learner-laptop.webp",
     sections: [
@@ -1063,6 +1091,8 @@ export const blogPosts: BlogPost[] = [
     category: "nairobi-parenting",
     date: "2026-02-22",
     readTime: "8 min",
+    seoTitle: "Parenting in the Digital Age in Africa",
+    seoDescription: "Mobile-first childhoods, CBC reform and AI arriving faster than school policy. Three family rules that work, plus help for a shy or switched-off child.",
     featured: true,
     sections: [
       {
@@ -1125,6 +1155,7 @@ export const blogPosts: BlogPost[] = [
     category: "nairobi-parenting",
     date: "2026-08-31",
     readTime: "6 min",
+    seoTitle: "How to Choose an AI Bootcamp for Your Child",
     sections: [
       {
         paragraphs: [

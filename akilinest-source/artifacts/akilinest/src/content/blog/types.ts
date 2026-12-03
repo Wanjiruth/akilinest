@@ -17,6 +17,10 @@ export type BlogPost = {
   category: BlogCategory;
   date: string;
   readTime: string;
+  /** Shorter <title> (without " | AkiliNest") when the headline is too long for search results. */
+  seoTitle?: string;
+  /** Meta description when the on-page summary runs past 160 characters. */
+  seoDescription?: string;
   featured?: boolean;
   heroImage?: string;
   sections: BlogSection[];

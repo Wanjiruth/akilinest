@@ -20,6 +20,8 @@ export type InsightPost = {
   audience: InsightAudience;
   date: string;
   readTime: string;
+  seoTitle?: string;
+  seoDescription?: string;
   sections: InsightSection[];
 };
 
@@ -38,6 +40,8 @@ export const insights: InsightPost[] = [
     audience: "educators",
     date: "2026-07-23",
     readTime: "6 min",
+    seoTitle: "Claude for Teachers: What It Means in Kenya",
+    seoDescription: "Anthropic's teacher-focused AI launched in July 2026 for US schools. The bigger signal: AI companies now build for teachers. What Kenyan schools can use.",
     sections: [
       {
         paragraphs: [
@@ -84,6 +88,8 @@ export const insights: InsightPost[] = [
     audience: "workplace",
     date: "2026-09-10",
     readTime: "6 min",
+    seoTitle: "Kenya Has AI Builders. The Gap Is AI Users.",
+    seoDescription: "Kenyan builders solving local problems with AI showed what the ecosystem can do and the real gap: most people who could use AI still don't know how.",
     sections: [
       {
         paragraphs: [
@@ -132,6 +138,7 @@ export const insights: InsightPost[] = [
     audience: "workplace",
     date: "2026-09-01",
     readTime: "9 min",
+    seoTitle: "How to Write an AI Usage Policy in Kenya",
     sections: [
       {
         paragraphs: [
@@ -371,6 +378,7 @@ export const insights: InsightPost[] = [
     audience: "workplace",
     date: "2026-08-31",
     readTime: "7 min",
+    seoTitle: "What Teams Should Never Put Into Public AI",
     sections: [
       {
         paragraphs: [
@@ -442,6 +450,7 @@ export const insights: InsightPost[] = [
     audience: "workplace",
     date: "2026-08-31",
     readTime: "8 min",
+    seoTitle: "How Kenyan Teams Can Use AI Safely at Work",
     sections: [
       {
         paragraphs: [
@@ -510,6 +519,7 @@ export const insights: InsightPost[] = [
     audience: "workplace",
     date: "2026-08-31",
     readTime: "7 min",
+    seoTitle: "Turn Repetitive Team Work into AI Workflows",
     sections: [
       {
         paragraphs: [
@@ -579,6 +589,7 @@ export const insights: InsightPost[] = [
     audience: "educators",
     date: "2026-08-31",
     readTime: "8 min",
+    seoTitle: "AI for Teachers in Kenya: Beyond Lesson Plans",
     sections: [
       {
         paragraphs: [
@@ -648,6 +659,7 @@ export const insights: InsightPost[] = [
     audience: "parents",
     date: "2026-08-31",
     readTime: "6 min",
+    seoTitle: "How to Choose an AI Bootcamp for Your Child",
     sections: [
       {
         paragraphs: [

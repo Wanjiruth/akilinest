@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Reveal } from "@/components/Reveal";
 import PageMeta from "@/components/PageMeta";
 import { pageSeo } from "@/lib/pageSeo.mjs";
@@ -17,25 +16,24 @@ const faqs = [
 ];
 
 function FaqItem({ faq }: { faq: typeof faqs[0] }) {
-  const [open, setOpen] = useState(false);
+  // <details> keeps every answer in the page for search engines and screen
+  // readers, and opens with a keyboard as well as a tap.
   return (
-    <div className="border-b-[1.5px] border-black/8 py-7 cursor-pointer" onClick={() => setOpen(!open)} data-testid={`faq-item-${faq.tag.toLowerCase().replace(/\s+/g, "-")}`}>
-      <div className="flex items-start justify-between gap-6">
+    <details className="group border-b-[1.5px] border-black/8 py-7" data-testid={`faq-item-${faq.tag.toLowerCase().replace(/\s+/g, "-")}`}>
+      <summary className="flex items-start justify-between gap-6 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
         <h3 className="font-serif text-lg font-black text-[#0D0C18] leading-snug">{faq.q}</h3>
-        <button
-          aria-label={open ? "Close answer" : "Open answer"}
-          className={`w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold shrink-0 mt-0.5 transition-all ${open ? "bg-[#0B4D5F] text-white rotate-45" : "bg-[#E0F3F8] text-[#0B4D5F]"}`}
+        <span
+          aria-hidden="true"
+          className="w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold shrink-0 mt-0.5 transition-all bg-[#E0F3F8] text-[#0B4D5F] group-open:bg-[#0B4D5F] group-open:text-white group-open:rotate-45"
         >
           +
-        </button>
+        </span>
+      </summary>
+      <div className="mt-5">
+        <span className="text-[10px] font-bold tracking-[1.5px] uppercase text-[#1A7A97] bg-[#E0F3F8] px-3 py-1 rounded-full inline-block mb-4">{faq.tag}</span>
+        <p className="text-base text-[#5C5A70] leading-relaxed font-light" dangerouslySetInnerHTML={{ __html: faq.a }} />
       </div>
-      {open && (
-        <div className="mt-5">
-          <span className="text-[10px] font-bold tracking-[1.5px] uppercase text-[#1A7A97] bg-[#E0F3F8] px-3 py-1 rounded-full inline-block mb-4">{faq.tag}</span>
-          <p className="text-base text-[#5C5A70] leading-relaxed font-light" dangerouslySetInnerHTML={{ __html: faq.a }} />
-        </div>
-      )}
-    </div>
+    </details>
   );
 }
 

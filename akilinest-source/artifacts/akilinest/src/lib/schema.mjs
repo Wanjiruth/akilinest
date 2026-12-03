@@ -154,11 +154,13 @@ export function courseSchema({
   audience,
   onsite = true,
   price,
+  workload,
 }) {
   const url = `${SITE}${path}`;
   const instance = {
     "@type": "CourseInstance",
     courseMode,
+    ...(workload ? { courseWorkload: workload } : {}),
     ...(onsite
       ? {
           location: {
@@ -201,15 +203,21 @@ export function kidsCoursesSchema(stages) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "AkiliNest Kids AI Bootcamps",
+    name: "AkiliNest AI classes",
     itemListElement: stages.map((stage, i) => ({
       "@type": "ListItem",
       position: i + 1,
+      // Online classes, as the /ai-classes page prices them: KES 1,500 per
+      // hour per student, a class lasting two hours.
       item: courseSchema({
-        name: `AkiliNest ${stage.name} — Creative AI Bootcamp`,
+        name: `AkiliNest ${stage.name}: AI classes, ${stage.age.toLowerCase()}`,
         description: `${stage.about} ${stage.age}.`,
         path: "/ai-classes",
         audience: `Learners, ${stage.age.toLowerCase()}`,
+        courseMode: "Online",
+        onsite: false,
+        price: "1500",
+        workload: "PT2H",
       }),
     })),
   };

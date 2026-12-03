@@ -26,8 +26,8 @@ export default function InsightPost() {
   return (
     <>
       <PageMeta
-        title={`${post.title} | AkiliNest`}
-        description={post.description}
+        title={`${post.seoTitle ?? post.title} | AkiliNest`}
+        description={post.seoDescription ?? post.description}
         path={`/insights/${post.slug}`}
         type="article"
         jsonLd={{

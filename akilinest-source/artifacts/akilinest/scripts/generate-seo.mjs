@@ -52,12 +52,16 @@ function readInsights() {
     const own = next === -1 ? rest : rest.slice(0, next);
     const first = /paragraphs:\s*\[\s*\n\s*"((?:[^"\\]|\\.)*)"/.exec(own);
     const date = /date:\s*"([^"]+)"/.exec(own);
+    const seoTitle = /seoTitle:\s*"((?:[^"\\]|\\.)*)"/.exec(own);
+    const seoDescription = /seoDescription:\s*"((?:[^"\\]|\\.)*)"/.exec(own);
     out.push({
       slug: m[1],
       title: unescape(m[2]),
       description: unescape(m[3]),
       audience: m[4],
       date: date?.[1],
+      seoTitle: seoTitle ? unescape(seoTitle[1]) : undefined,
+      seoDescription: seoDescription ? unescape(seoDescription[1]) : undefined,
       sections: readSections(own),
       body: first ? unescape(first[1]) : unescape(m[3]),
     });
@@ -197,6 +201,7 @@ const staticPages = [
   },
   {
     ...seo("/ai-classes"),
+    jsonLd: () => kidsCoursesSchema(kidsStages),
     body: "AI classes for kids and young people in Nairobi, from age 10 to Form 4 leavers. Online classes: KES 1,500 per hour per student, live online from home. Saturday AI classes: ask us for the start date. Private classes online with an AkiliNest tutor: KES 1,500 per hour per student. At-home classes: the price depends on where you live, so ask us. Holiday bootcamps: three weeks in the school holidays in Nairobi, KES 20,000; next intake 2027, dates not set yet. Classes by age: Explorers (10 to 12), Builders (13 to 14), Innovators (15 to Form 4 leavers). Mapped to the OECD and European Commission AI Literacy Framework. AI for youth: AI for work, employability, learning, career exploration and entrepreneurship.",
   },
   {
@@ -233,6 +238,8 @@ function readBlogPosts() {
     const description = /description:\s*\n?\s*"((?:[^"\\]|\\.)*)"/.exec(chunk);
     const date = /date:\s*"([^"]+)"/.exec(chunk);
     const heroImage = /heroImage:\s*"([^"]+)"/.exec(chunk);
+    const seoTitle = /seoTitle:\s*"((?:[^"\\]|\\.)*)"/.exec(chunk);
+    const seoDescription = /seoDescription:\s*"((?:[^"\\]|\\.)*)"/.exec(chunk);
     // Every paragraph, so the shell carries the article rather than a repeat
     // of its own meta description.
     const sections = readSections(chunk);
@@ -247,6 +254,8 @@ function readBlogPosts() {
         description: unescape(description[1]),
         date: date?.[1],
         heroImage: heroImage?.[1],
+        seoTitle: seoTitle ? unescape(seoTitle[1]) : undefined,
+        seoDescription: seoDescription ? unescape(seoDescription[1]) : undefined,
         paragraphs,
         sections,
       });
@@ -512,9 +521,9 @@ function main() {
   for (const post of insightPosts) {
     const html = buildHtml({
       path: `/insights/${post.slug}`,
-      title: `${post.title} | AkiliNest`,
+      title: `${post.seoTitle ?? post.title} | AkiliNest`,
       h1: post.title,
-      description: post.description,
+      description: post.seoDescription ?? post.description,
       body: post.body,
       bodyHtml: post.sections.length ? sectionsToHtml(post.sections) : undefined,
       jsonLd: () => ({
@@ -539,8 +548,9 @@ function main() {
   for (const post of blogSlugs) {
     const html = buildHtml({
       path: `/blog/${post.slug}`,
-      title: post.title,
-      description: post.description,
+      title: post.seoTitle ?? post.title,
+      h1: post.title,
+      description: post.seoDescription ?? post.description,
       jsonLd: () =>
         post.date
           ? blogPostingSchema({

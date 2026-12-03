@@ -16,8 +16,8 @@ export default function BlogPost() {
   return (
     <>
       <PageMeta
-        title={post.title}
-        description={post.description}
+        title={post.seoTitle ?? post.title}
+        description={post.seoDescription ?? post.description}
         path={path}
         type="article"
         keywords={[post.searchQuery, "AkiliNest Nairobi", "parenting AI era"]}
