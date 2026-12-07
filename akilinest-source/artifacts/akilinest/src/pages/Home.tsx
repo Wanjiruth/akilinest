@@ -46,6 +46,51 @@ const needs = [
 ];
 
 
+/**
+ * "Our AI classes, explained": added 7 Dec 2026 at Ruth's request after an SEO
+ * check (274 words, two paragraphs, H1 words not in the text). Short blocks of
+ * two paragraphs each, so it stays easy to read. Only confirmed facts and prices.
+ */
+const explained: { title: string; paras: string[]; link?: { label: string; href: string } }[] = [
+  {
+    title: "What is an AkiliNest AI class?",
+    paras: [
+      "An AkiliNest AI class is a live, hands-on class where young people in Kenya learn to use artificial intelligence (AI) tools to make real things. Every class ends with something the learner has made: a website, an app, a game or an illustrated storybook.",
+      "We also teach the thinking behind the tools. Learners check what AI tells them, spot its mistakes and make their own decisions, so they use AI well instead of copying from it.",
+    ],
+  },
+  {
+    title: "Who the AI classes are for",
+    paras: [
+      "Our AI classes are for young people from age 10 to those who have just finished Form 4. Learners are grouped by age, so a 10-year-old and a Form 4 leaver each learn at the right pace.",
+      "Learners build by describing what they want to AI tools, so they do not need to know how to code before they start. Curiosity is enough.",
+    ],
+  },
+  {
+    title: "Why AI skills matter now",
+    paras: [
+      "AI is already part of how people in Kenya study, work and run businesses. The World Economic Forum expects 39% of workers’ skills to change by 2030. Young people who understand AI early can learn faster, create their own work and prepare for jobs that are still growing.",
+      "Without guidance, many children meet AI only as a homework shortcut. Our classes prepare them to use it with judgement, to stay safe online and to keep thinking for themselves in an AI-shaped world.",
+    ],
+  },
+  {
+    title: "Ways to learn with us",
+    paras: [
+      "Online classes are live classes from home, at KES 1,500 per hour per student. Saturday AI classes and at-home classes in Nairobi are also available: ask us for dates and prices. Holiday bootcamps run for three weeks in the school holidays at KES 20,000, and the next intake is in 2027.",
+      "Schools and organisations can book AI programmes and teacher training for their learners and staff.",
+    ],
+    link: { label: "See every class and price", href: "/ai-classes" },
+  },
+  {
+    title: "How to book a class",
+    paras: [
+      "Send us a WhatsApp message on 0702 820 845 or call 0742 238 684. Tell us your child’s age and the class you want, and we will reply with times and the next start date. We are open Monday to Saturday, 8 am to 5 pm.",
+      "Before the first class, a parent or guardian of every learner under 18 signs a consent form.",
+    ],
+    link: { label: "Contact us", href: "/contact" },
+  },
+];
+
 const eyebrow = "text-[12px] font-bold tracking-[2px] uppercase text-[#0B4D5F] mb-3 block font-sans";
 const h2 = "font-serif text-[clamp(1.9rem,3.8vw,2.8rem)] font-bold text-[#0D0C18] tracking-tight leading-tight";
 const arrow = (
@@ -76,7 +121,7 @@ export default function Home() {
           <div className="max-w-3xl">
             <span className={eyebrow}>AkiliNest &middot; {AGES} &middot; Nairobi, Kenya</span>
             <h1 className="font-serif text-[clamp(2.4rem,5vw,4rem)] font-bold leading-[1.05] tracking-tight text-[#0D0C18] mb-6">
-              Preparing young people for an AI-shaped world.
+              AI classes that prepare young people in Kenya for an AI-shaped world.
             </h1>
             <p className="text-lg md:text-xl text-[#4A4860] leading-relaxed font-sans max-w-xl">
               AI classes where young people learn to use AI well, and to think for themselves first.
@@ -104,6 +149,34 @@ export default function Home() {
                 </span>
                 <span className="text-2xl text-[#E8693A]">{arrow}</span>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* OUR AI CLASSES, EXPLAINED */}
+      <section className="bg-[#F9F5EE] px-6 md:px-14 py-16 md:py-20">
+        <div className="max-w-6xl mx-auto">
+          <span className={eyebrow}>About our AI classes</span>
+          <h2 className={`${h2} mb-10 max-w-3xl`}>AI classes for young people in Kenya, explained</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {explained.map((b) => (
+              <div key={b.title} className="bg-white border border-black/8 rounded-2xl p-6 md:p-7">
+                <h3 className="font-serif text-xl md:text-2xl font-bold text-[#0D0C18] mb-3">{b.title}</h3>
+                {b.paras.map((t) => (
+                  <p key={t.slice(0, 24)} className="text-base text-[#4A4860] leading-relaxed font-sans mb-3 last:mb-0">
+                    {t}
+                  </p>
+                ))}
+                {b.link && (
+                  <Link
+                    href={b.link.href}
+                    className="group inline-flex items-center gap-2 mt-3 text-base font-bold text-[#0B4D5F] hover:text-[#E8693A] transition-colors font-sans"
+                  >
+                    {b.link.label} {arrow}
+                  </Link>
+                )}
+              </div>
             ))}
           </div>
         </div>

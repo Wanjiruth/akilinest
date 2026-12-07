@@ -19,9 +19,9 @@ export const PAGE_SEO = {
   "/": {
     title: "AkiliNest | AI Classes for Kids & Youth in Kenya",
     description:
-      "AI classes in Nairobi from age 10 to Form 4 leavers: online classes at KES 1,500 per hour per student, Saturday classes and holiday bootcamps. WhatsApp us.",
+      "AI classes in Nairobi for ages 10 to Form 4 leavers: online classes, Saturday classes and holiday bootcamps. WhatsApp 0702 820 845.",
     keywords: ["AI for kids Kenya", "AI classes for kids Nairobi", "AkiliNest", "online AI classes Kenya", "AI for youth Kenya"],
-    h1: "Preparing young people for an AI-shaped world.",
+    h1: "AI classes that prepare young people in Kenya for an AI-shaped world.",
   },
   "/ai-classes": {
     title: "AI Classes for Kids & Youth in Nairobi | AkiliNest",
